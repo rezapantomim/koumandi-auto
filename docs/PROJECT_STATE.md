@@ -51,3 +51,4 @@
   L-20261128 rewritten under these rules (775 words, 57 beats, critic 8.6).
 - 2026-11-27 owner loved the L-20261128 visuals/edit (keep this style); disliked edge voice. Puck style prompt now conversational.
   Actions test build (voice_engine=edge) OK 5:18. Local renders: Remotion headless shell exe vanished (antivirus?) -> set REMOTION_BROWSER to installed chrome.exe.
+- Decision 2026-11-28: keep 4 longs/week (SAT/MON/WED/FRI) + 1 Short/day until Fri 2026-12-04; then review feedback/retention and decide on a daily long (change = schedule.long_days in config/channel.json).
