@@ -9,5 +9,25 @@
   "status": "done",
   "episode": "L-20261128-deep-sea-lights",
   "video_id": "RsADGyeGxIA"
+ },
+ {
+  "id": "T02",
+  "title": "چرا آسمون آبیه و غروب نارنجی؟",
+  "brief": "Rayleigh scattering: why the sky is blue (not violet), why sunsets are red/orange, plus related wonders (white clouds, blue sunsets on Mars). Kids see it every day.",
+  "from_shorts": [
+   "TG-144"
+  ],
+  "status": "queued",
+  "episode": "L-20261203-blue-sky-sunset"
+ },
+ {
+  "id": "T03",
+  "title": "روزی که از سال طولانی‌تره: زهره",
+  "brief": "On Venus a day can be longer than a year: rotation 243 days retrograde, year 225 days, solar day ~117 days; why it spins backwards, its thick clouds and heat. Kids love space puzzles.",
+  "from_shorts": [
+   "TG-115"
+  ],
+  "status": "queued",
+  "episode": "L-20261206-venus-long-day"
  }
 ]

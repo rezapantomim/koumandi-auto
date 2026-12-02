@@ -1,0 +1,1439 @@
+{
+ "id": "L-20261206-venus-long-day",
+ "kind": "long",
+ "topic_id": "T03",
+ "publish_at": "2026-12-06T15:30:00Z",
+ "playlist": "long",
+ "thumb_text": "روزش از سالش درازتره",
+ "thumb_highlight": "درازتره",
+ "upload": {
+  "title": "روزش از سالش درازتره! چرا زهره برعکس می‌چرخه؟",
+  "description": "می‌دونستی روی زهره یه چرخش کامل از یه سال طولانی‌تره و خورشید از غرب درمیاد؟ با کوروش، میا و ایمان سوار سفینه شو و ببین چرا زهره برعکس می‌چرخه، چرا داغ‌ترین سیاره‌ی منظومه‌ی شمسیه و چطوری دانشمندا از پشت ابرای کلفتش نقشه کشیدن. آخرشم می‌فهمی چطور تو هر سال زهره تقریبا دو بار طلوع آفتاب می‌بینی!\n\n{CHAPTERS}\n\nمنابع:\nNASA Science, Venus Facts: https://science.nasa.gov/venus/facts\nNASA Space Place, All About Venus: https://spaceplace.nasa.gov/all-about-venus/\nScientific American, Why Venus Spins the Wrong Way: https://www.scientificamerican.com/article/why-venus-spins-the-wrong/\nCorreia & Laskar 2001, Nature: https://pubmed.ncbi.nlm.nih.gov/11459048/\nNASA NSSDCA, Venera 13: https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1981-106D\n\nتصاویر: NASA/JPL، ESO/Y. Beletsky (CC BY 4.0)، Kevin M. Gill (CC BY 2.0)، Pixabay\n\n#کومندی #زهره #دانستنی",
+  "tags": [
+   "کومندی",
+   "زهره",
+   "سیاره زهره",
+   "ونوس",
+   "منظومه شمسی",
+   "نجوم",
+   "طلوع از غرب",
+   "داغ‌ترین سیاره",
+   "روز زهره",
+   "دانستنی",
+   "فضا",
+   "بازی آموزشی",
+   "کوروش میا ایمان",
+   "Venus",
+   "Venus day longer than year",
+   "retrograde rotation",
+   "solar system",
+   "koumandi"
+  ],
+  "hashtags": [
+   "#کومندی",
+   "#زهره",
+   "#دانستنی"
+  ],
+  "pinned_comment": "معما رو درست حدس زدی؟ 🌅 اگه یه روز روی زهره بودی، اولین کارت چی بود؟ جوابتو اینجا بنویس 👇"
+ },
+ "sources": [
+  {
+   "title": "NASA Science: Venus Facts",
+   "url": "https://science.nasa.gov/venus/facts"
+  },
+  {
+   "title": "NASA Space Place: All About Venus",
+   "url": "https://spaceplace.nasa.gov/all-about-venus/"
+  },
+  {
+   "title": "Scientific American: Why Venus Spins the Wrong Way",
+   "url": "https://www.scientificamerican.com/article/why-venus-spins-the-wrong/"
+  },
+  {
+   "title": "Correia & Laskar (2001), The four final rotation states of Venus, Nature",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11459048/"
+  },
+  {
+   "title": "NASA NSSDCA: Venera 13",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1981-106D"
+  },
+  {
+   "title": "Space.com: Venus' atmosphere",
+   "url": "https://www.space.com/18527-venus-atmosphere.html"
+  }
+ ],
+ "from_shorts": [
+  "TG-115"
+ ],
+ "pronunciation_checked": [
+  "زُهره = Venus (planet), not زَهره (courage/bile); every occurrence incl. زُهره‌ست",
+  "وِنوس / ماژِلان / وِنِرا / عُطارِد / اورانوس = names",
+  "جَوّ = atmosphere (jaww), not جو (barley) / جُو",
+  "کُند / کُندتَرین = slow, not کَند (dug)",
+  "سُرب = lead (metal)",
+  "گُلخونه = greenhouse (گُل), not گِل",
+  "سَر in سَرِ جاش، پُشتِ سَرِت، یه سَر بِزَنیم (head), not سِر",
+  "پُرنورتَرین = پُر (full), not پَر",
+  "کُلُفت (thick), کُلِّ (whole), کُلّی (a lot), کُلّاً",
+  "دَرمیاد (rises), دَر حالی که, not دُر",
+  "شَرق / غَرب / طُلوع / غُروب",
+  "مُعَلَّق زَدَن = somersault; مِحوَر = axis",
+  "بَرّاق = shiny; فِرفِره = spinning top; قُطب‌نَما = compass",
+  "دَما (temperature), دَرَجه, فِشار, حَرَکَت",
+  "numbers as words: بیست و چَهار، سیصَد و شَصت و پَنج، دِویست و بیست و پَنج، دِویست و چِهِل و سه، صَد و هِفده، چَهارصَد و هَفتاد، نَوَد، پَنجاه و هَشت، هِزار و نُهصَد و هَشتاد و دو، سیزده",
+  "دُوُّم / اَوَّل / اَوَّلین = ordinals; یِک in the summary",
+  "تَوَلُّد، تِکرار، مُعَمّا، سُؤال، حَدس، دوقُلو، سَیّاره، مَنظومه‌یِ شَمسی، سَفینه، فَضاپِیما",
+  "آخِرِ ویدیو (end), not آخَر",
+  "روی زمین written as رویِ (on) so it is not read as the object marker رو",
+  "تو = in (tu) everywhere; the 'you' sentence rewritten with خودِت",
+  "ezafe marked: طُلوعِ آفتاب، بَغَلِ گوشِ، سَوارِ یه سَفینه‌یِ، لایه‌یِ کُلُفتِ اَبر، جَوِّ کُلُفتِ زُهره، کِشِشِ خورشید، سالِ زُهره، روزِ زَمینی"
+ ],
+ "critic": {
+  "passed": true,
+  "score": 8.5,
+  "notes": [
+   "HARD 1 facts re-checked against sources: year ~225 Earth days, full spin ~243 days retrograde, sunrise-to-sunrise ~117 days (NASA Science / Space Place); sun rises in the west; Venus + Uranus are the only backward spinners (NASA); slowest rotation of any planet; brightest natural object after the Moon; Earth-size twin; sulfuric-acid cloud droplets; Magellan radar mapping; ~470 C, melts lead, hotter than Mercury, little day/night difference; more volcanoes than any planet; ~90x pressure; Venera 13 landed 1982, ~127 min (NSSDCA). 225/117 = 1.9 -> 'about two sunrises a year'; daylight ~58 days. OK",
+   "HARD 1: why it spins backwards is presented only as hypotheses (impact, atmosphere + solar tides, axis flip per Correia & Laskar) and explicitly 'not solved yet'. OK",
+   "HARD 2 safe: impact illustrations are cosmic, no people hurt; no logos; only cartoon astronauts, no real children. OK",
+   "HARD 3/9 tone: spoken Tehrani (می‌گم، درمیاد، وایساده، دووم آورد، اخلاقش), no bookish forms. OK",
+   "HARD 4/5: read every say aloud; fixed بَرّاق (shadda), 'رو زمین' -> 'رویِ زمین' (object-marker ambiguity), 'تو حلش کنی' (you/in) -> 'خودت حلش کنی'. say = text + marks only (generated by stripping). OK",
+   "HARD 6: no short_clip; 33/62 collage, 49/62 image+collage, 8/62 text cards (12.9%); every stock clip checked on its contact sheet. Swapped a repeated planet-lineup picture in two consecutive beats. OK",
+   "HARD 7/8: 815 words, 62 beats, hook->story->fact->story->fact->fact->fact->game->summary->cta; title is new (Short title differs). OK",
+   "HARD 10: open loop at 5 s (two sunrises a year although the day is longer than the year) paid off in 'جواب معمای طلوع'; rehooks at most ~150 words apart. OK",
+   "SOFT: strong paradox hook; story has goal (see a Venus sunrise), obstacle (clouds, wrong direction), surprise (sun from the west), payoff (sees it, waits ~58 days for sunset). Minor: phase diagram carries small English labels; Venus pictures repeat a few times (limited pool)."
+  ]
+ },
+ "scenes": [
+  {
+   "title": "روزی درازتر از یک سال",
+   "layer": "hook",
+   "beats": [
+    {
+     "text": "فکر کن یه جایی باشه که یه روزش از یه سالش طولانی‌تره!",
+     "say": "فِکر کُن یه جایی باشه که یه روزِش از یه سالِش طولانی‌تَره!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "PIA23791-Venus-RealAndEnhancedContrastViews-20200608 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/PIA23791-Venus-RealAndEnhancedContrastViews-20200608_%28cropped%29.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:PIA23791-Venus-RealAndEnhancedContrastViews-20200608_(cropped).jpg",
+        "checked": "NASA Mariner 10 view of Venus: a cream-white planet fully covered by clouds"
+       },
+       {
+        "provider": "pixabay",
+        "id": "4675587",
+        "url": "https://pixabay.com/get/g9fefa4e7a79a9d17b0a77ff7051e333b3d83351266e51dd13b6732b79c7887933ff2a66c9768b9f0e62a41852e9c3ff4fd473512a1a4c1172a2ec8aa74a6c44f_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/sylvester-new-years-day-4675587/",
+        "checked": "calendar blocks showing 31 December: the end of a year"
+       }
+      ]
+     },
+     "sfx": "riser"
+    },
+    {
+     "text": "تازه همون‌جا، تو هر سال تقریبا دو بار طلوع آفتاب می‌بینی! این چطور ممکنه؟ آخر ویدیو بهت می‌گم.",
+     "say": "تازه هَمون‌جا، تو هَر سال تَقریباً دو بار طُلوعِ آفتاب می‌بینی! این چِطور مُمکِنه؟ آخِرِ ویدیو بِهِت می‌گَم.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "2297961",
+        "url": "https://pixabay.com/get/g251b3ed470ff284c9696d28f412526b4cf72b01cbd19bf7b215b5ff1a25245e2acc2e8f9fb9d5f2c802c2af732ee258343b6d4707a8c4bbf14b6541ec81c99aa_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/mount-fuji-japan-volcano-mountain-2297961/",
+        "checked": "sun rising with rays over misty mountains"
+       },
+       {
+        "provider": "pixabay",
+        "id": "2391348",
+        "url": "https://pixabay.com/get/g11ca39162413b98b48f92784738137898260c7df1dc7b560a736c8691031ef80423d767f3b732d6a31b01700b150988aae3f52081205f7ed3e630d7b5f65fe33_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/wheat-field-sunset-backlighting-2391348/",
+        "checked": "sun low on the horizon behind tall grass"
+       }
+      ]
+     },
+     "rehook": true
+    },
+    {
+     "text": "اینجا یه سیاره‌ی واقعیه، همین بغل گوش خودمون: زهره. تو خیلی از زبونا بهش می‌گن ونوس.",
+     "say": "اینجا یه سَیّاره‌یِ واقِعیه، هَمین بَغَلِ گوشِ خودِمون: زُهره. تو خِیلی از زَبونا بِهِش می‌گَن وِنوس.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "Venus from Mariner 10.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Venus_from_Mariner_10.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Venus_from_Mariner_10.jpg",
+        "checked": "Venus from Mariner 10: whole pale cloud-covered planet on black",
+        "caption": "زهره"
+       }
+      ]
+     },
+     "sfx": "reveal"
+    },
+    {
+     "text": "اونجا خورشید از غرب درمیاد و تو شرق غروب می‌کنه!",
+     "say": "اونجا خورشید اَز غَرب دَرمیاد و تو شَرق غُروب می‌کُنه!",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "30033",
+       "url": "https://cdn.pixabay.com/video/2019/12/09/30033-378530429_large.mp4",
+       "checked": "sun rising over a dark tree line with rays: a sunrise on the horizon"
+      }
+     }
+    },
+    {
+     "text": "امروز با کوروش، میا و ایمان می‌ریم یه سر به زهره بزنیم.",
+     "say": "اِمروز با کوروش، میا و ایمان می‌ریم یه سَر به زُهره بِزَنیم.",
+     "visual": {
+      "type": "title",
+      "text": "زهره؛ سیاره‌ی وارونه",
+      "highlight": "وارونه"
+     }
+    }
+   ]
+  },
+  {
+   "title": "سفر به همسایه‌ی ابری",
+   "layer": "story",
+   "beats": [
+    {
+     "text": "کوروش، میا و ایمان سوار یه سفینه‌ی خیالی شدن و راه افتادن.",
+     "say": "کوروش، میا و ایمان سَوارِ یه سَفینه‌یِ خیالی شُدَن و راه اُفتادَن.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "7774875",
+        "url": "https://pixabay.com/get/g011c9625516c66cfbb2b6724a309a6d55c13911590f828115916159359768a2144d7f9d830e3bfd85380d2b1917b461e2abc217039b45b4e0f5e6cd8a004e545_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/vectors/rocket-space-earth-launch-7774875/",
+        "checked": "cartoon rocket flying away from a green-blue Earth among stars"
+       },
+       {
+        "provider": "pixabay",
+        "id": "10537752",
+        "url": "https://pixabay.com/get/ge84cacd58221176486968f47ac85e743bcfe2dc6f2b7d96928453dd28ec1405808f73015f5178e517cc6f5e2c9000790b39e9c14e1090263ccfafae581e05805_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/vectors/astronaut-spacewalk-earth-space-10537752/",
+        "checked": "cartoon astronaut floating in space towards Earth"
+       }
+      ]
+     },
+     "sfx": "whoosh"
+    },
+    {
+     "text": "هدف کوروش یه چیزه: می‌خواد از روی زهره یه طلوع آفتاب ببینه.",
+     "say": "هَدَفِ کوروش یه چیزه: می‌خواد از رویِ زُهره یه طُلوعِ آفتاب بِبینه.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1867285",
+        "url": "https://pixabay.com/get/gd255242a45e96182770053bd4e630ab4c65976e6af406fead4eb521edaedc91c985443c3bfb986ce72c3dd00ec9ae69398614dc5b74963e2b8c50830a233290d_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/ocean-sea-waves-dawn-dusk-1867285/",
+        "checked": "sun just above the sea horizon at sunrise",
+        "caption": "هدف!"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "PIA23791-Venus-RealAndEnhancedContrastViews-20200608 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/PIA23791-Venus-RealAndEnhancedContrastViews-20200608_%28cropped%29.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:PIA23791-Venus-RealAndEnhancedContrastViews-20200608_(cropped).jpg",
+        "checked": "NASA Mariner 10 view of Venus: a cream-white planet fully covered by clouds"
+       }
+      ]
+     }
+    },
+    {
+     "text": "میا از پنجره بیرونو نگاه می‌کنه: یه نقطه‌ی براق اون دور می‌درخشه.",
+     "say": "میا از پَنجره بیرونو نِگاه می‌کُنه: یه نُقطه‌یِ بَرّاق اون دور می‌دَرَخشه.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "5114501",
+        "url": "https://pixabay.com/get/gaf30ecdcb3df3a3ac22457bc5928eaa804234af0d557369dfb37f183f5f8fec4a8fcc26c16b6e2e02fcc08edb1958653c6c72f53b761190da18c79d7686c1794_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/heaven-stars-moon-venus-universe-5114501/",
+        "checked": "twilight sky with a crescent Moon and one bright point (a planet) above the trees"
+       }
+      ]
+     }
+    },
+    {
+     "text": "اون نقطه همون زهره‌ست. بعد از ماه، پرنورترین چیزیه که شبا تو آسمون می‌بینی.",
+     "say": "اون نُقطه هَمون زُهره‌ست. بَعد اَز ماه، پُرنورتَرین چیزیه که شَبا تو آسِمون می‌بینی.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "5114499",
+        "url": "https://pixabay.com/get/gd89195ad6d14229d96ba2f23932ffde8bc7b851ac4e4bc2e397a4bab09e079e2de7969d4c27818b393e8005dd86a2d16f9773021a5c2d1f82816bc19f7684333_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/sky-moon-night-evening-night-sky-5114499/",
+        "checked": "night field with the Moon and one very bright point beside a tree"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "Mercury, Venus and the Moon Align.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Mercury%2C_Venus_and_the_Moon_Align.jpg/1280px-Mercury%2C_Venus_and_the_Moon_Align.jpg",
+        "license": "CC BY 4.0",
+        "credit": "ESO/Y. Beletsky, CC BY 4.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Mercury,_Venus_and_the_Moon_Align.jpg",
+        "checked": "twilight sky over an observatory dome with bright points of Venus and Mercury above the Moon"
+       }
+      ]
+     }
+    },
+    {
+     "text": "واسه همین قدیمیا بهش می‌گفتن ستاره‌ی صبح، در حالی که اصلا ستاره نیست!",
+     "say": "واسه هَمین قَدیمیا بِهِش می‌گُفتَن سِتاره‌یِ صُبح، دَر حالی که اَصلاً سِتاره نیست!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "Quater Venus phase.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Quater_Venus_phase.jpg/1280px-Quater_Venus_phase.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Quater_Venus_phase.jpg",
+        "checked": "thin golden crescent of Venus on black"
+       },
+       {
+        "provider": "pixabay",
+        "id": "7980556",
+        "url": "https://pixabay.com/get/g3a8db0302b933d585bc18bbe17a9535cd1d7476e53e31b5ebe1a6eccb858df55f7f2aa7b959b13893c6f38c704a82a19935823eae0a0326a601f50d53feeb94a_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/space-galaxy-stars-orion-night-7980556/",
+        "checked": "observatory tower under a starry night sky"
+       }
+      ]
+     }
+    },
+    {
+     "text": "زهره تقریبا هم‌اندازه‌ی زمینه. واسه همین بهش می‌گن دوقلوی زمین.",
+     "say": "زُهره تَقریباً هَم‌اَندازه‌یِ زَمینه. واسه هَمین بِهِش می‌گَن دوقُلویِ زَمین.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "Venus, Earth size comparison.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Venus%2C_Earth_size_comparison.jpg/1280px-Venus%2C_Earth_size_comparison.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Venus,_Earth_size_comparison.jpg",
+        "checked": "Venus (orange radar view) next to Earth: almost the same size",
+        "caption": "دوقلو؟"
+       }
+      ]
+     }
+    },
+    {
+     "text": "ولی صبر کن؛ این دوقلو اخلاقش اصلا شبیه زمین نیست!",
+     "say": "وَلی صَبر کُن؛ این دوقُلو اَخلاقِش اَصلاً شَبیهِ زَمین نیست!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "Akatsuki - Venus - December 2 2022 (53572774062).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Akatsuki_-_Venus_-_December_2_2022_%2853572774062%29.png",
+        "license": "CC BY 2.0",
+        "credit": "Kevin M. Gill, CC BY 2.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Akatsuki_-_Venus_-_December_2_2022_(53572774062).png",
+        "checked": "Venus half-lit, swirling cream and blue cloud bands (Akatsuki)"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "Planet size comparisons – Venus, Earth, Mars.JPG",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Planet_size_comparisons_%E2%80%93_Venus%2C_Earth%2C_Mars.JPG/1280px-Planet_size_comparisons_%E2%80%93_Venus%2C_Earth%2C_Mars.JPG",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Planet_size_comparisons_%E2%80%93_Venus,_Earth,_Mars.JPG",
+        "checked": "Venus, Earth and Mars side by side to scale"
+       }
+      ]
+     },
+     "rehook": true
+    },
+    {
+     "text": "سفینه نزدیک‌تر می‌شه و ایمان یه چیز عجیب می‌بینه: همه‌جا ابره!",
+     "say": "سَفینه نَزدیک‌تَر می‌شه و ایمان یه چیزِ عَجیب می‌بینه: هَمه‌جا اَبره!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "Venus as captured by Mariner 10.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Venus_as_captured_by_Mariner_10.jpg/1280px-Venus_as_captured_by_Mariner_10.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Venus_as_captured_by_Mariner_10.jpg",
+        "checked": "enhanced-colour Venus: thick blue-white cloud streaks wrapping the whole planet"
+       },
+       {
+        "provider": "pixabay",
+        "id": "1959229",
+        "url": "https://pixabay.com/get/g7ab663cfa5613de4f4a5e5c1e76870356ccc497f8c9a04093a93d014c6f7012f54b963f3864d35c9887127ff0fc1a0b63fa307c7900a3eea465bb05bdc49d299_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/nature-fog-outdoors-wilderness-1959229/",
+        "checked": "a sea of thick clouds covering hills, only peaks show"
+       }
+      ]
+     }
+    },
+    {
+     "text": "یه لایه‌ی کلفت ابر، کل سیاره رو مثل یه پتو پوشونده.",
+     "say": "یه لایه‌یِ کُلُفتِ اَبر، کُلِّ سَیّاره رو مِثلِ یه پَتو پوشونده.",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "28975",
+       "url": "https://cdn.pixabay.com/video/2019/11/11/28975-372617944_small.mp4",
+       "checked": "thick sea of clouds/fog covering the land with the sun above"
+      }
+     }
+    },
+    {
+     "text": "این ابرا از آب نیستن؛ از قطره‌های اسیدن. پس اصلا جای قدم زدن نیست!",
+     "say": "این اَبرا اَز آب نیستَن؛ اَز قَطره‌هایِ اَسیدَن. پَس اَصلاً جایِ قَدَم زَدَن نیست!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "Venus - December 23 2016.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Venus_-_December_23_2016.png",
+        "license": "CC BY 2.0",
+        "credit": "Kevin M. Gill, CC BY 2.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Venus_-_December_23_2016.png",
+        "checked": "Venus covered by thick yellow-brown and white cloud swirls"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "Venus - May 6 2016.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Venus_-_May_6_2016.png",
+        "license": "CC BY 2.0",
+        "credit": "Kevin M. Gill, CC BY 2.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Venus_-_May_6_2016.png",
+        "checked": "Venus wrapped in blue-white and brownish cloud streaks"
+       }
+      ]
+     }
+    },
+    {
+     "text": "پس دانشمندا چطوری فهمیدن اون زیر چه خبره؟ با رادار!",
+     "say": "پَس دانِشمَندا چِطوری فَهمیدَن اون زیر چه خَبَره؟ با رادار!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "Magellan - artist depiction.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Magellan_-_artist_depiction.png",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Magellan_-_artist_depiction.png",
+        "checked": "painting of the Magellan spacecraft with its dish antenna beside the edge of Venus",
+        "caption": "رادار"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "Venus globe.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Venus_globe.jpg/1280px-Venus_globe.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Venus_globe.jpg",
+        "checked": "orange radar globe of Venus surface (Magellan radar map, seen without clouds)"
+       }
+      ]
+     }
+    },
+    {
+     "text": "یه فضاپیمای ناسا به اسم ماژلان، با رادار از پشت ابرا نقشه‌ی سطحشو کشید.",
+     "say": "یه فَضاپِیمایِ ناسا به اِسمِ ماژِلان، با رادار اَز پُشتِ اَبرا نَقشه‌یِ سَطحِشو کِشید.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "Magellan Venus globes.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Magellan_Venus_globes.jpg/1280px-Magellan_Venus_globes.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Magellan_Venus_globes.jpg",
+        "checked": "five orange radar globes of Venus from different sides (Magellan)"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "Venus - 3D Perspective View of Maat Mons.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Venus_-_3D_Perspective_View_of_Maat_Mons.jpg/1280px-Venus_-_3D_Perspective_View_of_Maat_Mons.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Venus_-_3D_Perspective_View_of_Maat_Mons.jpg",
+        "checked": "3-D radar view of a big volcano on Venus rising over lava plains"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "روز طولانی، سال کوتاه",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "حالا بریم سراغ اون معمای عجیب روز و سال.",
+     "say": "حالا بِریم سُراغِ اون مُعَمّایِ عَجیبِ روز و سال.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "660670",
+        "url": "https://pixabay.com/get/g2131402c946643b6c82f59e179761f56efd1523b57033bd59256490b2213dbcbfcaa72307c6d4d0123e1b35bbaf17e32aa7d64352a5c37ebe6cca817f41a8e39_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/calendar-date-time-month-week-660670/",
+        "checked": "close-up of a big calendar page with day numbers"
+       }
+      ]
+     }
+    },
+    {
+     "text": "زمین هر بیست و چهار ساعت یه بار دور خودش می‌چرخه. این می‌شه یه روز.",
+     "say": "زَمین هَر بیست و چَهار ساعَت یه بار دورِ خودِش می‌چَرخه. این می‌شه یه روز.",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "161334",
+       "url": "https://cdn.pixabay.com/video/2023/05/02/161334-823146699_large.mp4",
+       "checked": "Earth seen from orbit turning slowly, blue ocean and clouds"
+      }
+     }
+    },
+    {
+     "text": "و هر سیصد و شصت و پنج روز یه بار دور خورشید می‌گرده. این می‌شه یه سال.",
+     "say": "و هَر سیصَد و شَصت و پَنج روز یه بار دورِ خورشید می‌گَرده. این می‌شه یه سال.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "11111",
+        "url": "https://pixabay.com/get/g1703fb33d4026f96b35f721fccf01b13248deaf8cd3c69c9996aafbf2ee7f427a71a1e89aabbf0fe673360ae2f296ed6_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/solar-system-planets-11111/",
+        "checked": "illustration of the Sun in the middle with planets on their orbits"
+       }
+      ]
+     }
+    },
+    {
+     "text": "زهره به خورشید نزدیک‌تره، پس دورش زودتر تموم می‌شه: حدود دویست و بیست و پنج روز زمینی.",
+     "say": "زُهره به خورشید نَزدیک‌تَره، پَس دورِش زودتَر تَموم می‌شه: حُدودِ دِویست و بیست و پَنج روزِ زَمینی.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "The Phases of Venus.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/The_Phases_of_Venus.jpg/1280px-The_Phases_of_Venus.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Phases_of_Venus.jpg",
+        "checked": "diagram: orbit of Venus around the Sun, Earth below",
+        "caption": "مدار زهره"
+       },
+       {
+        "provider": "pixabay",
+        "id": "8261803",
+        "url": "https://pixabay.com/get/g97833cc4734591c172e69c28426d14a7e88c05279cf175c356e275e54661b23116ad4916989df9a3b6485eb171c9eddd3970bfbfb9b1aaad99c8575f2791b69c_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/vectors/solar-system-space-planets-sun-8261803/",
+        "checked": "cartoon solar system: the Sun on the left and planets in a row"
+       }
+      ]
+     }
+    },
+    {
+     "text": "ولی برای اینکه یه دور کامل دور خودش بچرخه، حدود دویست و چهل و سه روز طول می‌کشه!",
+     "say": "وَلی بَرایِ اینکه یه دورِ کامِل دورِ خودِش بِچَرخه، حُدودِ دِویست و چِهِل و سه روز طول می‌کِشه!",
+     "visual": {
+      "type": "stat",
+      "value": "۲۴۳ روز",
+      "label": "یک دور چرخش زهره به دور خودش"
+     },
+     "sfx": "impact"
+    },
+    {
+     "text": "یعنی یه چرخش کاملش از یه سالش طولانی‌تره. کندترین چرخش بین همه‌ی سیاره‌هاست!",
+     "say": "یَعنی یه چَرخِشِ کامِلِش اَز یه سالِش طولانی‌تَره. کُندتَرین چَرخِش بینِ هَمه‌یِ سَیّاره‌هاست!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "240268",
+        "url": "https://pixabay.com/get/g28c0895eed35dd34eab6edf4021778ca39154c8ac279c3af4a2af9aed678c1b368dcfd175d451255f801b01c81b766f7d6e7403da6b2625150a7e6ac18c81def_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/top-to-dance-rotate-move-dance-240268/",
+        "checked": "a toy top spinning on a wooden floor, blurred by motion"
+       },
+       {
+        "provider": "pixabay",
+        "id": "620397",
+        "url": "https://pixabay.com/get/g7d682fb0ed12539cdf8c42111b061ae7271b85751ed3a4d1156bfa8af71d61ac1300a117739a4de96438ef1a3a30cd96b6aa31628f10f3b72afbc245072acef5_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/new-year-background-hourglass-time-620397/",
+        "checked": "red sand running slowly through an hourglass"
+       }
+      ]
+     }
+    },
+    {
+     "text": "ولی تازه این نصف ماجراست. زهره یه رازی داره که کوروش اصلا انتظارشو نداره...",
+     "say": "وَلی تازه این نِصفِ ماجَراست. زُهره یه رازی داره که کوروش اَصلاً اِنتِظارِشو نَداره...",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "Mariner 10 - venus.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Mariner_10_-_venus.png",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Mariner_10_-_venus.png",
+        "checked": "grey ultraviolet view of Venus with swirling cloud bands"
+       }
+      ]
+     },
+     "rehook": true
+    }
+   ]
+  },
+  {
+   "title": "طلوع از مغرب",
+   "layer": "story",
+   "beats": [
+    {
+     "text": "کوروش با یه قطب‌نما منتظر وایساده و به شرق خیره شده.",
+     "say": "کوروش با یه قُطب‌نَما مُنتَظِر وایساده و به شَرق خیره شُده.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "5261062",
+        "url": "https://pixabay.com/get/ga35bce40f921347824a3696d7a9c3ef082f4e3b069055659bf728d26259d9c6f43dee1967e5af87be10da2732e2996830012bcbaf7a3a19aca329855d53833f4_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/compass-orientation-map-address-5261062/",
+        "checked": "close-up of a compass needle with N and E marks"
+       },
+       {
+        "provider": "pixabay",
+        "id": "8785566",
+        "url": "https://pixabay.com/get/gf3a33cc9b6e2e851f5fd90d219f16e5a0632d8a9fa0a74efdb2125b42da9eeaba354ec927224bfadfb764f25429b0ce64b6787f862511057b3c06f7ac7a76227_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/vectors/astronaut-spaceman-spacesuit-space-8785566/",
+        "checked": "cartoon astronaut standing on a grey planet under black sky"
+       }
+      ]
+     }
+    },
+    {
+     "text": "آخه روی زمین، خورشید همیشه از شرق درمیاد. نه؟",
+     "say": "آخه رویِ زَمین، خورشید هَمیشه اَز شَرق دَرمیاد. نه؟",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "3130638",
+        "url": "https://pixabay.com/get/g14a72abbe24b933859b5f83eaea4ccfeb61a6ca0d95f3528c8e77d6ffeef9364235c8eda5ab1890e1f2ab55836f1a400c199b273ee6c3b3a45b35653b240a7b6_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/sunlight-nature-outdoors-sunbeam-3130638/",
+        "checked": "sun bursting through tree branches at sunrise"
+       }
+      ]
+     }
+    },
+    {
+     "text": "ولی خبری نیست. میا یهو داد می‌زنه: «کوروش، برگرد! پشت سرت!»",
+     "say": "وَلی خَبَری نیست. میا یِهو داد می‌زَنه: «کوروش، بَرگَرد! پُشتِ سَرِت!»",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "10242805",
+        "url": "https://pixabay.com/get/g608f148829e730e38d0541788ec0e2a9ec29b323a2046505f54be38c2df49bd0890c2639973c08089365391ca2d470d123440bc5eba4e31dba5a139e5d8a8555_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/vectors/astronaut-space-earth-stars-10242805/",
+        "checked": "cartoon astronaut floating with arms open, surprised pose"
+       },
+       {
+        "provider": "pixabay",
+        "id": "736885",
+        "url": "https://pixabay.com/get/g3a747d22cf228e331a786801fd2d63d0801e6b5aac5ce08a0ffb7f74e2cdd69987bc18d87f1a0466950a4e963b45482660962535b9e1685ef93ed4d7601f772d_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/new-year-background-tree-sunset-736885/",
+        "checked": "bright sun glowing behind a lone tree on a hill, red sky"
+       }
+      ]
+     }
+    },
+    {
+     "text": "خورشید داره از غرب بالا میاد!",
+     "say": "خورشید داره اَز غَرب بالا میاد!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "100367",
+        "url": "https://pixabay.com/get/gf9eb7a1e72ac889a0efb49cd4628b70031c68a1c01fc3f1a2369bf6393daef22fa784117e9ebaa792e4510e08141e55dc5ca1138e741fcd5e41c6ba9a1ffafc4_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/mountains-birds-silhouette-sunset-100367/",
+        "checked": "big red-orange sun glow on the horizon with birds flying"
+       }
+      ]
+     },
+     "sfx": "reveal"
+    },
+    {
+     "text": "دلیلش اینه که زهره برعکس بیشتر سیاره‌ها می‌چرخه. انگار یه فرفره که وارونه می‌چرخه.",
+     "say": "دَلیلِش اینه که زُهره بَرعَکسِ بیشتَرِ سَیّاره‌ها می‌چَرخه. اِنگار یه فِرفِره که وارونه می‌چَرخه.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "429453",
+        "url": "https://pixabay.com/get/gec1785e11bd45622af61067e4bfb8675cde5872e77b498167e75a314a29fec728d5f04dd1c4c679b90d22d1c0e6b163a43a38217881538a70dea13a19325a830_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/top-move-rotate-multicoloured-429453/",
+        "checked": "colourful striped spinning top on black"
+       },
+       {
+        "provider": "pixabay",
+        "id": "1854302",
+        "url": "https://pixabay.com/get/g887ff73b1e4c8e78c196834ad68918a7f903d71b3c43552a7d61fef56c2fdd8ec26c4021d7787e45d994228d2e3d4c6594dea6b37731a88f7fcd095b6cf0f60e_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/coloured-colourful-colours-fun-1854302/",
+        "checked": "painted tin spinning top on a purple table"
+       }
+      ]
+     }
+    },
+    {
+     "text": "تو کل منظومه‌ی شمسی، فقط زهره و اورانوس این‌جوری برعکس می‌چرخن.",
+     "say": "تو کُلِّ مَنظومه‌یِ شَمسی، فَقَط زُهره و اورانوس این‌جوری بَرعَکس می‌چَرخَن.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "3880590",
+        "url": "https://pixabay.com/get/g30fe2fcdecce942c2513a2d31b6f8449e04c54fb19c93ea2a20ca8ce9e24f49ed6576501be43e94532ffad1a722f54575bcc589992f3cb4b96f7a1fc4d70e046_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/sky-stars-planets-space-moon-star-3880590/",
+        "checked": "the Sun and the planets lined up, from small rocky ones to the blue ice giants"
+       }
+      ]
+     }
+    },
+    {
+     "text": "چون چرخشش خیلی کنده، این طلوع کلی طول می‌کشه. ایمان می‌گه: «پس تا ظهر کلی وقت داریم!»",
+     "say": "چون چَرخِشِش خِیلی کُنده، این طُلوع کُلّی طول می‌کِشه. ایمان می‌گه: «پَس تا ظُهر کُلّی وَقت داریم!»",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1485384",
+        "url": "https://pixabay.com/get/g4452379c6e4d91b87f9d38a78e844e60790a7bbc3bdc1d04e9cc260fe25c600d96143d5a9358e5bcdf75055858200bde1d6360e3f895b961fa6482f4376324b4_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/time-clock-hour-minutes-hourglass-1485384/",
+        "checked": "black sand hourglass with a small silhouette sitting and waiting"
+       },
+       {
+        "provider": "pixabay",
+        "id": "449822",
+        "url": "https://pixabay.com/get/g1d55ea3ba43052c9a152c6383e9695028a60a98471e9ec215af75876f3db6b9c86031df4b48bac99907077b7aa0c00404fa0ba8841ecd2cf52409f6754c80a34_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/clouds-sunset-fog-mountains-449822/",
+        "checked": "sun rising slowly over a sea of fog"
+       }
+      ]
+     }
+    },
+    {
+     "text": "ولی سؤال اصلی اینه: اصلا چرا زهره برعکس می‌چرخه؟ حدس بزن!",
+     "say": "وَلی سُؤالِ اَصلی اینه: اَصلاً چِرا زُهره بَرعَکس می‌چَرخه؟ حَدس بِزَن!",
+     "visual": {
+      "type": "keyword",
+      "text": "چرا برعکس؟",
+      "highlight": "برعکس"
+     },
+     "rehook": true,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "title": "چرا برعکس می‌چرخه؟",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "راستشو بخوای، دانشمندا هنوز مطمئن نیستن. ولی چند تا حدس جالب دارن.",
+     "say": "راستِشو بِخوای، دانِشمَندا هَنوز مُطمَئِن نیستَن. وَلی چَند تا حَدسِ جالِب دارَن.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "4806386",
+        "url": "https://pixabay.com/get/ga4839cbb02da8286dc44296f3b6c46bcdf2050f8f5ee763fccffb4ccd67da29d27437869b75de2b1f167c06d4222f9775df204d251d356b13785ccfe1d165954_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/telescope-solar-telescope-4806386/",
+        "checked": "white astronomy telescope in front of an observatory dome"
+       }
+      ]
+     }
+    },
+    {
+     "text": "حدس اول: شاید خیلی وقت پیش، یه جسم غول‌پیکر بهش خورده و چرخششو عوض کرده.",
+     "say": "حَدسِ اَوَّل: شاید خِیلی وَقت پیش، یه جِسمِ غول‌پِیکَر بِهِش خورده و چَرخِشِشو عَوَض کَرده.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "8356717",
+        "url": "https://pixabay.com/get/g32b1bc6de80f934f9433ccbfbc57ce881aec1667f9855ae4ee0c1909687a71279664512ca9f9843eac904557d7211e7d87aa2e25c181aacf99258748c56bc0b4_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/ai-generated-cosmic-asteroid-8356717/",
+        "checked": "illustration: a big rock smashing into a planet with sparks and debris",
+        "caption": "حدس ۱"
+       },
+       {
+        "provider": "pixabay",
+        "id": "8746742",
+        "url": "https://pixabay.com/get/gea56177c08c327c97872cf359c42689468a875b621cdeb380029204644d7997c99abfb83a7ff660f3a50532954aee58c3deee5cabbb22c8c24128f9577292ae7_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/planet-world-universe-space-shock-8746742/",
+        "checked": "illustration: an orange planet among fiery dust and rocks"
+       }
+      ]
+     }
+    },
+    {
+     "text": "حدس دوم: جو کلفت زهره و کشش خورشید، تو میلیون‌ها سال آروم‌آروم چرخششو عوض کردن.",
+     "say": "حَدسِ دُوُّم: جَوِّ کُلُفتِ زُهره و کِشِشِ خورشید، تو میلیون‌ها سال آروم‌آروم چَرخِشِشو عَوَض کَردَن.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "Akatsuki - Venus - December 2 2022 (53572774062).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Akatsuki_-_Venus_-_December_2_2022_%2853572774062%29.png",
+        "license": "CC BY 2.0",
+        "credit": "Kevin M. Gill, CC BY 2.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Akatsuki_-_Venus_-_December_2_2022_(53572774062).png",
+        "checked": "Venus half-lit, swirling cream and blue cloud bands (Akatsuki)",
+        "caption": "حدس ۲"
+       },
+       {
+        "provider": "pixabay",
+        "id": "1506019",
+        "url": "https://pixabay.com/get/g006a7e0f00a153b973271d83eee27be2064837bc09ed99569dff676af8565f9690b5f5eab3e367da97cefcc36fe9dd13a6708ef87cc6d550cea4448320744df8_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/sun-planets-solar-system-space-1506019/",
+        "checked": "the Sun glowing on the left with small planets in a line"
+       }
+      ]
+     }
+    },
+    {
+     "text": "یه حدس دیگه هم هست: شاید زهره کلا معلق زده و محورش وارونه شده!",
+     "say": "یه حَدسِ دیگه هَم هَست: شاید زُهره کُلّاً مُعَلَّق زَده و مِحوَرِش وارونه شُده!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1312052",
+        "url": "https://pixabay.com/get/gdf2a1d1a3c847f5fa77833e7848a91590362c733073076c3ef32e36662ab6a79b6ca97bf96cd545fc2d10418fdf5d6c28895b18a9a6c3c256f04be88a0ef1ec6_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/spinning-top-toy-top-spin-play-1312052/",
+        "checked": "tilted painted spinning top leaning to one side",
+        "caption": "حدس ۳"
+       }
+      ]
+     }
+    },
+    {
+     "text": "خلاصه، این یه معمای واقعیه که هنوز حل نشده. شاید یه روز خودت حلش کنی!",
+     "say": "خُلاصه، این یه مُعَمّایِ واقِعیه که هَنوز حَل نَشُده. شاید یه روز خودِت حَلِّش کُنی!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "7980556",
+        "url": "https://pixabay.com/get/g3a8db0302b933d585bc18bbe17a9535cd1d7476e53e31b5ebe1a6eccb858df55f7f2aa7b959b13893c6f38c704a82a19935823eae0a0326a601f50d53feeb94a_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/space-galaxy-stars-orion-night-7980556/",
+        "checked": "observatory tower under the stars"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "PIA00257 Venus (Computer Simulated Global View Centered at 0 Degrees East Longitude).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/PIA00257_Venus_%28Computer_Simulated_Global_View_Centered_at_0_Degrees_East_Longitude%29.jpg/1280px-PIA00257_Venus_%28Computer_Simulated_Global_View_Centered_at_0_Degrees_East_Longitude%29.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:PIA00257_Venus_(Computer_Simulated_Global_View_Centered_at_0_Degrees_East_Longitude).jpg",
+        "checked": "orange radar globe of Venus surface made from Magellan data"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "داغ‌ترین سیاره",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "حالا یه سورپرایز دیگه: فکر می‌کنی داغ‌ترین سیاره‌ی منظومه‌ی شمسی کدومه؟",
+     "say": "حالا یه سورپرایزِ دیگه: فِکر می‌کُنی داغ‌تَرین سَیّاره‌یِ مَنظومه‌یِ شَمسی کُدومه؟",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "10363098",
+        "url": "https://pixabay.com/get/g4a58a41507ed81e93a51be18126dac9c04e1cd8b45e2e831519150782537d86340732988aaff7316daad2e1a4f5e59b6a32d737a435093b0d0739290419ffd84_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/vectors/heat-summer-thermometer-man-sweat-10363098/",
+        "checked": "cartoon man sweating next to a big red thermometer on orange background"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "Venus globe.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Venus_globe.jpg/1280px-Venus_globe.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Venus_globe.jpg",
+        "checked": "orange radar globe of Venus surface (Magellan radar map, seen without clouds)",
+        "caption": "کدوم؟"
+       }
+      ]
+     },
+     "rehook": true
+    },
+    {
+     "text": "عطارد به خورشید نزدیک‌تره، ولی داغ‌ترین سیاره زهره‌ست!",
+     "say": "عُطارِد به خورشید نَزدیک‌تَره، وَلی داغ‌تَرین سَیّاره زُهره‌ست!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "Terrestrial planet size comparisons.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Terrestrial_planet_size_comparisons.jpg/1280px-Terrestrial_planet_size_comparisons.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Terrestrial_planet_size_comparisons.jpg",
+        "checked": "Mercury, Venus, Earth and Mars in a row to scale",
+        "caption": "عطارد؟"
+       },
+       {
+        "provider": "pixabay",
+        "id": "159386",
+        "url": "https://pixabay.com/get/g4d389d34c0b8607ded8f1b80aca3fb34827c3c01d74936ca8c21535c3399fa583ae4cb114392f3ab4425a86420c4cd5aed90c07e32b3b64f6cacfed8bfc3498d_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/vectors/hot-temperature-thermometer-weather-159386/",
+        "checked": "red thermometer filled almost to the top"
+       }
+      ]
+     }
+    },
+    {
+     "text": "دمای سطحش حدود چهارصد و هفتاد درجه‌ست. اون‌قدر داغ که سرب رو آب می‌کنه!",
+     "say": "دَمایِ سَطحِش حُدودِ چَهارصَد و هَفتاد دَرَجه‌ست. اون‌قَدر داغ که سُرب رو آب می‌کُنه!",
+     "visual": {
+      "type": "stat",
+      "value": "۴۷۰°",
+      "label": "دمای سطح زهره (سانتی‌گراد)"
+     },
+     "sfx": "impact"
+    },
+    {
+     "text": "تقصیر همون ابرا و جو کلفته. گرما رو مثل یه گلخونه تو خودش زندونی می‌کنه.",
+     "say": "تَقصیرِ هَمون اَبرا و جَوِّ کُلُفتِه. گَرما رو مِثلِ یه گُلخونه تو خودِش زِندونی می‌کُنه.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "9626655",
+        "url": "https://pixabay.com/get/ga65392b06d0cbdfcbb2739d55210f7c144f92a8e6ffe035f11285185f3b9973c53ebe2b726ae610958299eb1d8bf2c39d17d6a5f5f5e75f0f0fe797ee409ab36_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/global-warming-climate-change-9626655/",
+        "checked": "thermometer against a blazing sun"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "Venus - December 23 2016.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Venus_-_December_23_2016.png",
+        "license": "CC BY 2.0",
+        "credit": "Kevin M. Gill, CC BY 2.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Venus_-_December_23_2016.png",
+        "checked": "Venus covered by thick yellow-brown and white cloud swirls"
+       }
+      ]
+     }
+    },
+    {
+     "text": "واسه همین حتی شب‌ها هم اونجا خنک نمی‌شه!",
+     "say": "واسه هَمین حَتّی شَب‌ها هَم اونجا خُنَک نِمی‌شه!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "9983510",
+        "url": "https://pixabay.com/get/gfb45dde59a2c3ebabce0f562b0ca31c3d7f673d134966a1ed13769b0a25bf7e24b76eb5e1871c1957f9d75f9d75dccc67c59269d2395aac786dacb087fb3610f_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/eruption-lava-nature-landscape-9983510/",
+        "checked": "glowing volcano under a red night sky"
+       }
+      ]
+     }
+    },
+    {
+     "text": "تازه روی زهره کلی آتشفشان هم هست؛ بیشتر از هر سیاره‌ی دیگه.",
+     "say": "تازه رویِ زُهره کُلّی آتَشفِشان هَم هَست؛ بیشتَر اَز هَر سَیّاره‌یِ دیگه.",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "219833",
+       "url": "https://cdn.pixabay.com/video/2024/07/07/219833_small.mp4",
+       "checked": "lava flowing over dark ground next to a smoking volcano"
+      }
+     }
+    },
+    {
+     "text": "هوای اونجا هم اون‌قدر سنگینه که فشارش حدود نود برابر زمینه.",
+     "say": "هَوایِ اونجا هَم اون‌قَدر سَنگینه که فِشارِش حُدودِ نَوَد بَرابَرِ زَمینه.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "Venus - 3D Perspective View of Maat Mons.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Venus_-_3D_Perspective_View_of_Maat_Mons.jpg/1280px-Venus_-_3D_Perspective_View_of_Maat_Mons.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Venus_-_3D_Perspective_View_of_Maat_Mons.jpg",
+        "checked": "3-D radar view of a big volcano on Venus rising over lava plains"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "Venus dome 3D.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Venus_dome_3D.jpg/1280px-Venus_dome_3D.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Venus_dome_3D.jpg",
+        "checked": "3-D radar view of Venus ground with flat round domes, golden colours"
+       }
+      ]
+     }
+    },
+    {
+     "text": "یه فضاپیمای شوروی به اسم ونرا سیزده، سال هزار و نهصد و هشتاد و دو روی زهره نشست و عکس گرفت.",
+     "say": "یه فَضاپِیمایِ شوروی به اِسمِ وِنِرا سیزده، سالِ هِزار و نُهصَد و هَشتاد و دو رویِ زُهره نِشَست و عَکس گِرِفت.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "Surface of Venus taken by Venera 13 (panoramic).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Surface_of_Venus_taken_by_Venera_13_%28panoramic%29.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Surface_of_Venus_taken_by_Venera_13_(panoramic).jpg",
+        "checked": "grey rocky flat ground of Venus with part of the Venera 13 lander in the corner"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "USSR Venera 13 1982 - Venus ground recolorized.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/USSR_Venera_13_1982_-_Venus_ground_recolorized.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:USSR_Venera_13_1982_-_Venus_ground_recolorized.jpg",
+        "checked": "colourised orange-brown Venera 13 panorama of Venus ground with the lander edge"
+       }
+      ]
+     }
+    },
+    {
+     "text": "ولی فقط حدود دو ساعت دووم آورد و بعد از گرما و فشار از کار افتاد.",
+     "say": "وَلی فَقَط حُدودِ دو ساعَت دَووم آوُرد و بَعد اَز گَرما و فِشار اَز کار اُفتاد.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "5235953",
+        "url": "https://pixabay.com/get/g3e385fa6e265929d725bf4191bb1048ac23c1d173534d484bded64e42ea249688a9fa4832ff3d35c33d86cb766586527cb51e1bb593286997e0c35f01c9f64f4_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/indoor-time-waiting-classic-mood-5235953/",
+        "checked": "golden sand running out in an hourglass: time running out"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "جواب معمای طلوع",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "حالا وقتشه معمای اول ویدیو رو حل کنیم. یادته گفتم تو هر سال زهره تقریبا دو بار طلوع می‌بینی؟",
+     "say": "حالا وَقتِشه مُعَمّایِ اَوَّلِ ویدیو رو حَل کُنیم. یادِته گُفتَم تو هَر سالِ زُهره تَقریباً دو بار طُلوع می‌بینی؟",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "2391348",
+        "url": "https://pixabay.com/get/g11ca39162413b98b48f92784738137898260c7df1dc7b560a736c8691031ef80423d767f3b732d6a31b01700b150988aae3f52081205f7ed3e630d7b5f65fe33_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/wheat-field-sunset-backlighting-2391348/",
+        "checked": "sun low behind tall grass"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "PIA23791-Venus-RealAndEnhancedContrastViews-20200608 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/PIA23791-Venus-RealAndEnhancedContrastViews-20200608_%28cropped%29.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:PIA23791-Venus-RealAndEnhancedContrastViews-20200608_(cropped).jpg",
+        "checked": "NASA Mariner 10 view of Venus: a cream-white planet fully covered by clouds"
+       }
+      ]
+     },
+     "rehook": true
+    },
+    {
+     "text": "زهره همون‌طور که آروم و برعکس دور خودش می‌چرخه، داره دور خورشید هم می‌گرده.",
+     "say": "زُهره هَمون‌طور که آروم و بَرعَکس دورِ خودِش می‌چَرخه، داره دورِ خورشید هَم می‌گَرده.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "The Phases of Venus.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/The_Phases_of_Venus.jpg/1280px-The_Phases_of_Venus.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Phases_of_Venus.jpg",
+        "checked": "diagram: orbit of Venus around the Sun, Earth below"
+       }
+      ]
+     }
+    },
+    {
+     "text": "این دو تا حرکت با هم جمع می‌شن و خورشید زودتر برمی‌گرده سر جاش.",
+     "say": "این دو تا حَرَکَت با هَم جَمع می‌شَن و خورشید زودتَر بَرمی‌گَرده سَرِ جاش.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "429453",
+        "url": "https://pixabay.com/get/gec1785e11bd45622af61067e4bfb8675cde5872e77b498167e75a314a29fec728d5f04dd1c4c679b90d22d1c0e6b163a43a38217881538a70dea13a19325a830_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/top-move-rotate-multicoloured-429453/",
+        "checked": "spinning striped top"
+       },
+       {
+        "provider": "pixabay",
+        "id": "11111",
+        "url": "https://pixabay.com/get/g1703fb33d4026f96b35f721fccf01b13248deaf8cd3c69c9996aafbf2ee7f427a71a1e89aabbf0fe673360ae2f296ed6_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/solar-system-planets-11111/",
+        "checked": "Sun with planets on circular orbits"
+       }
+      ]
+     }
+    },
+    {
+     "text": "برای همین از یه طلوع تا طلوع بعدی، فقط حدود صد و هفده روز زمینی طول می‌کشه.",
+     "say": "بَرایِ هَمین اَز یه طُلوع تا طُلوعِ بَعدی، فَقَط حُدودِ صَد و هِفده روزِ زَمینی طول می‌کِشه.",
+     "visual": {
+      "type": "stat",
+      "value": "۱۱۷ روز",
+      "label": "از یک طلوع تا طلوع بعدی روی زهره"
+     },
+     "sfx": "impact"
+    },
+    {
+     "text": "پس یه سال زهره، یعنی دویست و بیست و پنج روز، تقریبا دو تا طلوع داره!",
+     "say": "پَس یه سالِ زُهره، یَعنی دِویست و بیست و پَنج روز، تَقریباً دو تا طُلوع داره!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "2428560",
+        "url": "https://pixabay.com/get/g59879841f4b0d85c0a4a230ae3f0353f596b05e09efd408026d7635a3820dc4f150734b79ba1d9d3d9bb3528e547ce55ab83f971aa092a022d929fcc75cd197e_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/calendar-pay-number-year-date-2428560/",
+        "checked": "calendar page with one day circled in red"
+       },
+       {
+        "provider": "pixabay",
+        "id": "2297961",
+        "url": "https://pixabay.com/get/g251b3ed470ff284c9696d28f412526b4cf72b01cbd19bf7b215b5ff1a25245e2acc2e8f9fb9d5f2c802c2af732ee258343b6d4707a8c4bbf14b6541ec81c99aa_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/mount-fuji-japan-volcano-mountain-2297961/",
+        "checked": "sunrise over mountains"
+       }
+      ]
+     }
+    },
+    {
+     "text": "کوروش بالاخره طلوعشو دید. حالا باید حدود پنجاه و هشت روز صبر کنه تا خورشید غروب کنه!",
+     "say": "کوروش بالاخَره طُلوعِشو دید. حالا باید حُدودِ پَنجاه و هَشت روز صَبر کُنه تا خورشید غُروب کُنه!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "10242805",
+        "url": "https://pixabay.com/get/g608f148829e730e38d0541788ec0e2a9ec29b323a2046505f54be38c2df49bd0890c2639973c08089365391ca2d470d123440bc5eba4e31dba5a139e5d8a8555_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/vectors/astronaut-space-earth-stars-10242805/",
+        "checked": "cartoon astronaut floating happily among stars"
+       },
+       {
+        "provider": "pixabay",
+        "id": "100367",
+        "url": "https://pixabay.com/get/gf9eb7a1e72ac889a0efb49cd4628b70031c68a1c01fc3f1a2369bf6393daef22fa784117e9ebaa792e4510e08141e55dc5ca1138e741fcd5e41c6ba9a1ffafc4_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/mountains-birds-silhouette-sunset-100367/",
+        "checked": "red sunset with birds"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "معمای امروز",
+   "layer": "game",
+   "beats": [
+    {
+     "text": "حالا یه معما برات دارم: اگه روی زهره هم تولدت بود هم طلوع، کدومش زودتر تکرار می‌شه؟",
+     "say": "حالا یه مُعَمّا بَرات دارَم: اَگه رویِ زُهره هَم تَوَلُّدِت بود هَم طُلوع، کُدومِش زودتَر تِکرار می‌شه؟",
+     "visual": {
+      "type": "keyword",
+      "text": "حدس بزن!",
+      "highlight": "حدس"
+     },
+     "rehook": true,
+     "sfx": "tick"
+    },
+    {
+     "text": "چند ثانیه فکر کن...",
+     "say": "چَند ثانیه فِکر کُن...",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "620397",
+        "url": "https://pixabay.com/get/g7d682fb0ed12539cdf8c42111b061ae7271b85751ed3a4d1156bfa8af71d61ac1300a117739a4de96438ef1a3a30cd96b6aa31628f10f3b72afbc245072acef5_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/new-year-background-hourglass-time-620397/",
+        "checked": "red sand running through an hourglass"
+       }
+      ]
+     }
+    },
+    {
+     "text": "جواب: طلوع! صد و هفده روز بعد دوباره طلوع می‌بینی، ولی تا تولد بعدیت دویست و بیست و پنج روز مونده.",
+     "say": "جَواب: طُلوع! صَد و هِفده روز بَعد دوباره طُلوع می‌بینی، وَلی تا تَوَلُّدِ بَعدیت دِویست و بیست و پَنج روز مونده.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "3130638",
+        "url": "https://pixabay.com/get/g14a72abbe24b933859b5f83eaea4ccfeb61a6ca0d95f3528c8e77d6ffeef9364235c8eda5ab1890e1f2ab55836f1a400c199b273ee6c3b3a45b35653b240a7b6_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/sunlight-nature-outdoors-sunbeam-3130638/",
+        "checked": "sun bursting through trees at sunrise",
+        "caption": "برنده!"
+       },
+       {
+        "provider": "pixabay",
+        "id": "4675587",
+        "url": "https://pixabay.com/get/g9fefa4e7a79a9d17b0a77ff7051e333b3d83351266e51dd13b6732b79c7887933ff2a66c9768b9f0e62a41852e9c3ff4fd473512a1a4c1172a2ec8aa74a6c44f_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/sylvester-new-years-day-4675587/",
+        "checked": "calendar blocks showing 31 December"
+       }
+      ]
+     },
+     "sfx": "reveal"
+    }
+   ]
+  },
+  {
+   "title": "سه نکته",
+   "layer": "summary",
+   "beats": [
+    {
+     "text": "خب، بیا سه تا نکته‌ی امروز رو مرور کنیم.",
+     "say": "خُب، بیا سه تا نُکته‌یِ اِمروز رو مُرور کُنیم.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "Venus, Earth size comparison.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Venus%2C_Earth_size_comparison.jpg/1280px-Venus%2C_Earth_size_comparison.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Venus,_Earth_size_comparison.jpg",
+        "checked": "Venus (orange radar view) next to Earth: almost the same size"
+       }
+      ]
+     }
+    },
+    {
+     "text": "یک: یه چرخش کامل زهره دور خودش، از یه سالش طولانی‌تره.",
+     "say": "یِک: یه چَرخِشِ کامِلِ زُهره دورِ خودِش، اَز یه سالِش طولانی‌تَره.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "240268",
+        "url": "https://pixabay.com/get/g28c0895eed35dd34eab6edf4021778ca39154c8ac279c3af4a2af9aed678c1b368dcfd175d451255f801b01c81b766f7d6e7403da6b2625150a7e6ac18c81def_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/top-to-dance-rotate-move-dance-240268/",
+        "checked": "spinning top in motion"
+       },
+       {
+        "provider": "pixabay",
+        "id": "660670",
+        "url": "https://pixabay.com/get/g2131402c946643b6c82f59e179761f56efd1523b57033bd59256490b2213dbcbfcaa72307c6d4d0123e1b35bbaf17e32aa7d64352a5c37ebe6cca817f41a8e39_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/calendar-date-time-month-week-660670/",
+        "checked": "calendar numbers"
+       }
+      ]
+     }
+    },
+    {
+     "text": "دو: زهره برعکس می‌چرخه و خورشیدش از غرب درمیاد؛ چراش هنوز یه معماست.",
+     "say": "دو: زُهره بَرعَکس می‌چَرخه و خورشیدِش اَز غَرب دَرمیاد؛ چِراش هَنوز یه مُعَمّاست.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "7592447",
+        "url": "https://pixabay.com/get/g635712ea3db5913a922046a59588754a419aeb12d186669980ba4d8998f0b3f556d3e87e80360644188e6b7ca64acc62738f5d2b33ae5035a783d33a88288a49_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/compass-travel-navigation-close-up-7592447/",
+        "checked": "brass compass on an old map"
+       },
+       {
+        "provider": "pixabay",
+        "id": "736885",
+        "url": "https://pixabay.com/get/g3a747d22cf228e331a786801fd2d63d0801e6b5aac5ce08a0ffb7f74e2cdd69987bc18d87f1a0466950a4e963b45482660962535b9e1685ef93ed4d7601f772d_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/new-year-background-tree-sunset-736885/",
+        "checked": "sun glowing behind a lone tree"
+       }
+      ]
+     }
+    },
+    {
+     "text": "سه: جو کلفت و ابرای زهره، اونو داغ‌ترین سیاره‌ی منظومه‌ی شمسی کرده.",
+     "say": "سه: جَوِّ کُلُفت و اَبرایِ زُهره، اونو داغ‌تَرین سَیّاره‌یِ مَنظومه‌یِ شَمسی کَرده.",
+     "visual": {
+      "type": "list",
+      "items": [
+       "روز درازتر از سال",
+       "طلوع از غرب",
+       "داغ‌ترین سیاره"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "با ما همراه باش",
+   "layer": "cta",
+   "beats": [
+    {
+     "text": "اپ کومندی به‌زودی میاد تا با کوروش، میا و ایمان به ماجراهای بیشتری سفر کنی.",
+     "say": "اَپ کومَندی به‌زودی میاد تا با کوروش، میا و ایمان به ماجَراهایِ بیشتَری سَفَر کُنی.",
+     "visual": {
+      "type": "title",
+      "text": "اپ کومندی به‌زودی!",
+      "highlight": "کومندی"
+     }
+    },
+    {
+     "text": "اگه این سفر به زهره رو دوست داشتی، کانالو سابسکرایب کن.",
+     "say": "اَگه این سَفَر به زُهره رو دوست داشتی، کانالو سابسکرایب کُن.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "3122690",
+        "url": "https://pixabay.com/get/g41dbf80be7baf37fd6c6ae1edf5b3b133c6c11c4bc6e2986ca03439b59885b96c6fb6ff657ed4b8f3584c6dac7aa4e560860e3564024348ac2527e0736001018_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/vectors/rocket-science-spaceship-space-3122690/",
+        "checked": "cartoon rocket flying up over white clouds"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "Venus as captured by Mariner 10.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Venus_as_captured_by_Mariner_10.jpg/1280px-Venus_as_captured_by_Mariner_10.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Venus_as_captured_by_Mariner_10.jpg",
+        "checked": "enhanced-colour Venus: thick blue-white cloud streaks wrapping the whole planet"
+       }
+      ]
+     }
+    },
+    {
+     "text": "و تو کامنتا بنویس: اگه یه روز روی زهره بودی، اولین کارت چی بود؟",
+     "say": "و تو کامِنتا بِنِویس: اَگه یه روز رویِ زُهره بودی، اَوَّلین کارِت چی بود؟",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "31569",
+       "url": "https://cdn.pixabay.com/video/2020/01/25/31569-387675206_large.mp4",
+       "checked": "starry night sky with the Milky Way over mountains and a glowing tent"
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

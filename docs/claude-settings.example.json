@@ -12,7 +12,6 @@
       "WebSearch",
       "WebFetch",
       "Read",
-      "Write(work/**)",
       "Edit(work/**)",
       "Edit(data/topics.json)",
       "Edit(config/lexicon_fa.json)"

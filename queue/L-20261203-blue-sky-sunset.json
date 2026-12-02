@@ -1,0 +1,1430 @@
+{
+ "id": "L-20261203-blue-sky-sunset",
+ "kind": "long",
+ "topic_id": "T02",
+ "publish_at": "2026-12-03T15:30:00Z",
+ "playlist": "long",
+ "thumb_text": "غروب آبی مریخ!",
+ "thumb_highlight": "آبی",
+ "upload": {
+  "title": "چرا آسمون بنفش نیست؟ راز رنگ‌های آسمون و غروب آبی مریخ",
+  "description": "چرا آسمون ظهر آبیه، ولی غروب نارنجی و قرمز می‌شه؟ اگه موج بنفش از آبی هم کوتاه‌تره، چرا آسمون بنفش نیست؟ با کوروش، میا و ایمان بالای یه تپه با یه لیوان آب و شیر و یه چراغ‌قوه راز رنگای آسمونو کشف کن، بفهم چرا ابرا سفیدن، و ببین کدوم سیاره غروبش آبیه!\n\n{CHAPTERS}\n\nمنابع:\nNASA Space Place: Why Is the Sky Blue?: https://spaceplace.nasa.gov/blue-sky/\nScientific American: Why is the sky blue? (why not violet): https://www.scientificamerican.com/article/why-is-the-sky-blue\nBritannica: Rayleigh scattering: https://www.britannica.com/science/Rayleigh-scattering\nMet Office: Why are clouds white?: https://www.metoffice.gov.uk/weather/learn-about/weather/types-of-weather/clouds/why-are-clouds-white\nNASA Goddard: Rayleigh and Mie scattering (cloud droplets 100-1000x the wavelength): https://acd-ext.gsfc.nasa.gov/anonftp/acd/daac_ozone/Lecture4/Text/Lecture_4/raymie.html\nNASA JPL: NASA's Curiosity Rover Views Serene Sundown on Mars (2015): https://www.jpl.nasa.gov/news/nasas-curiosity-rover-views-serene-sundown-on-mars/\nUCAR Center for Science Education: Blue Skies and Red Sunsets (milk-in-water demo): https://scied.ucar.edu/activity/blue-skies-and-red-sunsets\nNASA Glenn: The Moon (sky always black): https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/moon/\n\n#کومندی #آسمون #دانستنی",
+  "tags": [
+   "کومندی",
+   "چرا آسمان آبی است",
+   "آسمون آبی",
+   "غروب خورشید",
+   "غروب نارنجی",
+   "پراکندگی ریلی",
+   "رنگ آسمان",
+   "ابرها چرا سفیدن",
+   "غروب آبی مریخ",
+   "مریخ",
+   "نور و رنگ",
+   "دانستنی",
+   "علوم برای نوجوانان",
+   "بازی آموزشی",
+   "کوروش میا ایمان",
+   "why is the sky blue",
+   "Rayleigh scattering",
+   "blue sunset on Mars",
+   "koumandi"
+  ],
+  "hashtags": [
+   "#کومندی",
+   "#آسمون",
+   "#دانستنی"
+  ],
+  "pinned_comment": "معما رو درست حدس زدی؟ 🌙 حالا بگو: قشنگ‌ترین غروبی که دیدی کجا بود و چه رنگی بود؟ 👇"
+ },
+ "sources": [
+  {
+   "title": "NASA Space Place: Why Is the Sky Blue?",
+   "url": "https://spaceplace.nasa.gov/blue-sky/"
+  },
+  {
+   "title": "Scientific American: Why is the sky blue? (why not violet)",
+   "url": "https://www.scientificamerican.com/article/why-is-the-sky-blue"
+  },
+  {
+   "title": "Britannica: Rayleigh scattering",
+   "url": "https://www.britannica.com/science/Rayleigh-scattering"
+  },
+  {
+   "title": "Met Office: Why are clouds white?",
+   "url": "https://www.metoffice.gov.uk/weather/learn-about/weather/types-of-weather/clouds/why-are-clouds-white"
+  },
+  {
+   "title": "NASA Goddard: Rayleigh and Mie scattering (cloud droplets 100-1000x the wavelength)",
+   "url": "https://acd-ext.gsfc.nasa.gov/anonftp/acd/daac_ozone/Lecture4/Text/Lecture_4/raymie.html"
+  },
+  {
+   "title": "NASA JPL: NASA's Curiosity Rover Views Serene Sundown on Mars (2015)",
+   "url": "https://www.jpl.nasa.gov/news/nasas-curiosity-rover-views-serene-sundown-on-mars/"
+  },
+  {
+   "title": "UCAR Center for Science Education: Blue Skies and Red Sunsets (milk-in-water demo)",
+   "url": "https://scied.ucar.edu/activity/blue-skies-and-red-sunsets"
+  },
+  {
+   "title": "NASA Glenn: The Moon (sky always black)",
+   "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/moon/"
+  }
+ ],
+ "from_shorts": [
+  "TG-144"
+ ],
+ "pronunciation_checked": [
+  "سَیّاره، مِرّیخ (Mars), سُرخ (red), not سَرخ",
+  "سَر in سَرِش / سَرِت (head), not سِر",
+  "می‌کِشه (draws), not می‌کُشه (kills)",
+  "دَر واقِع (in fact), not دُر",
+  "پُر (full), not پَر; پُررَنگ‌تَر",
+  "ذَرّه / ذَرّه‌ها (particles)",
+  "طِی (travel through)",
+  "عُمر (lifetime), not عَمر",
+  "کُلُفت (thick), کُلِ (whole), not کَل",
+  "آخِرِ ویدیو (end of the video) vs تا آخَر / آخَرِش (colloquial)",
+  "اَوَّل / اَوَّلِ (first)",
+  "یِک (one) in the summary; یِهو (suddenly)",
+  "بُلَند (long), not بِلَند",
+  "قِرمِز، نارِنجی، بَنَفش، سِفید، صورَتی، خاکِستَری (colours)",
+  "numbers: هِزار و هَشتصَد و هَفتاد و یِک (1871), دو هِزار و پونزده (2015), صَد تا هِزار بَرابَر",
+  "foreign/scientific: پَراکَندِگیِ رِیلی، لُرد رِیلی، مولِکول، نیتروژِن، اُکسیژِن، مَنشور، اِنگلیسی، کامِنت، سابسکرایب، اَپ کومَندی (lexicon)",
+  "names/terms: مِرّیخ‌نَوَردِ کُنجکاوی (Curiosity rover), فَضانَوَردا، رَنگین‌کَمون",
+  "colloquial verbs marked: می‌شَن، می‌رَن، می‌کُنَن، می‌تابونَن، نِمی‌ذارَن، می‌گَم، بِمون، بِذار، بِنِویس",
+  "ezafe kasra marked: رازِ رَنگایِ آسِمون، نورِ سِفیدِ خورشید، موجِ قِرمِز، موجایِ کوتاهِ آبی، مولِکولایِ نیتروژِن، دانِشمَندِ اِنگلیسی، رویِ ماه، سَیّاره‌یِ سُرخ، هاله‌یِ آبی، غُروبِ نارِنجیِ زَمین، قَطره‌هایِ ریزِ آب، اَبرِ بارونی، لیوانِ آب، عَکسِ غُروبِ عُمرِشون",
+  "tanwin: تَقریباً (on screen without tanwin)"
+ ],
+ "scenes": [
+  {
+   "title": "آسمونی که رنگ عوض می‌کنه",
+   "layer": "hook",
+   "beats": [
+    {
+     "text": "می‌دونستی یه سیاره هست که غروبش آبیه؟ درست برعکس زمین!",
+     "say": "می‌دونِستی یه سَیّاره هست که غُروبِش آبیه؟ دُرُست بَرعَکسِ زَمین!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "TwoWorldsOneSun.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/TwoWorldsOneSun.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:TwoWorldsOneSun.jpg",
+        "checked": "side by side: orange sunset on Earth (left) and a pale blue sunset glow on Mars (right)",
+        "caption": "زمین و مریخ"
+       },
+       {
+        "provider": "pixabay",
+        "id": "11012",
+        "url": "https://pixabay.com/get/g62343bce5c014907e97e494585f6c47de43a84d5cefe9d521163958ded1dff443046e2676902e92df1a37c4b76a49a0b_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/mars-red-planet-planet-space-11012/",
+        "checked": "the red planet Mars as a full globe"
+       }
+      ]
+     },
+     "sfx": "riser"
+    },
+    {
+     "text": "آخر ویدیو می‌گم کدوم سیاره‌ست و چرا غروبش آبیه. پس تا آخر بمون!",
+     "say": "آخِرِ ویدیو می‌گَم کُدوم سَیّاره‌ست و چِرا غُروبِش آبیه. پَس تا آخَر بِمون!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "5021238",
+        "url": "https://pixabay.com/get/g0363567c8a1cf19f8ed8133e94c058e8622308b886b7418a3574bca6392307f50073af9f7e6b78e27fd1d984674462a0222a873e0dd11328f0705dfaa2087cbe_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/vectors/the-universe-icon-symbol-a-month-5021238/",
+        "checked": "cartoon set of planets, a rocket, a satellite and a UFO on black: which planet?"
+       }
+      ]
+     },
+     "rehook": true,
+     "sfx": "tick"
+    },
+    {
+     "text": "حالا یه سؤال: آسمون خودمون چرا ظهر آبیه، غروب نارنجی و قرمز، شب هم سیاه؟",
+     "say": "حالا یه سُؤال: آسِمونِ خودِمون چِرا ظُهر آبیه، غُروب نارِنجی و قِرمِز، شَب هَم سیاه؟",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "190335",
+       "url": "https://cdn.pixabay.com/video/2023/11/23/190335-887815694_small.mp4",
+       "checked": "timelapse: blue sky with streaky white clouds while the sun goes down to the horizon"
+      }
+     }
+    },
+    {
+     "text": "نور خورشید که همیشه همونه! پس این رنگا از کجا میان؟",
+     "say": "نورِ خورشید که همیشه هَمونه! پَس این رَنگا از کُجا میان؟",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "49520",
+        "url": "https://pixabay.com/get/g7d2f8eb62e9e596f5f6ba7092251de74db975fd6d49e421498735a1c834608d4dd005de67a627250132afa05704a1adf_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/clouds-sky-atmosphere-blue-sky-49520/",
+        "checked": "bright blue daytime sky with small white clouds",
+        "caption": "ظهر"
+       },
+       {
+        "provider": "pixabay",
+        "id": "8401670",
+        "url": "https://pixabay.com/get/g4fb66a1984455af0bf88429f1d2857eaa8f507acbb4387371fe50b928aa3e1774ebed59f9b2a2810b9ac00c851233e979b94e504b82dcfe7ddd54589672b25fb_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/sunset-mountains-clouds-weather-8401670/",
+        "checked": "orange and red sunset sky over dark hills",
+        "caption": "غروب"
+       },
+       {
+        "provider": "pixabay",
+        "id": "1866822",
+        "url": "https://pixabay.com/get/gdd03a697be3c16c5effa747cfe4163fed234da58478d72fe85e56dcfb28b3f6e8a0aae7cbc2628b3e482cf8ac43abcfdd4374e4ed6300778b2b8e40589446f89_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/astronomy-constellation-dark-1866822/",
+        "checked": "black night sky with the Milky Way over trees",
+        "caption": "شب"
+       }
+      ]
+     }
+    },
+    {
+     "text": "امروز با کوروش، میا و ایمان می‌ریم راز رنگای آسمونو کشف کنیم.",
+     "say": "امروز با کوروش، میا و ایمان می‌ریم رازِ رَنگایِ آسِمونو کَشف کُنیم.",
+     "visual": {
+      "type": "title",
+      "text": "راز رنگ‌های آسمون",
+      "highlight": "رنگ‌های آسمون"
+     }
+    }
+   ]
+  },
+  {
+   "title": "آزمایش بالای تپه",
+   "layer": "story",
+   "beats": [
+    {
+     "text": "یه روز تابستون، کوروش، میا و ایمان کوله‌پشتی بستن و رفتن بالای یه تپه.",
+     "say": "یه روزِ تابِستون، کوروش، میا و ایمان کوله‌پُشتی بَستَن و رَفتَن بالایِ یه تَپّه.",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "285746",
+       "url": "https://cdn.pixabay.com/video/2025/06/13/285746_large.mp4",
+       "checked": "a hiker walking up a rocky trail on a green mountain slope"
+      }
+     },
+     "sfx": "whoosh"
+    },
+    {
+     "text": "هدفشون یه چیزه: می‌خوان قشنگ‌ترین عکس غروب عمرشونو بگیرن!",
+     "say": "هَدَفِشون یه چیزه: می‌خوان قَشَنگ‌تَرین عَکسِ غُروبِ عُمرِشونو بِگیرَن!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "9026381",
+        "url": "https://pixabay.com/get/g3176da44dc2e469c150b56134479c48db198581fe20bd7600130d8a184d7a5557e29bf27f05983a0e2853e208df5d4e0650ff7faf0ca37b194f311582859b1aa_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/vectors/hill-tree-mountain-landscape-9026381/",
+        "checked": "cartoon green hills with a path winding up, blue sky"
+       },
+       {
+        "provider": "pixabay",
+        "id": "3171905",
+        "url": "https://pixabay.com/get/g0f315e15104df488e2109d8eed95999536e848d2c20d5a30d5eb8f6addfea787cb26c357f140fa69a0fa84a3dcb91d0b44acae5636a10c5681ec2ff40f351963_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/vectors/kids-drawing-scribble-lines-girl-3171905/",
+        "checked": "group of happy cartoon kids drawn like stickers"
+       }
+      ]
+     }
+    },
+    {
+     "text": "هنوز ظهره و آسمون اون‌قدر آبیه که انگار یکی رنگش کرده.",
+     "say": "هَنوز ظُهره و آسِمون اون‌قَدر آبیه که انگار یکی رَنگِش کَرده.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "4215608",
+        "url": "https://pixabay.com/get/g4ae33a163ff7ca1d2e32190d6c8bac01af7a67bee799aabba0dcecf3111e6372149c0a28fbdade689f3f43f7a22a635beca485b5465182095d4da2ee7a9e17c1_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/clouds-nature-sky-cumulus-weather-4215608/",
+        "checked": "deep blue sky with big white cumulus clouds"
+       },
+       {
+        "provider": "pixabay",
+        "id": "5534319",
+        "url": "https://pixabay.com/get/geaa9ac529d5016192b42b2955312258880b680dc936fe5881b01c540234f6f6e034f7e673462ae397526d114e37811b6832c8e8df597574c881d56955fe94a57_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/sky-clouds-forms-air-atmosphere-5534319/",
+        "checked": "clear turquoise-blue sky with small white clouds"
+       }
+      ]
+     }
+    },
+    {
+     "text": "ایمان یهو می‌پرسه: «چرا آسمون آبیه؟ هوا که رنگی نیست!»",
+     "say": "ایمان یِهو می‌پُرسه: «چِرا آسِمون آبیه؟ هَوا که رَنگی نیست!»",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "9080432",
+        "url": "https://pixabay.com/get/g0abada85e92a6b2031f055d1dfe9d09752cfe111b0540c6e7159c190f3e99d4a16d4df5a6a421e929a6c416315e914595140f2d7ef947e4f90ac63dbc45c7864_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/vectors/student-confused-question-cartoon-9080432/",
+        "checked": "cartoon boy holding his chin, puzzled, with a yellow question mark"
+       }
+      ]
+     }
+    },
+    {
+     "text": "کوروش شونه بالا میندازه. میا هم فکر می‌کنه، ولی جوابی پیدا نمی‌کنه.",
+     "say": "کوروش شونه بالا میندازه. میا هَم فِکر می‌کُنه، ولی جَوابی پِیدا نِمی‌کُنه.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "32379",
+        "url": "https://pixabay.com/get/g8bcee62b76663ea520e9e5742fa90f47d4727801e853e2e2bf0b3abb8b7cdddc7a59a5da77455365990e8c53fd69a0a7_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/vectors/kid-boy-child-question-mark-32379/",
+        "checked": "cartoon boy thinking with a green question mark"
+       },
+       {
+        "provider": "pixabay",
+        "id": "2519654",
+        "url": "https://pixabay.com/get/g43111f406f249bb19406644fb2b7dd591e802ebdb6b26769a673e0f086330900cc5ff8ed35cfb60c388624d8d7a5ba21496c38514a859a357a0f32147ac0a618_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/vectors/questions-man-head-success-lamp-2519654/",
+        "checked": "two silhouette heads: one with question marks, one with light bulbs"
+       }
+      ]
+     }
+    },
+    {
+     "text": "یهو میا یه فکر باحال به سرش می‌زنه: «بیاین یه آزمایش کنیم!»",
+     "say": "یِهو میا یه فِکرِ باحال به سَرِش می‌زَنه: «بیاین یه آزمایش کُنیم!»",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "5998564",
+        "url": "https://pixabay.com/get/g1ed624f3f1b878272ae91a1da8b7e363893d459577bd2aae31c0bf6bc85d8c65f92098a2047afb1f1149ea2a46dda262897a92b6ff9bd35b91b1540c619faa2f_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/vectors/flashlight-light-cartoon-5998564/",
+        "checked": "cartoon flashlight switched on"
+       }
+      ]
+     },
+     "rehook": true,
+     "sfx": "pop"
+    },
+    {
+     "text": "یه لیوان آب، چند قطره شیر، و یه چراغ‌قوه. همین!",
+     "say": "یه لیوانِ آب، چَند قَطره شیر، و یه چِراغ‌قوه. هَمین!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "5754982",
+        "url": "https://pixabay.com/get/g904ac1f90a0a4342dd05af1cee271d21cddfb40c7b1dd60f9c983b89df312e94e82f56a7c618e2c83c7357f7abd7304168d1bef95547efef436726f7b3a4a83a_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/milk-juice-rope-drinks-beverages-5754982/",
+        "checked": "glasses of milk and juice on a table",
+        "caption": "آب و شیر"
+       },
+       {
+        "provider": "pixabay",
+        "id": "3770625",
+        "url": "https://pixabay.com/get/g336f47cf7ed3cd41d54f4b769a7a5dad5964a7766260f9c42d66f6de3e1b71e0bdd8078b32299414af17b37909c54cca41cab024ab453eb7dd48d68074c3bb8b_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/flashlight-hand-led-light-bright-3770625/",
+        "checked": "hand holding a switched-on flashlight",
+        "caption": "چراغ‌قوه"
+       }
+      ]
+     }
+    },
+    {
+     "text": "نور چراغ‌قوه رو از بغل می‌تابونن. آب شیری یه کم آبی‌رنگ دیده می‌شه.",
+     "say": "نورِ چِراغ‌قوه رو از بَغَل می‌تابونَن. آبِ شیری یه کَم آبی‌رَنگ دیده می‌شه.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "3770623",
+        "url": "https://pixabay.com/get/ge536ed8bb331a918572afe2f81a79ac2e594ae5321bbc5603b0375f81bfa31c55f24da2265ce4e84caf13c010e891d1c008b9faaeb9ec9041ae100f2705f74f7_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/flashlight-led-light-bright-3770623/",
+        "checked": "silver flashlight shining a white beam sideways"
+       }
+      ],
+      "labels": [
+       {
+        "text": "نور از بغل",
+        "x": 70,
+        "y": 40
+       }
+      ]
+     }
+    },
+    {
+     "text": "ولی وقتی از اون‌ور لیوان به چراغ نگاه می‌کنن، نورش نارنجی شده! چی شد؟",
+     "say": "ولی وَقتی از اون‌وَرِ لیوان به چِراغ نِگاه می‌کُنَن، نورِش نارِنجی شُده! چی شُد؟",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "3770625",
+        "url": "https://pixabay.com/get/g336f47cf7ed3cd41d54f4b769a7a5dad5964a7766260f9c42d66f6de3e1b71e0bdd8078b32299414af17b37909c54cca41cab024ab453eb7dd48d68074c3bb8b_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/flashlight-hand-led-light-bright-3770625/",
+        "checked": "flashlight beam pointing at the viewer"
+       },
+       {
+        "provider": "pixabay",
+        "id": "1867285",
+        "url": "https://pixabay.com/get/ga150110f70e936f726f2d4a03dcb92a293da5749ee0f4f055839c4aff846a05db698702b8e99e6d1456575ffbc480b03b8b94240320926af2adec3035c5c780c_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/ocean-sea-waves-dawn-dusk-1867285/",
+        "checked": "orange sun glowing low over water",
+        "caption": "نارنجی!"
+       }
+      ]
+     },
+     "rehook": true,
+     "sfx": "reveal"
+    }
+   ]
+  },
+  {
+   "title": "نور سفید، یه عالمه رنگ",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "خب، بذار رازشو بگم. نور سفید خورشید در واقع قاطی همه‌ی رنگاست.",
+     "say": "خب، بِذار رازِشو بِگَم. نورِ سِفیدِ خورشید دَر واقِع قاطیِ همه‌یِ رَنگاست.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "6174502",
+        "url": "https://pixabay.com/get/ga8ad46aafaba0d41e1ef4164bc911c18b16ecaad67f25e9c85be3b234efb917074e424758deab6d349fa8a957de1c5e00d50ef6ecdb328cec28a7bc7f340eb3f_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/prism-light-spectrum-optics-6174502/",
+        "checked": "glass prism splitting a white beam into a rainbow spectrum"
+       }
+      ],
+      "labels": [
+       {
+        "text": "نور سفید",
+        "x": 15,
+        "y": 50
+       },
+       {
+        "text": "همه‌ی رنگا",
+        "x": 85,
+        "y": 45
+       }
+      ]
+     }
+    },
+    {
+     "text": "اگه از یه منشور ردش کنی، یا بعد از بارون به آسمون نگاه کنی، رنگاشو جدا جدا می‌بینی.",
+     "say": "اگه از یه مَنشور رَدِش کُنی، یا بَعد از بارون به آسِمون نِگاه کُنی، رَنگاشو جُدا جُدا می‌بینی.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1657557",
+        "url": "https://pixabay.com/get/g969df8650d3802d404e9d64d870d4c35b7f75a4e6ce0b6d54cd12044b61041f1869e808609e146890c0a8c935102e1d91189547b6b4c51004f48531857504031_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/rainbow-color-spectrum-solar-mirror-1657557/",
+        "checked": "rainbow-coloured light band falling on a grey surface",
+        "caption": "منشور"
+       },
+       {
+        "provider": "pixabay",
+        "id": "5962082",
+        "url": "https://pixabay.com/get/g23e3ab60dcfdbad80752d08d920219a3b84acce3013f7ee5c4d9212ab74c4cf35bf0c697a51af7b52b6e61b5c9f9cee267e785816bb9075c7e6c03e082951c82_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/rainbow-clouds-road-trees-meadow-5962082/",
+        "checked": "rainbow over a field under a cloudy sky",
+        "caption": "رنگین‌کمون"
+       }
+      ]
+     }
+    },
+    {
+     "text": "هر رنگ مثل یه موجه. موج قرمز بلنده، موج آبی کوتاه و ریز.",
+     "say": "هَر رَنگ مِثلِ یه موجه. موجِ قِرمِز بُلَنده، موجِ آبی کوتاه و ریز.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1526374",
+        "url": "https://pixabay.com/get/g9474f4fb4b661afc72f1bf36509629308fa3aa3263d19c26ea1c5f97213ad38b8c6c72067742553629eb2a7929f9e7cd29fc22e12390eb82fa0d9b651c778489_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/vectors/electromagnetic-waves-wave-length-1526374/",
+        "checked": "diagram of a light wave with the wavelength marked by lambda"
+       }
+      ]
+     }
+    },
+    {
+     "text": "هوا هم پر از ذره‌های خیلی خیلی ریزه، یعنی مولکولای نیتروژن و اکسیژن.",
+     "say": "هَوا هَم پُر از ذَرّه‌هایِ خِیلی خِیلی ریزه، یَعنی مولِکولایِ نیتروژِن و اُکسیژِن.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "92968",
+        "url": "https://pixabay.com/get/g8250a30efe16f0630abf6b6aad5ea3c5e60d75999d094747cf4ab5a123d9caf1abe20682f91052cee9d031925c170821_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/hurricane-earth-satellite-tracking-92968/",
+        "checked": "Earth seen from orbit: the thin blue layer of air at the edge",
+        "caption": "هوای زمین"
+       },
+       {
+        "provider": "pixabay",
+        "id": "4989678",
+        "url": "https://pixabay.com/get/g11ad116bb3395c98569d64285577dafa3fe1844779136cc36fdb6fa71359a37fd256a1dc9ce58bd9439a8f434425403c08aee6788f712268a9f68ef6b8468c77_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/vectors/science-physics-atom-nuclear-4989678/",
+        "checked": "simple atom symbol icon on green",
+        "caption": "ذره‌های ریز"
+       }
+      ]
+     }
+    },
+    {
+     "text": "وقتی نور خورشید به این مولکولا می‌خوره، موجای کوتاه آبی خیلی بیشتر به این‌ور و اون‌ور پخش می‌شن.",
+     "say": "وَقتی نورِ خورشید به این مولِکولا می‌خوره، موجایِ کوتاهِ آبی خِیلی بیشتَر به این‌وَر و اون‌وَر پَخش می‌شَن.",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "92442",
+       "url": "https://cdn.pixabay.com/video/2021/10/18/92442-635675699_small.mp4",
+       "checked": "deep blue sky with white clouds drifting"
+      }
+     }
+    },
+    {
+     "text": "این آبی پخش‌شده از هر طرف آسمون به چشم ما می‌رسه. واسه همین کل آسمون آبی دیده می‌شه!",
+     "say": "این آبیِ پَخش‌شُده از هَر طَرَفِ آسِمون به چَشمِ ما می‌رِسه. واسه هَمین کُلِ آسِمون آبی دیده می‌شه!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "7050884",
+        "url": "https://pixabay.com/get/gecf8181abc0a4b606d0ead8be64c836e0136aa8747bc90458c51e294a558a0125ec2956ffb87749b430973fafedd96a833b6feaa51567a88bbe9a36a8b3420ca_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/clouds-sky-atmosphere-blue-sky-7050884/",
+        "checked": "wide blue sky with white clouds"
+       },
+       {
+        "provider": "pixabay",
+        "id": "97453",
+        "url": "https://pixabay.com/get/g6af5bf7c4964d9015ba9d48a016665f28e8b06b191c9fdbc947513bc53521d01e5722a73ea0f9f99560c0bcfa85e185e_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/clouds-sky-atmosphere-sunrays-97453/",
+        "checked": "sunbeams fanning out behind a white cloud in blue sky"
+       }
+      ]
+     }
+    },
+    {
+     "text": "به این پدیده می‌گن «پراکندگی ریلی».",
+     "say": "به این پَدیده می‌گَن «پَراکَندِگیِ رِیلی».",
+     "visual": {
+      "type": "keyword",
+      "text": "پراکندگی ریلی",
+      "highlight": "ریلی"
+     }
+    },
+    {
+     "text": "اسمش از یه دانشمند انگلیسیه به اسم لرد ریلی، که سال هزار و هشتصد و هفتاد و یک این رازو با ریاضی توضیح داد.",
+     "say": "اسمِش از یه دانِشمَندِ اِنگلیسیه به اسمِ لُرد رِیلی، که سالِ هِزار و هَشتصَد و هَفتاد و یِک این رازو با ریاضی توضیح داد.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "John William Strutt (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/John_William_Strutt_%28cropped%29.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:John_William_Strutt_(cropped).jpg",
+        "checked": "black-and-white portrait of John William Strutt, Lord Rayleigh"
+       }
+      ],
+      "labels": [
+       {
+        "text": "لرد ریلی",
+        "x": 50,
+        "y": 88
+       }
+      ]
+     }
+    },
+    {
+     "text": "تو آزمایش بچه‌ها هم، ذره‌های ریز شیر یه کاری شبیه همینو می‌کردن.",
+     "say": "تو آزمایشِ بَچه‌ها هَم، ذَرّه‌هایِ ریزِ شیر یه کاری شَبیهِ هَمینو می‌کَردَن.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1526211",
+        "url": "https://pixabay.com/get/g70b2f2e0e1383eb2349779c1a8d0fdb487b806958198ab4308953f08e32ba5a9a1bdb403b563dc0c2ad38692828f30ca74d2a71861d734a8635738e146fa1e93_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/coffee-water-cake-the-cake-plate-1526211/",
+        "checked": "glass of water next to a small milk jug on a tray"
+       },
+       {
+        "provider": "pixabay",
+        "id": "3770623",
+        "url": "https://pixabay.com/get/ge536ed8bb331a918572afe2f81a79ac2e594ae5321bbc5603b0375f81bfa31c55f24da2265ce4e84caf13c010e891d1c008b9faaeb9ec9041ae100f2705f74f7_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/flashlight-led-light-bright-3770623/",
+        "checked": "flashlight shining a beam"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "پس چرا بنفش نه؟",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "ولی صبر کن! موج بنفش از آبی هم کوتاه‌تره. پس چرا آسمون بنفش نیست؟",
+     "say": "ولی صَبر کُن! موجِ بَنَفش از آبی هَم کوتاه‌تَره. پَس چِرا آسِمون بَنَفش نیست؟",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "2815020",
+        "url": "https://pixabay.com/get/g180deb92c2f4fc6913d0b52c7f67e84114b369501516581256d86368657135d9b413ee2ff338eb819ae1cca545b1b791656665e199093b6dd939324a3962297c_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/sky-clouds-cloudy-sky-weather-2815020/",
+        "checked": "purple-tinted clouds filling the sky",
+        "caption": "بنفش؟"
+       },
+       {
+        "provider": "pixabay",
+        "id": "1595580",
+        "url": "https://pixabay.com/get/gfbcfa3c1bf5e4f497b2f16b087d0df718c1b4717805901c209b0f56a2043f9db9abf7fcbda82264bce1c77480c0cb0a6543c5773bfdec717eb8e9c59c3aef38b_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/lavender-field-cypress-avenue-1595580/",
+        "checked": "purple lavender field under a blue sky"
+       }
+      ]
+     },
+     "rehook": true,
+     "sfx": "tick"
+    },
+    {
+     "text": "راستش بنفش هم پخش می‌شه، حتی یه کم بیشتر از آبی!",
+     "say": "راستِش بَنَفش هَم پَخش می‌شه، حَتّی یه کَم بیشتَر از آبی!",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "322117",
+       "url": "https://cdn.pixabay.com/video/2025/12/15/322117_large.mp4",
+       "checked": "bright blue sky with small white cloud puffs moving"
+      }
+     }
+    },
+    {
+     "text": "ولی تو نور خورشید، از اول بنفش کمتر از آبیه.",
+     "say": "ولی تو نورِ خورشید، از اَوَّل بَنَفش کَمتَر از آبیه.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "414199",
+        "url": "https://pixabay.com/get/g2d6c540765f0ee0d322acc8b467af5387d4dc0981aec7aa545aeba54ea144002d532c8cede884a21b4fe87a0462692c9cc59c0d70dee29f46293ba94f94feb61_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/sky-clouds-sunlight-atmosphere-414199/",
+        "checked": "sun shining from behind a white cloud with rays"
+       },
+       {
+        "provider": "pixabay",
+        "id": "9928291",
+        "url": "https://pixabay.com/get/g43d4220cf2a463c3aad6f37e866a5eb5678b1f8a9b1c461572d787b8e6af006b99648886a74b4fb159059db16d02076b7ad171ed56026b8d8f281568eb0d5edc_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/neon-stars-space-abstract-rainbow-9928291/",
+        "checked": "spectrum band of colours"
+       }
+      ]
+     }
+    },
+    {
+     "text": "تازه، چشم ما به آبی خیلی حساس‌تره تا بنفش.",
+     "say": "تازه، چَشمِ ما به آبی خِیلی حَسّاس‌تَره تا بَنَفش.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1173863",
+        "url": "https://pixabay.com/get/gd5ebf3bfc53ed673680dcfa4dcadf21b80680ee91ce7b69baa6261cf8a8e23fe9f91b084ef2e2d32d330050b035a4598b71b8d073b73078cfd26ffface4d1979_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/eye-blue-eye-iris-pupil-eyeball-1173863/",
+        "checked": "close-up of a bright blue human eye"
+       },
+       {
+        "provider": "pixabay",
+        "id": "9266169",
+        "url": "https://pixabay.com/get/gd6ff4cf3594992b355f53c718d12e74b56d7a7cbf9c0876a83e2d3979599ec65d3e198f99c18e028016772c5ddc713dc311720a01490acb9ff48df34a14ffde1_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/eye-vision-sight-macrography-9266169/",
+        "checked": "close-up of a green-brown human eye"
+       }
+      ]
+     }
+    },
+    {
+     "text": "نتیجه؟ مغز ما آسمونو آبی می‌بینه، نه بنفش.",
+     "say": "نَتیجه؟ مَغزِ ما آسِمونو آبی می‌بینه، نه بَنَفش.",
+     "visual": {
+      "type": "compare",
+      "left": "آبی: بیشتر، چشم حساس‌تر",
+      "right": "بنفش: کمتر",
+      "verdict": "left"
+     }
+    }
+   ]
+  },
+  {
+   "title": "غروب نارنجی",
+   "layer": "story",
+   "beats": [
+    {
+     "text": "حالا برگردیم بالای تپه. خورشید آروم‌آروم داره میره پایین.",
+     "say": "حالا بَرگَردیم بالایِ تَپّه. خورشید آروم‌آروم داره میره پایین.",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "331030",
+       "url": "https://cdn.pixabay.com/video/2026/01/28/331030_small.mp4",
+       "checked": "sun low near the horizon behind a bare tree, warm evening sky"
+      }
+     },
+     "sfx": "whoosh"
+    },
+    {
+     "text": "ایمان می‌گه: «ا! آسمون داره نارنجی می‌شه؛ درست مثل نور چراغ‌قوه تو لیوان!»",
+     "say": "ایمان می‌گه: «اِ! آسِمون داره نارِنجی می‌شه؛ دُرُست مِثلِ نورِ چِراغ‌قوه تو لیوان!»",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "164989",
+        "url": "https://pixabay.com/get/g6d483c7f95b789cc84b8cdf652af8d039fdb23133c371423384a907b6bcead6687bdc4b5808dbb6badefe2bc23001ec07243091e77e7aff101c87e85753b145a_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/sea-sunset-boat-dusk-ocean-water-164989/",
+        "checked": "blazing orange sunset clouds over a lake"
+       },
+       {
+        "provider": "pixabay",
+        "id": "5426755",
+        "url": "https://pixabay.com/get/g7392e2bb4e8e728696d077014e9549cc87f1fe8459d0d9092f124e478be83994e55d6437fc77d94d0baa7926fb1c5692881fe50a0887692241e71bd356b54765_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/landscape-deer-mountain-nature-5426755/",
+        "checked": "cartoon hills at sunset with an orange sun"
+       }
+      ]
+     }
+    },
+    {
+     "text": "میا یه نقاشی می‌کشه: ظهر، نور خورشید یه راه کوتاه از هوا رو طی می‌کنه تا به ما برسه.",
+     "say": "میا یه نَقّاشی می‌کِشه: ظُهر، نورِ خورشید یه راهِ کوتاه از هَوا رو طِی می‌کُنه تا به ما بِرِسه.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "92968",
+        "url": "https://pixabay.com/get/g8250a30efe16f0630abf6b6aad5ea3c5e60d75999d094747cf4ab5a123d9caf1abe20682f91052cee9d031925c170821_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/hurricane-earth-satellite-tracking-92968/",
+        "checked": "Earth from orbit: the air is only a thin blue layer"
+       }
+      ],
+      "labels": [
+       {
+        "text": "لایه‌ی نازک هوا",
+        "x": 50,
+        "y": 12
+       }
+      ]
+     }
+    },
+    {
+     "text": "ولی غروب، خورشید پایین آسمونه و نورش باید یه راه خیلی طولانی‌تر از توی هوا بیاد.",
+     "say": "ولی غُروب، خورشید پایینِ آسِمونه و نورِش باید یه راهِ خِیلی طولانی‌تَر از تویِ هَوا بیاد.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "3533173",
+        "url": "https://pixabay.com/get/g652bf5dc88621bd1ce4abc2259f12f9007d05f9691356ad88f2664d38a061d3c4e1619073dfbb8ad647041194f469fa2f997ebb6e3acb661ad4bf24ed8e4ba20_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/sunrise-sun-clouds-sky-mood-3533173/",
+        "checked": "orange sun just above the horizon"
+       },
+       {
+        "provider": "pixabay",
+        "id": "9842371",
+        "url": "https://pixabay.com/get/gbb6932165776661ea60bd4ed433a204c021d69b494e228fe46c6dbf88f8744b1f9e6fd919bb57661263ea7df407a81ca1737253fc3d3ddef106fe3e7237021a7_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/mountain-range-dusk-orange-sky-9842371/",
+        "checked": "orange haze over layered mountains at sunset"
+       }
+      ]
+     }
+    },
+    {
+     "text": "تو این راه دراز، بیشتر آبیا وسط راه پخش می‌شن و از دست می‌رن.",
+     "say": "تو این راهِ دِراز، بیشتَرِ آبیا وَسَطِ راه پَخش می‌شَن و از دَست می‌رَن.",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "153976",
+       "url": "https://cdn.pixabay.com/video/2023/03/09/153976-817104245_small.mp4",
+       "checked": "red sun sinking at the horizon under dark clouds"
+      }
+     }
+    },
+    {
+     "text": "چیزی که آخرش به چشم ما می‌رسه، بیشتر نور قرمز و نارنجی و زرده.",
+     "say": "چیزی که آخَرِش به چَشمِ ما می‌رِسه، بیشتَر نورِ قِرمِز و نارِنجی و زَرده.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "8331285",
+        "url": "https://pixabay.com/get/g0e1e17ee3a3af9a89750e92b3f83e7701452596c0bc2d6b694ad85953e17e439b4e8dc0ec09eb1df8b2c55d2a30d2aa1a77c087b1e08c5db569057b1db819f41_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/sunset-sea-ocean-horizon-8331285/",
+        "checked": "big red-orange sun over the sea"
+       },
+       {
+        "provider": "pixabay",
+        "id": "3104413",
+        "url": "https://pixabay.com/get/gb329fc3d13165b85c2df5eb3b4c6c61ffa943765a6fd426b3f7b9af5a012b253245086930266ae3b43feec4cd38a10587305ceff1b961f6ba300f9af64a78eb9_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/background-panorama-sunset-dawn-3104413/",
+        "checked": "bands of red, orange and yellow sky"
+       }
+      ]
+     },
+     "sfx": "reveal"
+    },
+    {
+     "text": "گرد و غبار و ذره‌های دیگه‌ی هوا هم گاهی این رنگا رو پررنگ‌تر می‌کنن.",
+     "say": "گَرد و غُبار و ذَرّه‌هایِ دیگه‌یِ هَوا هَم گاهی این رَنگا رو پُررَنگ‌تَر می‌کُنَن.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "7400333",
+        "url": "https://pixabay.com/get/gb6e4d2dc87213f7a89b6888fa5e82e326efa147423583fa5e8da6a507456099e6bc2ff8cc8bbfa4345e26098205ecc08a5ebe7a7780252c102d52026f4628a3b_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/road-against-light-dust-golden-7400333/",
+        "checked": "golden dusty light over a dirt road"
+       },
+       {
+        "provider": "pixabay",
+        "id": "833326",
+        "url": "https://pixabay.com/get/gb54cd840ee6f4b137a66d69f9c5129fcb6146bf639226a66407c43ebce5c5c041f7379c4522c28e3387e5035fa2fe78614b6d3a09fbcf684337f976d34a039bb_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/mountains-fog-sunset-silhouette-833326/",
+        "checked": "warm hazy light in a mountain valley"
+       }
+      ]
+     }
+    },
+    {
+     "text": "کوروش دوربینو بالا می‌گیره و... چیک! بهترین عکس غروب عمرشون!",
+     "say": "کوروش دوربینو بالا می‌گیره و... چیک! بِهتَرین عَکسِ غُروبِ عُمرِشون!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1777352",
+        "url": "https://pixabay.com/get/g3e201c866bbe3fd6f50de9b5f1e7610338078d35221bf47504b4f6372c0067c3cca57e59d2d89ed5bbe5b7efe4a1fcf2ffcf60a4127a09e3d86118fb52f4407e_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/men-silhouettes-camera-photographer-1777352/",
+        "checked": "two silhouettes holding a camera against an orange sunset"
+       },
+       {
+        "provider": "pixabay",
+        "id": "8111723",
+        "url": "https://pixabay.com/get/g5594c35dc11a1b63daa6d36a08ddda24b4260e9d15ef9711a5e53734acee7fbc7b4364a55a481a52d7ddf244d6c72c7e9c5f5fc3238f208aeb905717a79f0fcd_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/bridge-man-camera-photographer-8111723/",
+        "checked": "photographer with tripod on a pier under a pink sunset"
+       }
+      ]
+     }
+    },
+    {
+     "text": "ولی میا هنوز یه سؤال داره: «اگه هوا آبی رو پخش می‌کنه، پس چرا ابرا سفیدن؟»",
+     "say": "ولی میا هَنوز یه سُؤال داره: «اگه هَوا آبی رو پَخش می‌کُنه، پَس چِرا اَبرا سِفیدَن؟»",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "2329680",
+        "url": "https://pixabay.com/get/g40d458d48a382c36e98fa30fa4bfd43342e416cae2a6bf4947e64667c28aa78370088d479f8da48e3cc66ef687d9b4a473b1360775015b1baa44c3f4f0faad98_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/clouds-cumulus-sky-nature-2329680/",
+        "checked": "bright white cumulus clouds against a dark blue sky"
+       }
+      ]
+     },
+     "rehook": true,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "title": "ابرها چرا سفیدن؟",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "ابرا از قطره‌های ریز آب یا تیکه‌های کوچیک یخ درست شدن.",
+     "say": "اَبرا از قَطره‌هایِ ریزِ آب یا تیکه‌هایِ کوچیکِ یَخ دُرُست شُدَن.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "3294543",
+        "url": "https://pixabay.com/get/g7f4059a05a16aab53908924570cc0937ab8eb22073097de2bd788b83f6107bb1aa3120c024e019f5b7f9a2ae730c671feca7c80cbbea9831d5a2e1e7b573864e_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/sky-clouds-airspace-cumulus-3294543/",
+        "checked": "towering white cumulus cloud"
+       },
+       {
+        "provider": "pixabay",
+        "id": "5481190",
+        "url": "https://pixabay.com/get/g3e3b808438b4daa47eeeb5ff37377fd29bb149a9682a651316c652034b53bbf66577ea144cfd11938b6a113eebb50314e043d353ce823cbcd85c5dea8dcde606_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/clouds-cumulus-cloudy-sky-air-5481190/",
+        "checked": "white clouds close-up against blue"
+       }
+      ]
+     }
+    },
+    {
+     "text": "این قطره‌ها صد تا هزار برابر از موج نور بزرگ‌ترن!",
+     "say": "این قَطره‌ها صَد تا هِزار بَرابَر از موجِ نور بُزُرگ‌تَرَن!",
+     "visual": {
+      "type": "stat",
+      "value": "۱۰۰ تا ۱۰۰۰",
+      "label": "قطره‌ی ابر چند برابر موج نور بزرگ‌تره"
+     }
+    },
+    {
+     "text": "واسه همین دیگه فرقی نمی‌ذارن و همه‌ی رنگا رو تقریبا یه‌اندازه پخش می‌کنن.",
+     "say": "واسه هَمین دیگه فَرقی نِمی‌ذارَن و همه‌یِ رَنگا رو تَقریباً یه‌اندازه پَخش می‌کُنَن.",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "106963",
+       "url": "https://cdn.pixabay.com/video/2022/02/06/106963-674268857_small.mp4",
+       "checked": "white wispy and puffy clouds moving across a blue sky"
+      }
+     }
+    },
+    {
+     "text": "همه‌ی رنگا با هم قاطی بشن، چی می‌شه؟ سفید!",
+     "say": "همه‌یِ رَنگا با هَم قاطی بِشَن، چی می‌شه؟ سِفید!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "6174502",
+        "url": "https://pixabay.com/get/ga8ad46aafaba0d41e1ef4164bc911c18b16ecaad67f25e9c85be3b234efb917074e424758deab6d349fa8a957de1c5e00d50ef6ecdb328cec28a7bc7f340eb3f_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/prism-light-spectrum-optics-6174502/",
+        "checked": "prism: all colours of the spectrum"
+       },
+       {
+        "provider": "pixabay",
+        "id": "7050884",
+        "url": "https://pixabay.com/get/gd0b19547340e2533aa40fea2891e1e5007b5fd48ba458a3e1a038335a087a2495c49dc8470c2be8e833fe551d2398d862855d377fd6396ec5959d005e80cc692_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/clouds-sky-atmosphere-blue-sky-7050884/",
+        "checked": "white clouds in blue sky",
+        "caption": "سفید!"
+       }
+      ]
+     }
+    },
+    {
+     "text": "ولی یه ابر خیلی کلفت، مثل ابر بارونی، نور کمتری از خودش رد می‌کنه؛ واسه همین زیرش خاکستری و تیره‌ست.",
+     "say": "ولی یه اَبرِ خِیلی کُلُفت، مِثلِ اَبرِ بارونی، نورِ کَمتَری از خودِش رَد می‌کُنه؛ واسه هَمین زیرِش خاکِستَری و تیره‌ست.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "10356765",
+        "url": "https://pixabay.com/get/g7df692fb5fa7658271a650949c9c8b6c3451335f30380c13354ab00f8edbf7ee774443e299d9416cba1eedde59aa26be9df3ee1bb962076ed269ade223bc5553_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/thunderstorm-rain-double-rainbow-10356765/",
+        "checked": "dark grey rain clouds with rain falling over hills"
+       }
+      ]
+     }
+    },
+    {
+     "text": "غروب هم ابرا همون رنگی می‌شن که نور خورشید بهشون می‌رسه: صورتی، نارنجی، قرمز!",
+     "say": "غُروب هَم اَبرا هَمون رَنگی می‌شَن که نورِ خورشید بِهِشون می‌رِسه: صورَتی، نارِنجی، قِرمِز!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "4086848",
+        "url": "https://pixabay.com/get/gd8b3d1efcdb9b6c29da282fb4dd24b219a510a9df66e970eedde0f810e58c41f86c3ef476ff696ebb86d8968a8a2a9a641f8678fb3e01e5294a01af80eed629a_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/sunset-sky-clouds-dusk-nature-4086848/",
+        "checked": "soft pink sunset clouds"
+       },
+       {
+        "provider": "pixabay",
+        "id": "8346954",
+        "url": "https://pixabay.com/get/g00a227598a12d7095efacf17edb4825badba291914fa88d62dbcd116376569bcbf7e356d0874b80f5ef91b8c013b7a1f55cf03e6af71c7f471ec068f2596e844_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/darling-shapes-nature-weather-8346954/",
+        "checked": "orange-lit clouds against blue sky"
+       },
+       {
+        "provider": "pixabay",
+        "id": "1985086",
+        "url": "https://pixabay.com/get/ge96910a818fc4e77d6bb12a2e73e9867c9d69c934d5ce8a4ba87e5ee309e78c1896c73b8de5a717ff87df93bcdfb50942c6b758f67f0e4880f8a15ede715cf7f_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/sunset-rocks-beach-dusk-twilight-1985086/",
+        "checked": "magenta and orange sunset over a rocky shore"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "غروب آبی روی مریخ",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "حالا وقتشه قول اول ویدیو رو عمل کنیم. یادته گفتم یه سیاره غروب آبی داره؟",
+     "say": "حالا وَقتِشه قولِ اَوَّلِ ویدیو رو عَمَل کُنیم. یادِته گُفتَم یه سَیّاره غُروبِ آبی داره؟",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "5021238",
+        "url": "https://pixabay.com/get/g0363567c8a1cf19f8ed8133e94c058e8622308b886b7418a3574bca6392307f50073af9f7e6b78e27fd1d984674462a0222a873e0dd11328f0705dfaa2087cbe_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/vectors/the-universe-icon-symbol-a-month-5021238/",
+        "checked": "cartoon planets and a rocket"
+       },
+       {
+        "provider": "pixabay",
+        "id": "5564141",
+        "url": "https://pixabay.com/get/ge2e08662390eaac08091ea81829cb293c4cc409db18795adefae804dd6c2a76541699af18af42f08d906773f8ca4675d20f6f27af9af4da07957036d6e408f60_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/mars-planet-space-outer-space-5564141/",
+        "checked": "the red planet Mars among stars"
+       }
+      ]
+     },
+     "rehook": true,
+     "sfx": "riser"
+    },
+    {
+     "text": "اون سیاره مریخه! همون سیاره‌ی سرخ.",
+     "say": "اون سَیّاره مِرّیخه! هَمون سَیّاره‌یِ سُرخ.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "11012",
+        "url": "https://pixabay.com/get/g62343bce5c014907e97e494585f6c47de43a84d5cefe9d521163958ded1dff443046e2676902e92df1a37c4b76a49a0b_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/mars-red-planet-planet-space-11012/",
+        "checked": "Mars as a full red globe"
+       }
+      ]
+     },
+     "sfx": "reveal"
+    },
+    {
+     "text": "سال دو هزار و پونزده، مریخ‌نورد کنجکاوی از غروب مریخ عکس گرفت.",
+     "say": "سالِ دو هِزار و پونزده، مِرّیخ‌نَوَردِ کُنجکاوی از غُروبِ مِرّیخ عَکس گِرِفت.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "Curiosity rover selfie at Mont Mercou Sol 3070 (53677088587).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Curiosity_rover_selfie_at_Mont_Mercou_Sol_3070_%2853677088587%29.jpg/1280px-Curiosity_rover_selfie_at_Mont_Mercou_Sol_3070_%2853677088587%29.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Curiosity_rover_selfie_at_Mont_Mercou_Sol_3070_(53677088587).jpg",
+        "checked": "NASA Curiosity rover selfie on the dusty orange surface of Mars"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "Curiosity rover selfie at Murray Buttes (54234893719).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Curiosity_rover_selfie_at_Murray_Buttes_%2854234893719%29.jpg/1280px-Curiosity_rover_selfie_at_Murray_Buttes_%2854234893719%29.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Curiosity_rover_selfie_at_Murray_Buttes_(54234893719).jpg",
+        "checked": "Curiosity rover on Mars with layered hills behind"
+       }
+      ]
+     }
+    },
+    {
+     "text": "دور خورشید یه هاله‌ی آبی دیده می‌شه؛ درست برعکس غروب نارنجی زمین!",
+     "say": "دورِ خورشید یه هاله‌یِ آبی دیده می‌شه؛ دُرُست بَرعَکسِ غُروبِ نارِنجیِ زَمین!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "TwoWorldsOneSun.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/TwoWorldsOneSun.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:TwoWorldsOneSun.jpg",
+        "checked": "left: orange sunset on Earth; right: Curiosity image of the Mars sunset with a blue glow around the sun (Gale crater, April 2015)"
+       }
+      ],
+      "labels": [
+       {
+        "text": "زمین",
+        "x": 22,
+        "y": 15
+       },
+       {
+        "text": "مریخ",
+        "x": 78,
+        "y": 15
+       }
+      ]
+     }
+    },
+    {
+     "text": "چرا؟ چون گرد و خاک مریخ خیلی ریزه و نور آبی یه کم راحت‌تر از لابه‌لاش رد می‌شه.",
+     "say": "چِرا؟ چون گَرد و خاکِ مِرّیخ خِیلی ریزه و نورِ آبی یه کَم راحت‌تَر از لابه‌لاش رَد می‌شه.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "11604",
+        "url": "https://pixabay.com/get/g8e9942be12ddac590a6b11986cbdb4d142c72a6c5f6649bf34e72312b8d19523c8ba1494f81eb7a63f9d9136dd32bb2f_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/mars-planet-surface-space-11604/",
+        "checked": "rocky, dusty orange ground of Mars"
+       },
+       {
+        "provider": "pixabay",
+        "id": "11656",
+        "url": "https://pixabay.com/get/g0e116feb2189b12926ce3be2392e6de78428fd94c3ed02cae1f7225366550dc03a6ed72bfa7f24f4a3467fd9e5888cc3_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/mars-planet-red-planet-surface-11656/",
+        "checked": "robotic arm of a lander over the dusty Martian ground"
+       }
+      ]
+     }
+    },
+    {
+     "text": "تازه، آبی پخش‌شده نزدیک جهت خورشید می‌مونه؛ واسه همین دور خورشید آبی می‌شه.",
+     "say": "تازه، آبیِ پَخش‌شُده نَزدیکِ جَهَتِ خورشید می‌مونه؛ واسه هَمین دورِ خورشید آبی می‌شه.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "TwoWorldsOneSun Bouic 1080.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/TwoWorldsOneSun_Bouic_1080.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:TwoWorldsOneSun_Bouic_1080.jpg",
+        "checked": "poster: Earth sunset vs blue Mars sunset, Two Worlds One Sun"
+       },
+       {
+        "provider": "pixabay",
+        "id": "11608",
+        "url": "https://pixabay.com/get/gb1f6298d573453e4bfc992146af1f425c9d6dc4f37f7f3f691b13d44dc24f5ae9408d5652e7606d5c249245bd8761991_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/mars-planet-atmosphere-red-planet-11608/",
+        "checked": "curved horizon of Mars with a thin hazy atmosphere"
+       }
+      ]
+     }
+    },
+    {
+     "text": "یعنی رو زمین غروب نارنجیه، رو مریخ آبی!",
+     "say": "یَعنی رو زَمین غُروب نارِنجیه، رو مِرّیخ آبی!",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "15779",
+       "url": "https://cdn.pixabay.com/video/2018/04/24/15779-266806346_small.mp4",
+       "checked": "orange sunset over a lake with trees reflected"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "title": "معمای امروز",
+   "layer": "game",
+   "beats": [
+    {
+     "text": "حالا نوبت توئه! فرض کن وسط روز روی ماه وایستادی و خورشید داره می‌تابه.",
+     "say": "حالا نوبَتِ توئه! فَرض کُن وَسَطِ روز رویِ ماه وایستادی و خورشید داره می‌تابه.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "5021238",
+        "url": "https://pixabay.com/get/g0363567c8a1cf19f8ed8133e94c058e8622308b886b7418a3574bca6392307f50073af9f7e6b78e27fd1d984674462a0222a873e0dd11328f0705dfaa2087cbe_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/vectors/the-universe-icon-symbol-a-month-5021238/",
+        "checked": "cartoon rocket and planets"
+       },
+       {
+        "provider": "pixabay",
+        "id": "5656992",
+        "url": "https://pixabay.com/get/g46b2006e75bb2486b97f5b3300b7ab295bd3e9ba16e4a619e25ca9777d5a3af8d19faf32392386bfcf07a837ee5680a27e167860e36068d336922357835acaf5_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/vectors/question-mark-thinking-question-5656992/",
+        "checked": "big red question mark with a cartoon character"
+       }
+      ]
+     }
+    },
+    {
+     "text": "آسمون بالای سرت چه رنگیه؟ چند ثانیه فکر کن...",
+     "say": "آسِمونِ بالایِ سَرِت چه رَنگیه؟ چَند ثانیه فِکر کُن...",
+     "visual": {
+      "type": "keyword",
+      "text": "آسمون ماه چه رنگیه؟",
+      "highlight": "ماه"
+     },
+     "rehook": true,
+     "sfx": "tick"
+    },
+    {
+     "text": "جواب: سیاه سیاه! چون ماه تقریبا هیچ هوایی نداره که نورو پخش کنه. عکسای فضانوردا هم همینو نشون می‌دن.",
+     "say": "جَواب: سیاهِ سیاه! چون ماه تَقریباً هیچ هَوایی نَداره که نورو پَخش کُنه. عَکسایِ فَضانَوَردا هَم هَمینو نِشون می‌دَن.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "Aldrin Apollo 11 original.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Aldrin_Apollo_11_original.jpg/1280px-Aldrin_Apollo_11_original.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11_original.jpg",
+        "checked": "Apollo 11 astronaut on the sunlit grey Moon under a pitch-black sky"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "Aldrin Apollo 11 cropped.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Aldrin_Apollo_11_cropped.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11_cropped.jpg",
+        "checked": "astronaut in a white suit on the Moon, black sky behind"
+       }
+      ]
+     },
+     "sfx": "reveal"
+    }
+   ]
+  },
+  {
+   "title": "سه نکته",
+   "layer": "summary",
+   "beats": [
+    {
+     "text": "خب، بیا سه تا نکته‌ی امروزو مرور کنیم.",
+     "say": "خب، بیا سه تا نُکته‌یِ امروزو مُرور کُنیم.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "164989",
+        "url": "https://pixabay.com/get/g6d483c7f95b789cc84b8cdf652af8d039fdb23133c371423384a907b6bcead6687bdc4b5808dbb6badefe2bc23001ec07243091e77e7aff101c87e85753b145a_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/sea-sunset-boat-dusk-ocean-water-164989/",
+        "checked": "dramatic golden sunset clouds over a lake"
+       }
+      ]
+     }
+    },
+    {
+     "text": "یک: هوا نور آبی رو بیشتر از بقیه‌ی رنگا پخش می‌کنه؛ واسه همین آسمون آبیه.",
+     "say": "یِک: هَوا نورِ آبی رو بیشتَر از بَقیه‌یِ رَنگا پَخش می‌کُنه؛ واسه هَمین آسِمون آبیه.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "49520",
+        "url": "https://pixabay.com/get/g7d2f8eb62e9e596f5f6ba7092251de74db975fd6d49e421498735a1c834608d4dd005de67a627250132afa05704a1adf_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/clouds-sky-atmosphere-blue-sky-49520/",
+        "checked": "blue daytime sky"
+       },
+       {
+        "provider": "pixabay",
+        "id": "1526374",
+        "url": "https://pixabay.com/get/g9474f4fb4b661afc72f1bf36509629308fa3aa3263d19c26ea1c5f97213ad38b8c6c72067742553629eb2a7929f9e7cd29fc22e12390eb82fa0d9b651c778489_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/vectors/electromagnetic-waves-wave-length-1526374/",
+        "checked": "light wave diagram"
+       }
+      ]
+     }
+    },
+    {
+     "text": "دو: غروب، نور راه طولانی‌تری میاد، آبیا از دست می‌رن و قرمز و نارنجی می‌مونن.",
+     "say": "دو: غُروب، نور راهِ طولانی‌تَری میاد، آبیا از دَست می‌رَن و قِرمِز و نارِنجی می‌مونَن.",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "1844",
+       "url": "https://cdn.pixabay.com/video/2016/01/05/1844-150885307_medium.mp4",
+       "checked": "timelapse of clouds over the sea glowing golden at sunset"
+      }
+     }
+    },
+    {
+     "text": "سه: ابرا همه‌ی رنگا رو پخش می‌کنن و سفیدن؛ و رو مریخ، غروب آبیه!",
+     "say": "سه: اَبرا همه‌یِ رَنگا رو پَخش می‌کُنَن و سِفیدَن؛ و رو مِرّیخ، غُروب آبیه!",
+     "visual": {
+      "type": "list",
+      "items": [
+       "هوا آبی رو بیشتر پخش می‌کنه",
+       "غروب: راه طولانی‌تر، رنگ گرم",
+       "ابرا سفیدن، غروب مریخ آبیه"
+      ]
+     }
+    },
+    {
+     "text": "اپ کومندی به‌زودی میاد تا با کوروش، میا و ایمان به ماجراهای بیشتری سفر کنی.",
+     "say": "اَپ کومَندی به‌زودی میاد تا با کوروش، میا و ایمان به ماجَراهایِ بیشتَری سَفَر کُنی.",
+     "visual": {
+      "type": "title",
+      "text": "اپ کومندی به‌زودی",
+      "highlight": "کومندی"
+     }
+    },
+    {
+     "text": "اگه این سفر به آسمون رو دوست داشتی، کانالو سابسکرایب کن.",
+     "say": "اگه این سَفَر به آسِمون رو دوست داشتی، کانالو سابسکرایب کُن.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "2329680",
+        "url": "https://pixabay.com/get/g40d458d48a382c36e98fa30fa4bfd43342e416cae2a6bf4947e64667c28aa78370088d479f8da48e3cc66ef687d9b4a473b1360775015b1baa44c3f4f0faad98_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/clouds-cumulus-sky-nature-2329680/",
+        "checked": "white clouds in deep blue sky"
+       },
+       {
+        "provider": "pixabay",
+        "id": "4086848",
+        "url": "https://pixabay.com/get/gd8b3d1efcdb9b6c29da282fb4dd24b219a510a9df66e970eedde0f810e58c41f86c3ef476ff696ebb86d8968a8a2a9a641f8678fb3e01e5294a01af80eed629a_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/sunset-sky-clouds-dusk-nature-4086848/",
+        "checked": "pink sunset clouds"
+       }
+      ]
+     }
+    },
+    {
+     "text": "و تو کامنتا بنویس: قشنگ‌ترین غروبی که دیدی کجا بود؟",
+     "say": "و تو کامِنتا بِنِویس: قَشَنگ‌تَرین غُروبی که دیدی کُجا بود؟",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "206272",
+       "url": "https://cdn.pixabay.com/video/2024/03/30/206272_small.mp4",
+       "checked": "red-orange sun setting over a calm sea"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "critic": {
+  "passed": true,
+  "score": 8.5,
+  "notes": [
+   "HARD 1: facts re-checked against sources: NASA Space Place (blue scattered most by air molecules; low sun = longer path, blue scattered out, reds/yellows reach us; dust adds colour), Scientific American (violet scattered even more, but less violet in sunlight and eyes more sensitive to blue), Britannica (Rayleigh, paper 1871, English physicist), NASA Goddard + Met Office (cloud droplets ~100-1000x the wavelength, scatter all colours ~equally -> white; thick rain clouds dark below), JPL 2015 (Curiosity, Gale crater, fine dust lets blue through slightly more efficiently and keeps scattered blue near the sun), NASA Glenn (Moon sky always black), UCAR (milk-in-water demo: side bluish, end-on orange). OK",
+   "HARD 2: kid-safe; no logos; children only as cartoons; Apollo astronaut photos public domain. OK",
+   "HARD 3-5: round 1 read every say aloud: fixed می‌کِشه (draws, not kills), سُرخ, سَرِش/سَرِت, عُمر, کُلُفت/کُلِ, دَر واقِع, پُررَنگ‌تَر, طِی, numbers 1871/2015 spelled out; text generated = say minus marks; no bookish forms. OK",
+   "HARD 6: no short_clip; 43/60 image/collage, 30 collage (50%), never >3 identical in a row, 7 text cards (11.7%); every picture/clip chosen on contact sheets; Mars sunset = NASA Curiosity Gale-crater image (April 2015) in a public-domain Earth/Mars side-by-side. OK",
+   "HARD 7-8: 768 words (~5.8 min), 9 scenes hook-story-fact-fact-story-fact-fact-game-summary(+cta); new title not in history/archive/queue. OK",
+   "HARD 9-10: spoken Tehrani tone; open loop (planet with blue sunset) in the first sentence, paid off in scene 7; Iman's/Mia's questions as second loops; rehook gaps max 147 words. OK",
+   "SOFT: real adventure (goal: best sunset photo; obstacle: nobody knows why sky is blue; surprise: orange light in the milk glass; payoff: the photo + clouds/Mars). Minus: atom icon stands in for air molecules; Earth/Mars sunset image reused 2x; milk demo has no matching photo (glass + flashlight collage)."
+  ]
+ }
+}
