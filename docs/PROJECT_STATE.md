@@ -52,3 +52,4 @@
 - 2026-11-27 owner loved the L-20261128 visuals/edit (keep this style); disliked edge voice. Puck style prompt now conversational.
   Actions test build (voice_engine=edge) OK 5:18. Local renders: Remotion headless shell exe vanished (antivirus?) -> set REMOTION_BROWSER to installed chrome.exe.
 - Decision 2026-11-28: keep 4 longs/week (SAT/MON/WED/FRI) + 1 Short/day until Fri 2026-12-04; then review feedback/retention and decide on a daily long (change = schedule.long_days in config/channel.json).
+- 2026-12-03: Mon/Wed longs were missed (writer: no permissions, then CLI OAuth expired). Written manually and queued: L-20261203 sky (Thu 19:00), L-20261206 Venus (Sun 19:00). Owner must re-login the claude CLI for the 09:00 writer.
