@@ -29,5 +29,15 @@
   ],
   "status": "queued",
   "episode": "L-20261206-venus-long-day"
+ },
+ {
+  "id": "T04",
+  "title": "کامپیوتر دو هزار ساله: مکانیزم آنتیکیترا",
+  "brief": "The Antikythera mechanism: found in a shipwreck in 1901, a ~2000-year-old Greek bronze gear device that predicted eclipses and moved sun/moon/planets; how X-ray CT revealed its secrets. A real treasure-hunt mystery kids love.",
+  "from_shorts": [
+   "TG-153"
+  ],
+  "status": "queued",
+  "episode": "L-20261204-antikythera-computer"
  }
 ]

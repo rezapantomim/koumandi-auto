@@ -1,0 +1,1498 @@
+{
+ "id": "L-20261204-antikythera-computer",
+ "kind": "long",
+ "topic_id": "T04",
+ "publish_at": "2026-12-04T15:30:00Z",
+ "playlist": "long",
+ "thumb_text": "کامپیوتر ۲۰۰۰ ساله",
+ "thumb_highlight": "۲۰۰۰",
+ "upload": {
+  "title": "یه کامپیوتر از ته دریا! مکانیسم آنتیکیترا چی حساب می‌کرد؟",
+  "description": "سال ۱۹۰۰ غواصای اسفنج کنار جزیره‌ی آنتیکیترا یه کشتی غرق‌شده‌ی خیلی قدیمی پیدا کردن و توش یه تیکه برنز زنگ‌زده بود که بعدا معلوم شد پر از چرخ‌دنده‌ست. با کوروش، میا و ایمان برو موزه‌ی آتن و ببین این دستگاه دو هزار ساله چطوری گرفتگی‌ها، شکل ماه، تقویم و نوبت بازی‌های المپیکو حساب می‌کرد. آخرشم یه معمای بزرگ: چرا تا بیشتر از هزار سال بعدش چیزی مثل اون پیدا نشده؟\n\n{CHAPTERS}\n\nمنابع:\nFreeth et al. 2006, Nature: https://www.nature.com/articles/nature05357\nFreeth et al. 2021, Scientific Reports: https://www.nature.com/articles/s41598-021-84310-w\nScientific American (Tony Freeth): https://www.scientificamerican.com/article/decoding-an-ancient-computer/\nEncyclopaedia Britannica: https://www.britannica.com/topic/Antikythera-mechanism\nLinda Hall Library: https://www.lindahall.org/about/news/scientist-of-the-day/the-antikythera-mechanism/\n\n#کومندی #آنتیکیترا #دانستنی",
+  "tags": [
+   "کومندی",
+   "مکانیسم آنتیکیترا",
+   "آنتیکیترا",
+   "کامپیوتر باستانی",
+   "اختراعات قدیمی",
+   "یونان باستان",
+   "چرخ‌دنده",
+   "خورشیدگرفتگی",
+   "کشتی غرق‌شده",
+   "تاریخ علم",
+   "نجوم",
+   "دانستنی",
+   "بازی آموزشی",
+   "کوروش میا ایمان",
+   "Antikythera mechanism",
+   "ancient computer",
+   "ancient Greece",
+   "koumandi"
+  ],
+  "hashtags": [
+   "#کومندی",
+   "#آنتیکیترا",
+   "#دانستنی"
+  ],
+  "pinned_comment": "اگه ماشین زمان داشتی، دوست داشتی کدوم اختراع قدیمی رو از نزدیک ببینی؟ ⚙️ جوابتو اینجا بنویس 👇"
+ },
+ "sources": [
+  {
+   "title": "Freeth et al. (2006), Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism, Nature",
+   "url": "https://www.nature.com/articles/nature05357"
+  },
+  {
+   "title": "Freeth et al. (2021), A Model of the Cosmos in the ancient Greek Antikythera Mechanism, Scientific Reports",
+   "url": "https://www.nature.com/articles/s41598-021-84310-w"
+  },
+  {
+   "title": "Tony Freeth, Decoding an Ancient Computer, Scientific American (2009)",
+   "url": "https://www.scientificamerican.com/article/decoding-an-ancient-computer/"
+  },
+  {
+   "title": "Encyclopaedia Britannica: Antikythera mechanism",
+   "url": "https://www.britannica.com/topic/Antikythera-mechanism"
+  },
+  {
+   "title": "Linda Hall Library: The Antikythera Mechanism",
+   "url": "https://www.lindahall.org/about/news/scientist-of-the-day/the-antikythera-mechanism/"
+  },
+  {
+   "title": "National Archaeological Museum Athens, display label (photo on Wikimedia Commons, CC0)",
+   "url": "https://commons.wikimedia.org/wiki/File:Ancient_Greece_The_Antikythera_Mechanism_(27869161744).jpg"
+  }
+ ],
+ "from_shorts": [
+  "TG-153"
+ ],
+ "pronunciation_checked": [
+  "کِشتی = ship, not کُشتی (wrestling)",
+  "گِرد = round (چشماشون گرد شد), not گَرد (dust)",
+  "کِی = when (کی ساخته شده), not کی (who)",
+  "دِرِک = the name Derek, not دَرک (understanding)",
+  "تُنی = ton (هشت تنی), not تَن (body)",
+  "سَرِ جزئیاتش = about (lit. over), not سِر / سِرّ",
+  "پُر = full, not پَر",
+  "دَسته = handle, not دِسته",
+  "شِکل، صَفحه، حَرف، حَدس، بَحث، مُهِم، دَقیق، دِقَّت، قَطعی، گُم",
+  "تَهِ دریا = bottom (تَه), with ezafe",
+  "ordinals: اَوَّل، دُوُّم، سِوُّم، چَهارُم، پَنجُم; یِک in the summary",
+  "numbers: هِزار و نُهصَد، هِزار و نُهصَد و دو، دو هِزار و پَنج، هَشتاد و دو، صَد و پَنجاه، هِزار و چَهارصَد",
+  "names/foreign: آنتیکیتِرا (lexicon), دِرِک دِسولا پِرایس، آتِن، یونان، اِلَمپیک، سی‌تی‌اِسکَن، مِکانیسم، کامپیوتِر، بُرُنز، اُروپا، کامِنت، اَپ کومَندی",
+  "scientific: نُجومی، خورشیدگِرِفتِگی، ماه‌گِرِفتِگی، هِلال، سَیّاره، پَرتو، اِسفَنج، غَوّاص",
+  "ezafe marked: فِلِزِ سَبز، موزه‌یِ مِلّیِ باستان‌شِناسیِ آتِن، جَزیره‌یِ کوچیکِ یونانی، کِشتیِ غَرق‌شُده، کُمَکِ دُولَتِ یونان، گَنجِ واقِعی، حَرفِ نِوِشته‌یِ ریزِ یونانی، دَفتَرچه‌یِ راهنَما، جَعبه‌یِ چوبی، شِکلِ ماه، نوبَتِ مُسابِقه‌ها، وَسایِلِ بُرُنزیِ کُهنه، ساعَتایِ نُجومی",
+  "colloquial verbs: می‌کَرد، می‌کُنه، می‌اُفته، می‌شِمُرد، نِمی‌شُدَن، بِشکَنیمِش، آوُردَن، نَگِرِفتَن",
+  "tanwin: دَقیقاً، واقِعاً، بَعداً، اِحتِمالاً، اَصلاً (on screen without tanwin)"
+ ],
+ "critic": {
+  "passed": true,
+  "score": 8.4,
+  "notes": [
+   "HARD 1 facts: sponge divers found the wreck in 1900, recovery to 1901 with Greek government help (Sci Am/Freeth, Britannica); gear noticed in 1902 (Linda Hall; discoverer's name deliberately left out because sources disagree); 82 fragments, at least 30 gears, wooden-framed case, label 'ca 150-100 BC' (museum label photo, Sci Am); Price and his radiographs (Sci Am); 2005 CT with an 8-ton X-ray machine, >2000 hidden characters (Nature 2006, Sci Am); functions sun/moon position, moon phase, calendar, eclipse prediction, games dial incl. Olympics (Nature 2006, Sci Am); planets marked 'probably' (Sci Rep 2021); date debate stated openly; 'nothing comparable for at least a millennium' (Sci Am); bronze-recycling explanation framed as a guess. OK",
+   "HARD 2 safe: no scary/violent content; ancient statue shown only as head; no logos. OK",
+   "HARD 3-5 Persian/pronunciation: re-read every say; homographs marked (کِشتی، گِرد، کِی، دِرِک، تُنی، سَرِ، پُر، دَسته، تَه); ezafe and numbers diacritized; say = text + marks (validator OK). Fixed in review: removed an uncertain 'handle' arrow label on the reconstruction picture. OK",
+   "HARD 6 visuals: 65 beats: 30 collage, 15 image, 15 stock, 5 cards (7.7%); every stock clip checked on the contact sheet; Wikimedia only PD/CC0/CC BY with credits. OK",
+   "HARD 7-10: 851 words, hook -> story x2 -> fact x4 -> summary -> cta; new title; conversational Tehrani tone, no bookish forms; open loop at beat 2 paid off in 'معمای هزار ساله'; rehook gaps < 140 words. OK",
+   "SOFT: strong hook and clear takeaway; story part with کوروش، میا و ایمان is lighter than in the deep-sea episode (museum visit, not a full adventure) -> -0.6; some fragment photos repeat across collages -> -0.5; title curious without clickbait."
+  ]
+ },
+ "scenes": [
+  {
+   "title": "یه سنگ عجیب از ته دریا",
+   "layer": "hook",
+   "beats": [
+    {
+     "text": "یه تیکه فلز سبز و زنگ‌زده، دو هزار سال ته دریا خوابیده بود. ولی توش یه راز بود!",
+     "say": "یه تیکه فِلِزِ سَبز و زَنگ‌زَده، دو هِزار سال تَهِ دَریا خوابیده بود. وَلی توش یه راز بود!",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "750",
+       "url": "https://cdn.pixabay.com/video/2015/09/12/750-139151384_large.mp4",
+       "checked": "an old shipwreck on the sea floor with fish swimming around it: something lying at the bottom of the sea for a long time"
+      }
+     },
+     "sfx": "riser"
+    },
+    {
+     "text": "رازی که یه سؤالش هنوزم بی‌جوابه. آخر ویدیو بهت می‌گم اون سؤال چیه!",
+     "say": "رازی که یه سُؤالِش هَنوزَم بی‌جَوابه. آخِرِ ویدیو بِهِت می‌گَم اون سُؤال چیه!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "NAMA Machine d'Anticythère 1.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/NAMA_Machine_d%27Anticyth%C3%A8re_1.jpg",
+        "license": "CC BY 2.5",
+        "credit": "No machine-readable author provided. Marsyas assumed (based on copyright claims), CC BY 2.5, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:NAMA_Machine_d%27Anticyth%C3%A8re_1.jpg",
+        "checked": "the main corroded green bronze fragment (Fragment A) with the big four-spoked gear wheel"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "NAMA Machine d'Anticythère 2.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/NAMA_Machine_d%27Anticyth%C3%A8re_2.jpg",
+        "license": "CC BY 2.5",
+        "credit": "No machine-readable author provided. Marsyas assumed (based on copyright claims), CC BY 2.5, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:NAMA_Machine_d%27Anticyth%C3%A8re_2.jpg",
+        "checked": "close-up of a corroded bronze fragment with round gear shapes"
+       }
+      ]
+     },
+     "rehook": true,
+     "sfx": "tick"
+    },
+    {
+     "text": "وقتی دانشمندا توشو نگاه کردن، چشماشون گرد شد: پر از چرخ‌دنده‌های ریز بود!",
+     "say": "وَقتی دانِشمَندا توشو نِگاه کَردَن، چَشماشون گِرد شُد: پُر از چَرخ‌دَنده‌هایِ ریز بود!",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "9846",
+       "url": "https://cdn.pixabay.com/video/2017/06/12/9846-221477041_large.mp4",
+       "checked": "old brass gears turning together on a black background"
+      }
+     },
+     "sfx": "reveal"
+    },
+    {
+     "text": "بعضیا بهش می‌گن قدیمی‌ترین کامپیوتر دنیا. اسمش مکانیسم آنتیکیتراست.",
+     "say": "بَعضیا بِهِش می‌گَن قَدیمی‌تَرین کامپیوتِرِ دُنیا. اسمِش مِکانیسمِ آنتیکیتِراست.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "The Antikythera Mechanism (3471171927).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/The_Antikythera_Mechanism_%283471171927%29.jpg/1280px-The_Antikythera_Mechanism_%283471171927%29.jpg",
+        "license": "CC BY 2.0",
+        "credit": "Tilemahos Efthimiadis from Athens, Greece, CC BY 2.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Antikythera_Mechanism_(3471171927).jpg",
+        "checked": "close-up of Fragment A in the museum: corroded bronze with a large spoked gear wheel"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "The Antikythera Mechanism (3471161471).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/The_Antikythera_Mechanism_%283471161471%29.jpg/1280px-The_Antikythera_Mechanism_%283471161471%29.jpg",
+        "license": "CC BY 2.0",
+        "credit": "Tilemahos Efthimiadis from Athens, Greece, CC BY 2.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Antikythera_Mechanism_(3471161471).jpg",
+        "checked": "modern brass reconstruction of the mechanism, front with circular dials"
+       }
+      ]
+     }
+    },
+    {
+     "text": "امروز با کوروش، میا و ایمان می‌ریم ببینیم این دستگاه چی بود و چی حساب می‌کرد.",
+     "say": "امروز با کوروش، میا و ایمان می‌ریم بِبینیم این دَستگاه چی بود و چی حِساب می‌کَرد.",
+     "visual": {
+      "type": "title",
+      "text": "کامپیوتر دو هزار ساله",
+      "highlight": "دو هزار ساله"
+     }
+    }
+   ]
+  },
+  {
+   "title": "طوفان و غواصای اسفنج",
+   "layer": "story",
+   "beats": [
+    {
+     "text": "کوروش، میا و ایمان امروز اومدن موزه‌ی ملی باستان‌شناسی آتن، تو یونان.",
+     "say": "کوروش، میا و ایمان امروز اومَدَن موزه‌یِ مِلّیِ باستان‌شِناسیِ آتِن، تو یونان.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "Aspiotis Athens Archaeological Museum 2.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Aspiotis_Athens_Archaeological_Museum_2.jpg/1280px-Aspiotis_Athens_Archaeological_Museum_2.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Aspiotis_Athens_Archaeological_Museum_2.jpg",
+        "checked": "old photo postcard of a hall of the National Archaeological Museum in Athens with statues"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "Aspiotis Athens Archaeological Museum 4.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Aspiotis_Athens_Archaeological_Museum_4.jpg/1280px-Aspiotis_Athens_Archaeological_Museum_4.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Aspiotis_Athens_Archaeological_Museum_4.jpg",
+        "checked": "old photo postcard of another long museum hall with statues in Athens"
+       }
+      ]
+     },
+     "sfx": "whoosh"
+    },
+    {
+     "text": "میا جلوی یه ویترین وایساده و می‌گه: «اینا که فقط چندتا تیکه فلز زنگ‌زده‌ان!»",
+     "say": "میا جِلویِ یه ویترین وایساده و می‌گه: «اینا که فَقَط چَندتا تیکه فِلِزِ زَنگ‌زَده‌ان!»",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "The Antikythera Mechanism (3209887483).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/The_Antikythera_Mechanism_%283209887483%29.jpg/1280px-The_Antikythera_Mechanism_%283209887483%29.jpg",
+        "license": "CC BY 2.0",
+        "credit": "Tilemahos Efthimiadis from Athens, Greece, CC BY 2.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Antikythera_Mechanism_(3209887483).jpg",
+        "checked": "three corroded fragments of the mechanism displayed in a glass case in the museum"
+       }
+      ]
+     }
+    },
+    {
+     "text": "کوروش می‌خنده: «صبر کن! اول باید بدونی اینا از کجا اومدن.»",
+     "say": "کوروش می‌خَنده: «صَبر کُن! اَوَّل باید بِدونی اینا از کُجا اومَدَن.»",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "The Antikythera Mechanism (3210740644).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/The_Antikythera_Mechanism_%283210740644%29.jpg/1280px-The_Antikythera_Mechanism_%283210740644%29.jpg",
+        "license": "CC BY 2.0",
+        "credit": "Tilemahos Efthimiadis from Athens, Greece, CC BY 2.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Antikythera_Mechanism_(3210740644).jpg",
+        "checked": "museum display case with the fragments and a sign THE ANTIKYTHERA MECHANISM"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "The Antikythera Mechanism (3209890679).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/The_Antikythera_Mechanism_%283209890679%29.jpg/1280px-The_Antikythera_Mechanism_%283209890679%29.jpg",
+        "license": "CC BY 2.0",
+        "credit": "Tilemahos Efthimiadis from Athens, Greece, CC BY 2.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Antikythera_Mechanism_(3209890679).jpg",
+        "checked": "Fragment A in its glass display case, gears hidden under green corrosion"
+       }
+      ]
+     }
+    },
+    {
+     "text": "برگردیم به سال هزار و نهصد. یه قایق غواصای اسفنج وسط دریا گیر طوفان می‌افته.",
+     "say": "بَرگَردیم به سالِ هِزار و نُهصَد. یه قایِقِ غَوّاصایِ اِسفَنج وَسَطِ دَریا گیرِ طوفان می‌اُفته.",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "333243",
+       "url": "https://cdn.pixabay.com/video/2026/02/07/333243_small.mp4",
+       "checked": "cartoon small wooden boat tossed by huge storm waves under dark clouds"
+      }
+     },
+     "sfx": "whoosh"
+    },
+    {
+     "text": "اونا پناه می‌برن کنار یه جزیره‌ی کوچیک یونانی به اسم آنتیکیترا.",
+     "say": "اونا پَناه می‌بَرَن کِنارِ یه جَزیره‌یِ کوچیکِ یونانی به اسمِ آنتیکیتِرا.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "Antikythera location.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Antikythera_location.png",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Antikythera_location.png",
+        "checked": "map of Greece with a red circle around the small island of Antikythera between the Peloponnese and Crete"
+       }
+      ],
+      "labels": [
+       {
+        "text": "آنتیکیترا",
+        "x": 45,
+        "y": 80
+       }
+      ]
+     }
+    },
+    {
+     "text": "کار غواصای اسفنج این بود که برن ته دریا و اسفنج طبیعی جمع کنن.",
+     "say": "کارِ غَوّاصایِ اِسفَنج این بود که بِرَن تَهِ دَریا و اِسفَنجِ طَبیعی جَمع کُنَن.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "3757293",
+        "url": "https://pixabay.com/get/g70d14da64a9ae9a5e7810fdbcee1d814e9bf740e410982cadbe4cac9a037e5052bf8eac57e47f10a6d8340ae788690f99047a3e8a68b592f078e7db29a465ae7_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/sponges-natural-sponges-sea-sponge-3757293/",
+        "checked": "a basket full of natural sea sponges"
+       },
+       {
+        "provider": "pixabay",
+        "id": "6926378",
+        "url": "https://pixabay.com/get/gba6d6cebab9d19978c7f01735eed3f4726b2e41c9e1a809356bce705f74a2bb0348238d8e8e1934b6039fa520c1349192c6b3aff94e53779f47601f8aae07791_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/vectors/diver-underwater-the-character-6926378/",
+        "checked": "cartoon old-fashioned diver in a brass helmet and green suit"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "Presentation and sail of sponges in Symi - old diver's helmet.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Presentation_and_sail_of_sponges_in_Symi_-_old_diver%27s_helmet.jpg/1280px-Presentation_and_sail_of_sponges_in_Symi_-_old_diver%27s_helmet.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Presentation_and_sail_of_sponges_in_Symi_-_old_diver%27s_helmet.jpg",
+        "checked": "old brass diving helmet next to natural sponges at a sponge shop on Symi, Greece"
+       }
+      ]
+     }
+    },
+    {
+     "text": "طوفان که آروم می‌شه، یکیشون می‌ره زیر آب و... یه کشتی غرق‌شده‌ی خیلی قدیمی پیدا می‌کنه!",
+     "say": "طوفان که آروم می‌شه، یکیشون می‌رِه زیرِ آب و... یه کِشتیِ غَرق‌شُده‌یِ خِیلی قَدیمی پِیدا می‌کُنه!",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "751",
+       "url": "https://cdn.pixabay.com/video/2015/09/12/751-139151387_large.mp4",
+       "checked": "a diver with a torch swimming inside an underwater shipwreck"
+      }
+     },
+     "sfx": "reveal"
+    },
+    {
+     "text": "پر از مجسمه‌های برنزی و مرمری، کوزه‌ها و کلی چیز دیگه.",
+     "say": "پُر از مُجَسَّمه‌هایِ بُرُنزی و مَرمَری، کوزه‌ها و کُلّی چیزِ دیگه.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "Ancient Greece Bronze Statue of a Youth, from Antikythera Shipwreck, c. 340-330 BC.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Ancient_Greece_Bronze_Statue_of_a_Youth%2C_from_Antikythera_Shipwreck%2C_c._340-330_BC.jpg/1280px-Ancient_Greece_Bronze_Statue_of_a_Youth%2C_from_Antikythera_Shipwreck%2C_c._340-330_BC.jpg",
+        "license": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Ancient_Greece_Bronze_Statue_of_a_Youth,_from_Antikythera_Shipwreck,_c._340-330_BC.jpg",
+        "checked": "head of the bronze statue of a youth found in the Antikythera shipwreck"
+       },
+       {
+        "provider": "pixabay",
+        "id": "2291971",
+        "url": "https://pixabay.com/get/g73ec85f3a2601587dc3dec696adad7551e0cebceb50514ac939fee3c18bf1998ef8c02e6977d92da294b392be1838593748ab3284e6bce5682efa860c384c37c_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/amphorae-clay-ancient-shipwreck-2291971/",
+        "checked": "a pile of ancient clay amphorae (jars)"
+       }
+      ]
+     }
+    },
+    {
+     "text": "تا سال بعدش، غواصا با کمک دولت یونان کلی چیز از ته دریا بیرون آوردن.",
+     "say": "تا سالِ بَعدِش، غَوّاصا با کُمَکِ دُولَتِ یونان کُلّی چیز از تَهِ دَریا بیرون آوُردَن.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "Sponge diver John Gonatos- Tarpon Springs, Florida (8144436938).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Sponge_diver_John_Gonatos-_Tarpon_Springs%2C_Florida_%288144436938%29.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Sponge_diver_John_Gonatos-_Tarpon_Springs,_Florida_(8144436938).jpg",
+        "checked": "an old-time sponge diver in a heavy diving suit standing on a boat (illustrative, not the 1900 team)"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "St. Nicholas-Vol 40.1-658-1.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/St._Nicholas-Vol_40.1-658-1.jpg/1280px-St._Nicholas-Vol_40.1-658-1.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:St._Nicholas-Vol_40.1-658-1.jpg",
+        "checked": "old drawing of a Greek-type sponge divers boat with men at the oars"
+       }
+      ]
+     }
+    },
+    {
+     "text": "ولی گنج واقعی یه چیزی بود که اولش هیچ‌کس بهش محل نذاشت!",
+     "say": "وَلی گَنجِ واقِعی یه چیزی بود که اَوَّلِش هیچ‌کَس بِهِش مَحَل نَذاشت!",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "749",
+       "url": "https://cdn.pixabay.com/video/2015/09/12/749-139151381_large.mp4",
+       "checked": "the inside of a sunken wreck covered in sea growth, quiet and mysterious"
+      }
+     },
+     "rehook": true
+    }
+   ]
+  },
+  {
+   "title": "یه چرخ‌دنده توی سنگ",
+   "layer": "story",
+   "beats": [
+    {
+     "text": "بین اون همه مجسمه، چندتا تیکه برنز زنگ‌زده هم بود که شبیه سنگ شده بودن.",
+     "say": "بِینِ اون همه مُجَسَّمه، چَندتا تیکه بُرُنزِ زَنگ‌زَده هَم بود که شَبیهِ سَنگ شُده بودَن.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "Fragments of the Antikythera Mechanism.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Fragments_of_the_Antikythera_Mechanism.jpg",
+        "license": "CC BY 2.0",
+        "credit": "Therese Clutario, CC BY 2.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Fragments_of_the_Antikythera_Mechanism.jpg",
+        "checked": "several green corroded bronze fragments side by side in a museum case"
+       }
+      ]
+     }
+    },
+    {
+     "text": "همه حواسشون پیش مجسمه‌ها بود و این تیکه‌ها رو جدی نگرفتن.",
+     "say": "همه حَواسِشون پیشِ مُجَسَّمه‌ها بود و این تیکه‌ها رو جِدّی نَگِرِفتَن.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "Aspiotis Athens Archaeological Museum 3.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Aspiotis_Athens_Archaeological_Museum_3.jpg/1280px-Aspiotis_Athens_Archaeological_Museum_3.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Aspiotis_Athens_Archaeological_Museum_3.jpg",
+        "checked": "old photo postcard of a museum hall full of statues and vases in Athens"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "The Antikythera Mechanism (3471987204).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/The_Antikythera_Mechanism_%283471987204%29.jpg/1280px-The_Antikythera_Mechanism_%283471987204%29.jpg",
+        "license": "CC BY 2.0",
+        "credit": "Tilemahos Efthimiadis from Athens, Greece, CC BY 2.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Antikythera_Mechanism_(3471987204).jpg",
+        "checked": "a corroded fragment seen from the side, layers of gear teeth visible"
+       }
+      ]
+     }
+    },
+    {
+     "text": "تا اینکه سال هزار و نهصد و دو، یکی دقت کرد و دید روی یکی از تیکه‌ها یه چرخ‌دنده معلومه!",
+     "say": "تا اینکه سالِ هِزار و نُهصَد و دو، یکی دِقَّت کَرد و دید رویِ یکی از تیکه‌ها یه چَرخ‌دَنده مَعلومه!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "The Antikythera Mechanism (3471171927).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/The_Antikythera_Mechanism_%283471171927%29.jpg/1280px-The_Antikythera_Mechanism_%283471171927%29.jpg",
+        "license": "CC BY 2.0",
+        "credit": "Tilemahos Efthimiadis from Athens, Greece, CC BY 2.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Antikythera_Mechanism_(3471171927).jpg",
+        "checked": "close-up of Fragment A in the museum: corroded bronze with a large spoked gear wheel"
+       }
+      ],
+      "labels": [
+       {
+        "text": "چرخ‌دنده",
+        "x": 50,
+        "y": 45
+       }
+      ]
+     },
+     "sfx": "pop"
+    },
+    {
+     "text": "ایمان چشماشو ریز می‌کنه: «چرخ‌دنده؟ دو هزار سال پیش؟ مگه می‌شه؟»",
+     "say": "ایمان چَشماشو ریز می‌کُنه: «چَرخ‌دَنده؟ دو هِزار سال پیش؟ مَگه می‌شه؟»",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1424831",
+        "url": "https://pixabay.com/get/g46b772537a6e48822fc86d5c0ea837350d1e93a917fc56c82e75347fc62621efa53cd1178ee0cbe4c2efb24bde0afd002773577e71054dd3f9e8d3474928ffa9_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/vectors/detective-searching-man-search-1424831/",
+        "checked": "cartoon detective looking closely through a big magnifying glass, question mark"
+       },
+       {
+        "provider": "pixabay",
+        "id": "1452986",
+        "url": "https://pixabay.com/get/gdb1d68f0bfba57ec7dada79857f88063cd6f48a41748978f57ecff4cb69a5d96b16be9e181ce43d614f2a803f3f6b18a02fa2d42ae866db23ee9fe033934f1f7_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/macro-focus-gear-engine-vintage-1452986/",
+        "checked": "close-up of metal gear wheels with fine teeth"
+       }
+      ]
+     }
+    },
+    {
+     "text": "امروز ازش هشتاد و دو تا تیکه مونده که همه‌شون توی همین موزه‌ان.",
+     "say": "امروز اَزَش هَشتاد و دو تا تیکه مونده که همه‌شون تویِ همین موزه‌ان.",
+     "visual": {
+      "type": "stat",
+      "value": "۸۲",
+      "label": "تیکه از این دستگاه مونده"
+     }
+    },
+    {
+     "text": "و توشون دست‌کم سی تا چرخ‌دنده‌ی برنزی پیدا شده.",
+     "say": "و توشون دَست‌کَم سی تا چَرخ‌دَنده‌یِ بُرُنزی پِیدا شُده.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "NAMA Machine d'Anticythère 2.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/NAMA_Machine_d%27Anticyth%C3%A8re_2.jpg",
+        "license": "CC BY 2.5",
+        "credit": "No machine-readable author provided. Marsyas assumed (based on copyright claims), CC BY 2.5, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:NAMA_Machine_d%27Anticyth%C3%A8re_2.jpg",
+        "checked": "close-up of a corroded bronze fragment with round gear shapes"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "The Antikythera Mechanism (3471987204).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/The_Antikythera_Mechanism_%283471987204%29.jpg/1280px-The_Antikythera_Mechanism_%283471987204%29.jpg",
+        "license": "CC BY 2.0",
+        "credit": "Tilemahos Efthimiadis from Athens, Greece, CC BY 2.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Antikythera_Mechanism_(3471987204).jpg",
+        "checked": "a corroded fragment seen from the side, layers of gear teeth visible"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "Antikythera1.svg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Antikythera1.svg/1280px-Antikythera1.svg.png",
+        "license": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Antikythera1.svg",
+        "checked": "diagram of the reconstructed gear train with calendar, eclipse and moon-phase dials"
+       }
+      ]
+     }
+    },
+    {
+     "text": "ولی یه مشکل بزرگ بود: بیشتر چرخ‌دنده‌ها توی سنگ و زنگ گیر افتاده بودن و دیده نمی‌شدن.",
+     "say": "وَلی یه مُشکِلِ بُزُرگ بود: بیشتَرِ چَرخ‌دَنده‌ها تویِ سَنگ و زَنگ گیر اُفتاده بودَن و دیده نِمی‌شُدَن.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "The Antikythera Mechanism (3209890679).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/The_Antikythera_Mechanism_%283209890679%29.jpg/1280px-The_Antikythera_Mechanism_%283209890679%29.jpg",
+        "license": "CC BY 2.0",
+        "credit": "Tilemahos Efthimiadis from Athens, Greece, CC BY 2.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Antikythera_Mechanism_(3209890679).jpg",
+        "checked": "Fragment A in its glass display case, gears hidden under green corrosion"
+       }
+      ]
+     }
+    },
+    {
+     "text": "پس چطوری می‌شه توی یه سنگ رو دید، بدون اینکه بشکنیمش؟ حدس بزن!",
+     "say": "پَس چِطوری می‌شه تویِ یه سَنگ رو دید، بِدونِ اینکه بِشکَنیمِش؟ حَدس بِزَن!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1020142",
+        "url": "https://pixabay.com/get/g7cd1300fd721e111808425181cdfa68eea472a0218da95fa797a8241dd26609166cc86478f9e77194d1161ec071438caaeab878b913eb95ff28da347e923a578_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/magnifying-glass-looking-for-find-1020142/",
+        "checked": "3D white figure holding a big magnifying glass"
+       },
+       {
+        "provider": "pixabay",
+        "id": "2447170",
+        "url": "https://pixabay.com/get/gf4c529e116ee78a0bf0d587d21e9bffbdfc85b76d6226927b9dbd52e4caf5a52190489380f903e1cd4d4749e0ff20b56e2ceae25b2a010e8f2fd46641fb9156e_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/mountain-bike-bike-wheels-spokes-2447170/",
+        "checked": "X-ray style image of a bicycle: seeing the inside of an object"
+       }
+      ]
+     },
+     "rehook": true,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "title": "نگاه به داخل سنگ",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "اولین کسی که جدی رفت سراغش، یه دانشمند به اسم درک دسولا پرایس بود.",
+     "say": "اَوَّلین کَسی که جِدّی رَفت سُراغِش، یه دانِشمَند به اسمِ دِرِک دِسولا پِرایس بود.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "DerekJSPrice.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/DerekJSPrice.jpg",
+        "license": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:DerekJSPrice.jpg",
+        "checked": "photo of Derek de Solla Price sitting with a model of the mechanism"
+       }
+      ]
+     }
+    },
+    {
+     "text": "اون سال‌ها روی این تیکه‌ها کار کرد و با پرتوهای مخصوص ازشون عکس گرفت.",
+     "say": "اون سال‌ها رویِ این تیکه‌ها کار کَرد و با پَرتوهایِ مَخصوص اَزَشون عَکس گِرِفت.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "2447170",
+        "url": "https://pixabay.com/get/gf4c529e116ee78a0bf0d587d21e9bffbdfc85b76d6226927b9dbd52e4caf5a52190489380f903e1cd4d4749e0ff20b56e2ceae25b2a010e8f2fd46641fb9156e_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/mountain-bike-bike-wheels-spokes-2447170/",
+        "checked": "X-ray style image of a bicycle: seeing the inside of an object"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "NAMA Machine d'Anticythère 1.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/NAMA_Machine_d%27Anticyth%C3%A8re_1.jpg",
+        "license": "CC BY 2.5",
+        "credit": "No machine-readable author provided. Marsyas assumed (based on copyright claims), CC BY 2.5, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:NAMA_Machine_d%27Anticyth%C3%A8re_1.jpg",
+        "checked": "the main corroded green bronze fragment (Fragment A) with the big four-spoked gear wheel"
+       }
+      ]
+     }
+    },
+    {
+     "text": "پرایس گفت این یه جور ماشین‌حساب نجومیه؛ یعنی حرکت آسمونو حساب می‌کرده.",
+     "say": "پِرایس گُفت این یه جور ماشین‌حِسابِ نُجومیه؛ یَعنی حَرَکَتِ آسِمونو حِساب می‌کَرده.",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "34855",
+       "url": "https://cdn.pixabay.com/video/2020/04/03/34855-403777679_small.mp4",
+       "checked": "close-up of a watch mechanism with small gears moving"
+      }
+     }
+    },
+    {
+     "text": "حدسش خیلی جاها درست بود، ولی بعدا معلوم شد بعضی از جزئیاتش اشتباهه.",
+     "say": "حَدسِش خِیلی جاها دُرُست بود، وَلی بَعداً مَعلوم شُد بَعضی از جُزئیاتِش اِشتِباهه.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "Antikythera1.svg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Antikythera1.svg/1280px-Antikythera1.svg.png",
+        "license": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Antikythera1.svg",
+        "checked": "diagram of the reconstructed gear train with calendar, eclipse and moon-phase dials"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "The Antikythera Mechanism (3471976134).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/The_Antikythera_Mechanism_%283471976134%29.jpg/1280px-The_Antikythera_Mechanism_%283471976134%29.jpg",
+        "license": "CC BY 2.0",
+        "credit": "Tilemahos Efthimiadis from Athens, Greece, CC BY 2.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Antikythera_Mechanism_(3471976134).jpg",
+        "checked": "side view of a brass reconstruction: wooden-box-like frame, gears and a round dial"
+       }
+      ]
+     }
+    },
+    {
+     "text": "بعد رسیدیم به سال دو هزار و پنج. دانشمندا یه دستگاه سی‌تی‌اسکن هشت تنی آوردن موزه.",
+     "say": "بَعد رِسیدیم به سالِ دو هِزار و پَنج. دانِشمَندا یه دَستگاهِ سی‌تی‌اِسکَنِ هَشت تُنی آوُردَن موزه.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "2813911",
+        "url": "https://pixabay.com/get/gedd49887e69e0e5baa7bbe4c28faf3050ce458f70832c544a7cfb5a38e6dff8814d1f71dc78489702d574d252f97f79d61b3ffb642fdecf07a5505f58115cbdb_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/mri-magnetic-resonance-imaging-2813911/",
+        "checked": "empty modern CT scanner ring with its table"
+       }
+      ]
+     }
+    },
+    {
+     "text": "مثل سی‌تی‌اسکن بیمارستان، ولی خیلی قوی‌تر و دقیق‌تر.",
+     "say": "مِثلِ سی‌تی‌اِسکَنِ بیمارِستان، وَلی خِیلی قَوی‌تَر و دَقیق‌تَر.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "163715",
+        "url": "https://pixabay.com/get/g1a1958d67c99ab6ddbe42a1740c3727cc7b3711ccadcb8985a77da43dbaa4053b04595ad82149b1324c385d6b3147fe56203cb1b5127d13b831353bcd6550468_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/human-skeleton-human-body-anatomy-163715/",
+        "checked": "blue X-ray style illustration of a human body: scanning shows the inside"
+       },
+       {
+        "provider": "pixabay",
+        "id": "3098683",
+        "url": "https://pixabay.com/get/ge3e08298398c4d6295155959995e4658f8500d6769dac1498e78d953c77003552d774ee9752b18a09e16f29a96ebfeca07d7624fa04df77c9fc1802e24cfaca2_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/hospital-equipment-medicine-patient-3098683/",
+        "checked": "a CT scanner in a hospital room"
+       }
+      ]
+     }
+    },
+    {
+     "text": "این دستگاه تیکه‌ها رو لایه‌لایه نگاه کرد؛ مثل اینکه یه نون رو برش‌برش کنی.",
+     "say": "این دَستگاه تیکه‌ها رو لایه‌لایه نِگاه کَرد؛ مِثلِ اینکه یه نون رو بُرِش‌بُرِش کُنی.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "41598 2021 84310 Fig4 HTML.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/41598_2021_84310_Fig4_HTML.jpg/1280px-41598_2021_84310_Fig4_HTML.jpg",
+        "license": "CC BY 4.0",
+        "credit": "Freeth, T., Higgon, D., Dacanalis, A. et al., CC BY 4.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:41598_2021_84310_Fig4_HTML.jpg",
+        "checked": "scientific figure: photo of Fragment A, CT X-ray slices of the fragments and reconstructed gears"
+       }
+      ]
+     }
+    },
+    {
+     "text": "و یهو چرخ‌دنده‌های مخفی و بیشتر از دو هزار حرف نوشته‌ی ریز یونانی پیدا شد!",
+     "say": "و یِهو چَرخ‌دَنده‌هایِ مَخفی و بیشتَر از دو هِزار حَرفِ نِوِشته‌یِ ریزِ یونانی پِیدا شُد!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "5818033",
+        "url": "https://pixabay.com/get/g0a809eb34aeaa0354e78db133211f6bc6406b6a3df18aee38b982dd5117a3002077734d01bdcc208f69d525aa866839b079cc42f64baa8c78049806faf913721_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/letters-stone-texture-background-5818033/",
+        "checked": "stone carved with ancient Greek letters"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "The Antikythera Mechanism (3471171927).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/The_Antikythera_Mechanism_%283471171927%29.jpg/1280px-The_Antikythera_Mechanism_%283471171927%29.jpg",
+        "license": "CC BY 2.0",
+        "credit": "Tilemahos Efthimiadis from Athens, Greece, CC BY 2.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Antikythera_Mechanism_(3471171927).jpg",
+        "checked": "close-up of Fragment A in the museum: corroded bronze with a large spoked gear wheel"
+       }
+      ]
+     },
+     "sfx": "reveal"
+    },
+    {
+     "text": "این نوشته‌ها مثل یه دفترچه‌ی راهنما بودن که می‌گفتن هر عقربه چی رو نشون می‌ده.",
+     "say": "این نِوِشته‌ها مِثلِ یه دَفتَرچه‌یِ راهنَما بودَن که می‌گُفتَن هَر عَقرَبه چی رو نِشون می‌ده.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "The Antikythera Mechanism (3471978200).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/The_Antikythera_Mechanism_%283471978200%29.jpg/1280px-The_Antikythera_Mechanism_%283471978200%29.jpg",
+        "license": "CC BY 2.0",
+        "credit": "Tilemahos Efthimiadis from Athens, Greece, CC BY 2.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Antikythera_Mechanism_(3471978200).jpg",
+        "checked": "modern brass reconstruction, back plate with spiral dials"
+       }
+      ]
+     }
+    },
+    {
+     "text": "خب، حالا که دفترچه‌ی راهنما رو داریم... این دستگاه دقیقا چی‌کار می‌کرد؟",
+     "say": "خب، حالا که دَفتَرچه‌یِ راهنَما رو داریم... این دَستگاه دَقیقاً چی‌کار می‌کَرد؟",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "76479",
+       "url": "https://cdn.pixabay.com/video/2021/06/04/76479-559159434_large.mp4",
+       "checked": "colourful cartoon gear wheels turning together"
+      }
+     },
+     "rehook": true
+    }
+   ]
+  },
+  {
+   "title": "یه آسمون توی یه جعبه",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "تصور کن یه جعبه‌ی چوبی با صفحه‌های برنزی و یه دسته‌ی کوچیک کنارش.",
+     "say": "تَصَوُّر کُن یه جَعبه‌یِ چوبی با صَفحه‌هایِ بُرُنزی و یه دَسته‌یِ کوچیک کِنارِش.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "The Antikythera Mechanism (3471976134).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/The_Antikythera_Mechanism_%283471976134%29.jpg/1280px-The_Antikythera_Mechanism_%283471976134%29.jpg",
+        "license": "CC BY 2.0",
+        "credit": "Tilemahos Efthimiadis from Athens, Greece, CC BY 2.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Antikythera_Mechanism_(3471976134).jpg",
+        "checked": "side view of a brass reconstruction: wooden-box-like frame, gears and a round dial"
+       }
+      ]
+     }
+    },
+    {
+     "text": "دسته رو می‌چرخوندی و عقربه‌ها راه می‌افتادن؛ انگار داری زمانو جلو و عقب می‌بری!",
+     "say": "دَسته رو می‌چَرخوندی و عَقرَبه‌ها راه می‌اُفتادَن؛ اِنگار داری زَمانو جِلو و عَقَب می‌بَری!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "The Antikythera Mechanism (3471161471).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/The_Antikythera_Mechanism_%283471161471%29.jpg/1280px-The_Antikythera_Mechanism_%283471161471%29.jpg",
+        "license": "CC BY 2.0",
+        "credit": "Tilemahos Efthimiadis from Athens, Greece, CC BY 2.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Antikythera_Mechanism_(3471161471).jpg",
+        "checked": "modern brass reconstruction of the mechanism, front with circular dials"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "The Antikythera Mechanism (3471978200).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/The_Antikythera_Mechanism_%283471978200%29.jpg/1280px-The_Antikythera_Mechanism_%283471978200%29.jpg",
+        "license": "CC BY 2.0",
+        "credit": "Tilemahos Efthimiadis from Athens, Greece, CC BY 2.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Antikythera_Mechanism_(3471978200).jpg",
+        "checked": "modern brass reconstruction, back plate with spiral dials"
+       }
+      ]
+     }
+    },
+    {
+     "text": "کار اول: نشون می‌داد خورشید و ماه توی آسمون کجان.",
+     "say": "کارِ اَوَّل: نِشون می‌داد خورشید و ماه تویِ آسِمون کُجان.",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "44703",
+       "url": "https://cdn.pixabay.com/video/2020/07/14/44703-439940416_small.mp4",
+       "checked": "the half-lit moon in a dark sky"
+      }
+     }
+    },
+    {
+     "text": "کار دوم: شکل ماه رو نشون می‌داد؛ هلال، نیمه، کامل.",
+     "say": "کارِ دُوُّم: شِکلِ ماه رو نِشون می‌داد؛ هِلال، نیمه، کامِل.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "8006703",
+        "url": "https://pixabay.com/get/g530930108879d16dce8ddb48b3dfd029f65543bfe1d160189a370314b28dff2690e663ed5365d31793673bc12decad1481ed2b40ecbabb7ab0ab188c79ac6ece_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/moon-moon-phases-sky-8006703/",
+        "checked": "moon phases from thin crescent to full moon on black"
+       },
+       {
+        "provider": "pixabay",
+        "id": "25451",
+        "url": "https://pixabay.com/get/gdcf38170a31d3289513a243037aa281ee16e4b2dce710be44f7fc3768f62b5c7d9025500bdfed43b5dc8a0c6ebde8dac_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/vectors/lunar-phase-moon-lunar-phase-cycle-25451/",
+        "checked": "a row of moon phases"
+       },
+       {
+        "provider": "pixabay",
+        "id": "2186094",
+        "url": "https://pixabay.com/get/gd684d91011bb2a475b2c898877d1f1b381a1d99fd7e3cb64910d2d6d5bc56f72ae493845e5012ace4909253e0972d366c17d71d73be9c24e7abb74e99c1f7a2b_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/blodm%C3%A5ne-moon-the-full-moon-2186094/",
+        "checked": "a full circle of moon phases"
+       }
+      ]
+     }
+    },
+    {
+     "text": "کار سوم: یه تقویم داشت که روزا، ماه‌ها و سال‌ها رو می‌شمرد.",
+     "say": "کارِ سِوُّم: یه تَقویم داشت که روزا، ماه‌ها و سال‌ها رو می‌شِمُرد.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "660670",
+        "url": "https://pixabay.com/get/gee188da6efdbe3943bb2225caad9393027dc34e33339ac934da4af534499493e9c311675017c36079fba7fda75fc34e02672773f2e014ea7a52379497c7f270a_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/calendar-date-time-month-week-660670/",
+        "checked": "close-up of calendar day numbers"
+       },
+       {
+        "provider": "pixabay",
+        "id": "7544098",
+        "url": "https://pixabay.com/get/ga043352483f0f4eb86d0ba6d4620c12429de3ef8198bed246b70d42ad194db63790479872e166b484ce12e873cb53028d0df3a9225b6867642f8530afb829f86_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/vectors/calendar-2023-events-planning-7544098/",
+        "checked": "a full year calendar with twelve months"
+       }
+      ]
+     }
+    },
+    {
+     "text": "کار چهارم که از همه باحال‌تره: خورشیدگرفتگی و ماه‌گرفتگی رو پیش‌بینی می‌کرد!",
+     "say": "کارِ چَهارُم که از همه باحال‌تَره: خورشیدگِرِفتِگی و ماه‌گِرِفتِگی رو پیش‌بینی می‌کَرد!",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "129896",
+       "url": "https://cdn.pixabay.com/video/2022/09/01/129896-746154190_large.mp4",
+       "checked": "a glowing ring of a solar eclipse in a black sky"
+      }
+     },
+     "sfx": "reveal"
+    },
+    {
+     "text": "اونم سال‌ها قبل از اینکه اتفاق بیفتن.",
+     "say": "اونَم سال‌ها قَبل از اینکه اِتِّفاق بیُفتَن.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "8676091",
+        "url": "https://pixabay.com/get/g86789481d82ed995c8b96779ac3f0490b479ea34d2af4104921060510d4ca78266915440c6350343e9cbdde6b2dfe8fca59fe363a4335fba18cc2302e5f7cd47_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/ai-generated-moon-eclipse-sun-8676091/",
+        "checked": "total solar eclipse with the bright corona"
+       },
+       {
+        "provider": "pixabay",
+        "id": "4566021",
+        "url": "https://pixabay.com/get/gce30934f2337cfbe3e84705fa26e4f2c129147a0d4e664e0796c5ef79d25cc86e20fd344d98f4d357895903370d04b7bb69bd1c85c8560d65134a312f485eefd_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/fantasy-darling-eclipse-night-4566021/",
+        "checked": "solar eclipse ring above a dark landscape"
+       }
+      ]
+     }
+    },
+    {
+     "text": "ولی صبر کن؛ یه کار دیگه هم می‌کرد که اصلا انتظارشو نداری...",
+     "say": "وَلی صَبر کُن؛ یه کارِ دیگه هَم می‌کَرد که اَصلاً اِنتِظارِشو نَداری...",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "9846",
+       "url": "https://cdn.pixabay.com/video/2017/06/12/9846-221477041_large.mp4",
+       "checked": "old brass gears slowly turning in the dark",
+       "start": 20
+      }
+     },
+     "rehook": true,
+     "sfx": "tick"
+    },
+    {
+     "text": "یه صفحه‌ی کوچیک داشت که نوبت مسابقه‌های بزرگ یونان رو نشون می‌داد؛ مثل بازی‌های المپیک!",
+     "say": "یه صَفحه‌یِ کوچیک داشت که نوبَتِ مُسابِقه‌هایِ بُزُرگِ یونان رو نِشون می‌داد؛ مِثلِ بازی‌هایِ اِلَمپیک!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "106228",
+        "url": "https://pixabay.com/get/g91300baf6e4111215854016d6f936c775d236c8f37be263f64e36e19f13471fc1f7a939ae47e169ec27e269bd1d5023522a8054ad8a1a53a6f1b08b61b0b0790_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/greece-olympia-site-olympic-games-106228/",
+        "checked": "ancient stone ruins at Olympia among pine trees"
+       },
+       {
+        "provider": "pixabay",
+        "id": "2721244",
+        "url": "https://pixabay.com/get/g14de90974e3554bd7e9cb5140693fd21431ecf521fe70ec3a7ec22c5436d779d464b8645ae0b5e73ce7de010d66a207f4a31f67d92b3309e7a62228eb5797509_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/greece-olympia-peloponnese-2721244/",
+        "checked": "ancient columns of the Philippeion at Olympia"
+       }
+      ]
+     }
+    },
+    {
+     "text": "بازی‌های المپیک هر چهار سال یه بار برگزار می‌شد.",
+     "say": "بازی‌هایِ اِلَمپیک هَر چَهار سال یه بار بَرگُزار می‌شُد.",
+     "visual": {
+      "type": "stat",
+      "value": "۴ سال",
+      "label": "یه بار المپیک"
+     }
+    },
+    {
+     "text": "کار پنجم هنوز سر جزئیاتش بحثه: احتمالا حرکت پنج تا سیاره‌ای که اون موقع می‌شناختن رو هم نشون می‌داد.",
+     "say": "کارِ پَنجُم هَنوز سَرِ جُزئیاتِش بَحثه: اِحتِمالاً حَرَکَتِ پَنج تا سَیّاره‌ای که اون موقِع می‌شِناختَن رو هَم نِشون می‌داد.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "41598 2021 84310 Fig5 HTML.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/41598_2021_84310_Fig5_HTML.jpg/1280px-41598_2021_84310_Fig5_HTML.jpg",
+        "license": "CC BY 4.0",
+        "credit": "Freeth, T., Higgon, D., Dacanalis, A. et al., CC BY 4.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:41598_2021_84310_Fig5_HTML.jpg",
+        "checked": "research reconstruction of small gear systems for the Sun, nodes, Venus and Mercury"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "41598 2021 84310 Fig6 HTML.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/41598_2021_84310_Fig6_HTML.jpg/1280px-41598_2021_84310_Fig6_HTML.jpg",
+        "license": "CC BY 4.0",
+        "credit": "Freeth, T., Higgon, D., Dacanalis, A. et al., CC BY 4.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:41598_2021_84310_Fig6_HTML.jpg",
+        "checked": "research reconstruction: front plates with planet rings and exploded view of the gears"
+       }
+      ]
+     }
+    },
+    {
+     "text": "چون چرخ‌دنده‌های این بخش گم شدن، دانشمندا از روی نوشته‌ها بازسازیش می‌کنن.",
+     "say": "چون چَرخ‌دَنده‌هایِ این بَخش گُم شُدَن، دانِشمَندا از رویِ نِوِشته‌ها بازسازیش می‌کُنَن.",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "25795",
+       "url": "https://cdn.pixabay.com/video/2019/08/05/25795-352978410_large.mp4",
+       "checked": "a grey rocky planet like Mercury slowly turning in space"
+      }
+     }
+    },
+    {
+     "text": "میا با تعجب می‌گه: «یعنی یه آسمون کامل، توی یه جعبه!»",
+     "say": "میا با تَعَجُّب می‌گه: «یَعنی یه آسِمونِ کامِل، تویِ یه جَعبه!»",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "NAMA Machine d'Anticythère 5.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/NAMA_Machine_d%27Anticyth%C3%A8re_5.jpg",
+        "license": "CC BY 2.5",
+        "credit": "No machine-readable author provided. Marsyas assumed (based on copyright claims), CC BY 2.5, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:NAMA_Machine_d%27Anticyth%C3%A8re_5.jpg",
+        "checked": "tall brass reconstruction showing the back with two large spiral dials"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "NAMA Machine d'Anticythère 6.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/NAMA_Machine_d%27Anticyth%C3%A8re_6.jpg",
+        "license": "CC BY 2.5",
+        "credit": "No machine-readable author provided. Marsyas assumed (based on copyright claims), CC BY 2.5, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:NAMA_Machine_d%27Anticyth%C3%A8re_6.jpg",
+        "checked": "brass reconstruction standing in a glass case, front dial and side gears"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "چند سالشه؟",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "حالا یه سؤال مهم: این دستگاه واقعا چند سالشه؟",
+     "say": "حالا یه سُؤالِ مُهِم: این دَستگاه واقِعاً چَند سالِشه؟",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "The Antikythera Mechanism (3210740644).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/The_Antikythera_Mechanism_%283210740644%29.jpg/1280px-The_Antikythera_Mechanism_%283210740644%29.jpg",
+        "license": "CC BY 2.0",
+        "credit": "Tilemahos Efthimiadis from Athens, Greece, CC BY 2.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Antikythera_Mechanism_(3210740644).jpg",
+        "checked": "museum display case with the fragments and a sign THE ANTIKYTHERA MECHANISM"
+       }
+      ]
+     },
+     "rehook": true
+    },
+    {
+     "text": "کشتی حدود دو هزار و صد سال پیش غرق شده؛ پس دستگاه دست‌کم همین‌قدر قدیمیه.",
+     "say": "کِشتی حُدودِ دو هِزار و صَد سال پیش غَرق شُده؛ پَس دَستگاه دَست‌کَم همین‌قَدر قَدیمیه.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "4168954",
+        "url": "https://pixabay.com/get/g6553152c079aa11b7b39de4f1964a81999f70c4df18ead53e0ceda7100881f97eb1b5c40c55751b31245934622b6995b8f35eeb44f53bac52ba98b8e83b6447e_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/ship-sea-ocean-sailboat-assembly-4168954/",
+        "checked": "an old wooden sailing ship in a storm with big waves"
+       },
+       {
+        "provider": "pixabay",
+        "id": "2719163",
+        "url": "https://pixabay.com/get/g1b7543d93ce0348c3476d79e9eda7f7988e2ec79645217eba86a523ae4a1717185b37f4a0e07b5610199a002108990cb85c851854fe830687c6842f4cb4fd210_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/argo-ship-ancient-greek-greece-2719163/",
+        "checked": "replica of an ancient Greek ship with oars and a sail"
+       }
+      ]
+     }
+    },
+    {
+     "text": "ولی دقیقا کی ساخته شده؟ اینجا دانشمندا با هم توافق ندارن.",
+     "say": "وَلی دَقیقاً کِی ساخته شُده؟ اینجا دانِشمَندا با هَم تَوافُق نَدارَن.",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "34855",
+       "url": "https://cdn.pixabay.com/video/2020/04/03/34855-403777679_small.mp4",
+       "checked": "small watch gears ticking: the question of time",
+       "start": 3
+      }
+     }
+    },
+    {
+     "text": "روی تابلوی موزه نوشته حدود صد و پنجاه تا صد سال قبل از میلاد؛ بعضی پژوهشگرا قدیمی‌ترش می‌دونن.",
+     "say": "رویِ تابلویِ موزه نِوِشته حُدودِ صَد و پَنجاه تا صَد سال قَبل از میلاد؛ بَعضی پِژوهِشگَرا قَدیمی‌تَرِش می‌دونَن.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "Ancient Greece The Antikythera Mechanism (27869161744).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Ancient_Greece_The_Antikythera_Mechanism_%2827869161744%29.jpg/1280px-Ancient_Greece_The_Antikythera_Mechanism_%2827869161744%29.jpg",
+        "license": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Ancient_Greece_The_Antikythera_Mechanism_(27869161744).jpg",
+        "checked": "museum label in Greek and English: 7 large and 75 small fragments, at least 30 gears, wooden-framed case, dated ca 150-100 BC"
+       }
+      ]
+     }
+    },
+    {
+     "text": "پس اگه کسی با خیال راحت یه سال دقیق گفت، یه کم بهش شک کن!",
+     "say": "پَس اگه کَسی با خیالِ راحَت یه سالِ دَقیق گُفت، یه کَم بِهِش شَک کُن!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1424831",
+        "url": "https://pixabay.com/get/g46b772537a6e48822fc86d5c0ea837350d1e93a917fc56c82e75347fc62621efa53cd1178ee0cbe4c2efb24bde0afd002773577e71054dd3f9e8d3474928ffa9_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/vectors/detective-searching-man-search-1424831/",
+        "checked": "cartoon detective looking closely through a big magnifying glass, question mark"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "Fragments of the Antikythera Mechanism.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Fragments_of_the_Antikythera_Mechanism.jpg",
+        "license": "CC BY 2.0",
+        "credit": "Therese Clutario, CC BY 2.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Fragments_of_the_Antikythera_Mechanism.jpg",
+        "checked": "several green corroded bronze fragments side by side in a museum case"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "معمای هزار ساله",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "خب، وقتشه قولی که اول ویدیو دادمو عمل کنم.",
+     "say": "خب، وَقتِشه قُولی که اَوَّلِ ویدیو دادَمو عَمَل کُنَم.",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "9846",
+       "url": "https://cdn.pixabay.com/video/2017/06/12/9846-221477041_large.mp4",
+       "checked": "brass gears turning on black",
+       "start": 40
+      }
+     },
+     "rehook": true,
+     "sfx": "tick"
+    },
+    {
+     "text": "سؤال این بود: چرا تا بیشتر از هزار سال بعدش، هیچ‌جا دستگاهی به این پیچیدگی پیدا نشده؟",
+     "say": "سُؤال این بود: چِرا تا بیشتَر از هِزار سال بَعدِش، هیچ‌جا دَستگاهی به این پیچیدِگی پِیدا نَشُده؟",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "The Antikythera Mechanism (3471171927).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/The_Antikythera_Mechanism_%283471171927%29.jpg/1280px-The_Antikythera_Mechanism_%283471171927%29.jpg",
+        "license": "CC BY 2.0",
+        "credit": "Tilemahos Efthimiadis from Athens, Greece, CC BY 2.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Antikythera_Mechanism_(3471171927).jpg",
+        "checked": "close-up of Fragment A in the museum: corroded bronze with a large spoked gear wheel"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "Antikythera1.svg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Antikythera1.svg/1280px-Antikythera1.svg.png",
+        "license": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Antikythera1.svg",
+        "checked": "diagram of the reconstructed gear train with calendar, eclipse and moon-phase dials"
+       }
+      ]
+     }
+    },
+    {
+     "text": "تازه حدود هزار و چهارصد سال بعد، توی اروپا ساعتای نجومی با چرخ‌دنده ساخته شدن.",
+     "say": "تازه حُدودِ هِزار و چَهارصَد سال بَعد، تویِ اُروپا ساعَتایِ نُجومی با چَرخ‌دَنده ساخته شُدَن.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "De Dondi Clock Price 1959 8.png",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/De_Dondi_Clock_Price_1959_8.png/1280px-De_Dondi_Clock_Price_1959_8.png",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:De_Dondi_Clock_Price_1959_8.png",
+        "checked": "1959 drawing of de Dondi's 14th-century astronomical clock dial with its gearing"
+       }
+      ]
+     }
+    },
+    {
+     "text": "جواب قطعی رو هیچ‌کس نمی‌دونه. ولی یه حدس جالب هست.",
+     "say": "جَوابِ قَطعی رو هیچ‌کَس نِمی‌دونه. وَلی یه حَدسِ جالِب هست.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1020142",
+        "url": "https://pixabay.com/get/g7cd1300fd721e111808425181cdfa68eea472a0218da95fa797a8241dd26609166cc86478f9e77194d1161ec071438caaeab878b913eb95ff28da347e923a578_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/magnifying-glass-looking-for-find-1020142/",
+        "checked": "3D white figure holding a big magnifying glass"
+       },
+       {
+        "provider": "pixabay",
+        "id": "1205634",
+        "url": "https://pixabay.com/get/gcacff365660ce9b139f70b68e62b4de534ca2eb23c5b366c7203a3c2cc81ff72857f673ade0d7b429b44d10f934df8be55670728f6920cd8f295d02b0d232a54_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/clock-pocket-watch-clockwork-1205634/",
+        "checked": "an old pocket watch movement with brass gears"
+       }
+      ]
+     }
+    },
+    {
+     "text": "برنز گرون بود و آدما وسایل برنزی کهنه رو آب می‌کردن تا یه چیز تازه بسازن.",
+     "say": "بُرُنز گِرون بود و آدَما وَسایِلِ بُرُنزیِ کُهنه رو آب می‌کَردَن تا یه چیزِ تازه بِسازَن.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "Ancient Greece Bronze Statue of a Youth, from Antikythera Shipwreck, c. 340-330 BC.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Ancient_Greece_Bronze_Statue_of_a_Youth%2C_from_Antikythera_Shipwreck%2C_c._340-330_BC.jpg/1280px-Ancient_Greece_Bronze_Statue_of_a_Youth%2C_from_Antikythera_Shipwreck%2C_c._340-330_BC.jpg",
+        "license": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Ancient_Greece_Bronze_Statue_of_a_Youth,_from_Antikythera_Shipwreck,_c._340-330_BC.jpg",
+        "checked": "bronze head of an ancient statue: bronze objects like this were valuable"
+       }
+      ]
+     }
+    },
+    {
+     "text": "شاید دستگاه‌های دیگه‌ای هم بودن که آب شدن و از بین رفتن.",
+     "say": "شایَد دَستگاه‌هایِ دیگه‌ای هَم بودَن که آب شُدَن و از بِین رَفتَن.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1452986",
+        "url": "https://pixabay.com/get/gdb1d68f0bfba57ec7dada79857f88063cd6f48a41748978f57ecff4cb69a5d96b16be9e181ce43d614f2a803f3f6b18a02fa2d42ae866db23ee9fe033934f1f7_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/macro-focus-gear-engine-vintage-1452986/",
+        "checked": "metal gear wheels"
+       },
+       {
+        "provider": "pixabay",
+        "id": "190677",
+        "url": "https://pixabay.com/get/g7a7d43aa752c8da689d9da2fe5886cd0fb8ede4a13e81664d689e1502d458047bbe4fdd324625e57f82c2515abc2838a2841ede10929f9bf326169017f56a419_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/tower-clock-historical-clockwork-190677/",
+        "checked": "old clock face on red machinery with gears"
+       }
+      ]
+     }
+    },
+    {
+     "text": "ولی این یکی شانس آورد، چون دو هزار سال ته دریا قایم شده بود!",
+     "say": "وَلی این یکی شانس آوُرد، چون دو هِزار سال تَهِ دَریا قایِم شُده بود!",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "750",
+       "url": "https://cdn.pixabay.com/video/2015/09/12/750-139151384_large.mp4",
+       "checked": "an old wreck hidden on the sea floor with fish around it",
+       "start": 3
+      }
+     },
+     "sfx": "reveal"
+    }
+   ]
+  },
+  {
+   "title": "سه نکته",
+   "layer": "summary",
+   "beats": [
+    {
+     "text": "خب، بیا سه تا نکته‌ی امروزو مرور کنیم.",
+     "say": "خب، بیا سه تا نُکته‌یِ امروزو مُرور کُنیم.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "The Antikythera Mechanism (3209887483).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/The_Antikythera_Mechanism_%283209887483%29.jpg/1280px-The_Antikythera_Mechanism_%283209887483%29.jpg",
+        "license": "CC BY 2.0",
+        "credit": "Tilemahos Efthimiadis from Athens, Greece, CC BY 2.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Antikythera_Mechanism_(3209887483).jpg",
+        "checked": "three corroded fragments of the mechanism displayed in a glass case in the museum"
+       }
+      ]
+     }
+    },
+    {
+     "text": "یک: غواصای اسفنج سال هزار و نهصد، توی یه کشتی غرق‌شده کنار جزیره‌ی آنتیکیترا پیداش کردن.",
+     "say": "یِک: غَوّاصایِ اِسفَنج سالِ هِزار و نُهصَد، تویِ یه کِشتیِ غَرق‌شُده کِنارِ جَزیره‌یِ آنتیکیتِرا پِیداش کَردَن.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "6926378",
+        "url": "https://pixabay.com/get/gba6d6cebab9d19978c7f01735eed3f4726b2e41c9e1a809356bce705f74a2bb0348238d8e8e1934b6039fa520c1349192c6b3aff94e53779f47601f8aae07791_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/vectors/diver-underwater-the-character-6926378/",
+        "checked": "cartoon old-fashioned diver in a brass helmet and green suit"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "Antikythera Island, Greece (ASTER).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Antikythera_Island%2C_Greece_%28ASTER%29.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Antikythera_Island,_Greece_(ASTER).jpg",
+        "checked": "satellite image of the small island of Antikythera"
+       }
+      ]
+     }
+    },
+    {
+     "text": "دو: سی‌تی‌اسکن نشون داد توش پر از چرخ‌دنده و نوشته‌ی مخفیه.",
+     "say": "دو: سی‌تی‌اِسکَن نِشون داد توش پُر از چَرخ‌دَنده و نِوِشته‌یِ مَخفیه.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "41598 2021 84310 Fig4 HTML.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/41598_2021_84310_Fig4_HTML.jpg/1280px-41598_2021_84310_Fig4_HTML.jpg",
+        "license": "CC BY 4.0",
+        "credit": "Freeth, T., Higgon, D., Dacanalis, A. et al., CC BY 4.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:41598_2021_84310_Fig4_HTML.jpg",
+        "checked": "scientific figure: photo of Fragment A, CT X-ray slices of the fragments and reconstructed gears"
+       },
+       {
+        "provider": "pixabay",
+        "id": "2813911",
+        "url": "https://pixabay.com/get/gedd49887e69e0e5baa7bbe4c28faf3050ce458f70832c544a7cfb5a38e6dff8814d1f71dc78489702d574d252f97f79d61b3ffb642fdecf07a5505f58115cbdb_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/mri-magnetic-resonance-imaging-2813911/",
+        "checked": "empty modern CT scanner ring with its table"
+       }
+      ]
+     }
+    },
+    {
+     "text": "سه: گرفتگی‌ها، شکل ماه، تقویم و نوبت بازی‌های المپیکو حساب می‌کرد.",
+     "say": "سه: گِرِفتِگی‌ها، شِکلِ ماه، تَقویم و نوبَتِ بازی‌هایِ اِلَمپیکو حِساب می‌کَرد.",
+     "visual": {
+      "type": "list",
+      "items": [
+       "گرفتگی‌ها",
+       "شکل ماه",
+       "تقویم",
+       "نوبت المپیک"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "با ما همراه باش",
+   "layer": "cta",
+   "beats": [
+    {
+     "text": "اپ کومندی به‌زودی میاد تا با کوروش، میا و ایمان به ماجراهای بیشتری سفر کنی.",
+     "say": "اَپ کومَندی به‌زودی میاد تا با کوروش، میا و ایمان به ماجَراهایِ بیشتَری سَفَر کُنی.",
+     "visual": {
+      "type": "title",
+      "text": "اپ کومندی به‌زودی!",
+      "highlight": "کومندی"
+     }
+    },
+    {
+     "text": "اگه این سفر به دو هزار سال پیش رو دوست داشتی، کانالو سابسکرایب کن.",
+     "say": "اگه این سَفَر به دو هِزار سال پیش رو دوست داشتی، کانالو سابسکرایب کُن.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "The Antikythera Mechanism (3471161471).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/The_Antikythera_Mechanism_%283471161471%29.jpg/1280px-The_Antikythera_Mechanism_%283471161471%29.jpg",
+        "license": "CC BY 2.0",
+        "credit": "Tilemahos Efthimiadis from Athens, Greece, CC BY 2.0, via Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Antikythera_Mechanism_(3471161471).jpg",
+        "checked": "modern brass reconstruction of the mechanism, front with circular dials"
+       },
+       {
+        "provider": "pixabay",
+        "id": "2719163",
+        "url": "https://pixabay.com/get/g1b7543d93ce0348c3476d79e9eda7f7988e2ec79645217eba86a523ae4a1717185b37f4a0e07b5610199a002108990cb85c851854fe830687c6842f4cb4fd210_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/argo-ship-ancient-greek-greece-2719163/",
+        "checked": "replica of an ancient Greek ship on calm water"
+       }
+      ]
+     }
+    },
+    {
+     "text": "و توی کامنتا بنویس: اگه ماشین زمان داشتی، دوست داشتی کدوم اختراع قدیمی رو از نزدیک ببینی؟",
+     "say": "و تویِ کامِنتا بِنِویس: اگه ماشینِ زَمان داشتی، دوست داشتی کُدوم اِختِراعِ قَدیمی رو از نَزدیک بِبینی؟",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "34855",
+       "url": "https://cdn.pixabay.com/video/2020/04/03/34855-403777679_small.mp4",
+       "checked": "watch gears turning: an old machine at work",
+       "start": 2
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
