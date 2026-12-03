@@ -237,14 +237,14 @@ def _gemini_all(says, seg, out_dir):
             for wait in (0, 120, 300, 600):                 # Google 503 'overloaded' can last minutes: wait and try the chain again
                 if wait:
                     print(f'all check models failed, retrying in {wait}s', file=sys.stderr); time.sleep(wait)
-                quota_only = True
+                transient = False
                 for m in [gc.get('check_model')] + gc.get('check_fallback_models', []):
                     try:
                         res = g.check(wav, text, model=m); break
                     except Exception as e:
-                        quota_only = quota_only and isinstance(e, g.QuotaError)
+                        transient = transient or (not isinstance(e, g.QuotaError) and any(x in str(e) for x in (' 500', ' 503', 'timed out')))
                         print('check model failed', m, str(e)[:150], file=sys.stderr)
-                if res is not None or quota_only:   # daily quota will not come back by waiting minutes
+                if res is not None or not transient:   # only overload/timeouts pass in minutes; quota or 404 do not
                     break
             if res is None:
                 raise RuntimeError('pronunciation check unavailable (all check models failed)')
