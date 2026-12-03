@@ -6,7 +6,7 @@ writer in each beat's `say` field. Diacritics are stripped again for the on-scre
 voice(ep, out_dir) -> (wav_path, timeline) where timeline = list of beats with start/end seconds and word timings.
 Quiz Shorts: a silent countdown (quiz.countdown_s) is inserted after the first beat (the question).
 """
-import asyncio, json, os, pathlib, re, subprocess, sys, urllib.request
+import asyncio, json, os, pathlib, re, subprocess, sys, time, urllib.request
 import numpy as np, soundfile as sf
 from .common import CFG, ROOT, sh, load
 
@@ -234,11 +234,16 @@ def _gemini_all(says, seg, out_dir):
             if rnd or not wav.exists():
                 g.speak(text, wav)
             res = None
-            for m in [gc.get('check_model')] + gc.get('check_fallback_models', []):
-                try:
-                    res = g.check(wav, text, model=m); break
-                except Exception as e:
-                    print('check model failed', m, str(e)[:150], file=sys.stderr)
+            for wait in (0, 120, 300, 600):                 # Google 503 'overloaded' can last minutes: wait and try the chain again
+                if wait:
+                    print(f'all check models failed, retrying in {wait}s', file=sys.stderr); time.sleep(wait)
+                for m in [gc.get('check_model')] + gc.get('check_fallback_models', []):
+                    try:
+                        res = g.check(wav, text, model=m); break
+                    except Exception as e:
+                        print('check model failed', m, str(e)[:150], file=sys.stderr)
+                if res is not None:
+                    break
             if res is None:
                 raise RuntimeError('pronunciation check unavailable (all check models failed)')
             issues = res.get('issues') or []
