@@ -3,6 +3,7 @@
  "kind": "long",
  "topic_id": "T03",
  "publish_at": "2026-12-06T15:30:00Z",
+ "not_before": "2026-12-06T00:00:00Z",
  "playlist": "long",
  "thumb_text": "روزش از سالش درازتره",
  "thumb_highlight": "درازتره",
