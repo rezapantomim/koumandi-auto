@@ -6,7 +6,7 @@ writer in each beat's `say` field. Diacritics are stripped again for the on-scre
 voice(ep, out_dir) -> (wav_path, timeline) where timeline = list of beats with start/end seconds and word timings.
 Quiz Shorts: a silent countdown (quiz.countdown_s) is inserted after the first beat (the question).
 """
-import asyncio, json, os, pathlib, re, shutil, subprocess, sys, time, urllib.request
+import asyncio, hashlib, json, os, pathlib, re, shutil, subprocess, sys, time, urllib.request
 import numpy as np, soundfile as sf
 from .common import CFG, ROOT, sh, load
 
@@ -46,6 +46,9 @@ def spoken(text):
         text = re.sub(r'(?<![\w‌ً-ْ])' + re.escape(w) + r'(?![\w‌ً-ْ])', say, text)
     return text
 
+
+# approved Gemini chunks, reused when a build is re-run (Actions keeps this folder with actions/cache)
+TTS_CACHE = pathlib.Path(os.environ.get('KOUMANDI_TTS_CACHE') or ROOT / 'work' / 'tts-cache')
 
 SR = 48000
 GAP_BEAT, GAP_SCENE = 0.22, 0.55
@@ -246,7 +249,12 @@ def _gemini_all(says, seg, out_dir):
         text = '\n'.join(says[i] for i in idx)
         wav = seg / f'chunk_{c:02d}.wav'
         best = None
-        for rnd in range(int(gc.get('retries', 1)) + 1):
+        sig = '|'.join([gc.get('voice', ''), gc.get('style', ''), text])
+        ck = TTS_CACHE / (hashlib.sha1(sig.encode('utf-8')).hexdigest() + '.wav')
+        cached = ck.exists()                               # a take that already passed the check: no TTS/check quota
+        if cached:
+            shutil.copyfile(ck, wav); print(f'chunk {c}: approved take from cache', file=sys.stderr)
+        for rnd in ([] if cached else range(int(gc.get('retries', 1)) + 1)):
             if rnd or not wav.exists():
                 g.speak(text, wav)
             res = None
@@ -273,6 +281,8 @@ def _gemini_all(says, seg, out_dir):
             if rnd == int(gc.get('retries', 1)):
                 report += best[1]
                 shutil.copyfile(wav.with_suffix('.best.wav'), wav)
+        if not cached and best and best[0] == 0:
+            TTS_CACHE.mkdir(parents=True, exist_ok=True); shutil.copyfile(wav, ck)
         audio, _ = _load(wav)
         for i, part in zip(idx, split_at_pauses(audio, [says[i] for i in idx])):
             arrays[i] = part

@@ -54,6 +54,13 @@ jobs:
         working-directory: render
         run: npm ci && npx remotion browser ensure
 
+      - name: Restore approved voice chunks
+        uses: actions/cache/restore@v4
+        with:
+          path: work/tts-cache
+          key: tts-${{ github.run_id }}
+          restore-keys: tts-
+
       - name: Build and publish
         env:
           YT_TOKEN_JSON: ${{ secrets.YT_TOKEN_JSON }}
@@ -70,6 +77,14 @@ jobs:
           if [ -n "${{ inputs.file }}" ]; then ARGS="--file ${{ inputs.file }}"; fi
           if [ -z "$ARGS" ] && [ -z "$YT_TOKEN_JSON" ]; then echo "::notice::YouTube is not connected yet (secret YT_TOKEN_JSON missing) -> nothing to do"; exit 0; fi
           python -m pipeline.run $ARGS
+
+      - name: Save approved voice chunks (also when the build failed)
+        if: always()
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: work/tts-cache
+          key: tts-${{ github.run_id }}
 
       - name: Preview files (dry runs)
         if: always() && github.event_name == 'workflow_dispatch' && inputs.dry_run
