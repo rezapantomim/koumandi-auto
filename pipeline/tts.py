@@ -6,7 +6,7 @@ writer in each beat's `say` field. Diacritics are stripped again for the on-scre
 voice(ep, out_dir) -> (wav_path, timeline) where timeline = list of beats with start/end seconds and word timings.
 Quiz Shorts: a silent countdown (quiz.countdown_s) is inserted after the first beat (the question).
 """
-import asyncio, json, os, pathlib, re, subprocess, sys, time, urllib.request
+import asyncio, json, os, pathlib, re, shutil, subprocess, sys, time, urllib.request
 import numpy as np, soundfile as sf
 from .common import CFG, ROOT, sh, load
 
@@ -16,6 +16,21 @@ _LEX = None
 
 def strip_marks(s):
     return HARAKAT.sub('', s)
+
+
+_DIAC = re.compile(r'[ً-ْٰ‌\s]')
+_REGISTER = {('یه', 'یک'), ('کوچیک', 'کوچک'), ('اینجوری', 'اینطوری'), ('چی', 'چه')}
+
+
+def _register_only(issue):
+    """True when the voice only read the colloquial word in its formal form (or the reverse): style, not a wrong word."""
+    a, b = (_DIAC.sub('', str(issue.get(k, ''))) for k in ('word', 'heard'))
+    if not a or not b or a == b:                       # same letters, other vowels = a real mistake
+        return False
+    for x, y in ((a, b), (b, a)):
+        if (x, y) in _REGISTER or y == x + 'د' or y == x.replace('ون', 'ان') or y == x.replace('ونه', 'انه'):
+            return True
+    return False
 
 
 def lexicon():
@@ -103,7 +118,7 @@ def _el_key():
 
 def el_remaining():
     """Characters left in the ElevenLabs plan this month."""
-    import requests
+    import re, shutilquests
     r = requests.get(f'{EL_API}/user/subscription', headers={'xi-api-key': _el_key()}, timeout=30)
     r.raise_for_status(); s = r.json()
     return s['character_limit'] - s['character_count']
@@ -230,6 +245,7 @@ def _gemini_all(says, seg, out_dir):
     for c, idx in enumerate(_chunks(says, int(gc.get('chunk_words', 260)))):
         text = '\n'.join(says[i] for i in idx)
         wav = seg / f'chunk_{c:02d}.wav'
+        best = None
         for rnd in range(int(gc.get('retries', 1)) + 1):
             if rnd or not wav.exists():
                 g.speak(text, wav)
@@ -248,12 +264,15 @@ def _gemini_all(says, seg, out_dir):
                     break
             if res is None:
                 raise RuntimeError('pronunciation check unavailable (all check models failed)')
-            issues = res.get('issues') or []
+            issues = [x for x in (res.get('issues') or []) if not _register_only(x)]
             print(f'chunk {c} round {rnd}: {len(idx)} beats, issues {issues}', file=sys.stderr)
+            if best is None or len(issues) < best[0]:      # keep the cleanest take of this chunk
+                best = (len(issues), issues); shutil.copyfile(wav, wav.with_suffix('.best.wav'))
             if not issues:
                 break
             if rnd == int(gc.get('retries', 1)):
-                report += issues
+                report += best[1]
+                shutil.copyfile(wav.with_suffix('.best.wav'), wav)
         audio, _ = _load(wav)
         for i, part in zip(idx, split_at_pauses(audio, [says[i] for i in idx])):
             arrays[i] = part

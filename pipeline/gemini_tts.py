@@ -76,6 +76,7 @@ def speak(text, wav, voice=None, model=None, style=None):
 
 CHECK_PROMPT = """You are a strict native Persian (Farsi) speech reviewer. Listen to the audio and compare it with the script below.
 The script may carry diacritics (اعراب) that show the intended reading of ambiguous words.
+Do NOT report a word read in its formal form instead of the colloquial spelling or the reverse (یه/یک، نشون/نشان، کوچیک/کوچک، می‌کنن/می‌کنند): that is style, not a mistake.
 List every word the speaker pronounced wrongly: wrong vowel (e.g. kerm vs karam), a homograph read with the wrong meaning,
 a missing or wrong ezafe, a skipped/added word, or a clearly non-standard (non-Tehrani) reading. Ignore small differences in
 speed, emotion or pauses. Answer only JSON: {"ok": true|false, "issues": [{"word": "<script word>", "heard": "<what you heard, in Persian letters with diacritics>", "note": "<short reason>"}]}
