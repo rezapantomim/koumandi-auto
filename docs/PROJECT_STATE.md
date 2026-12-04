@@ -59,3 +59,4 @@
 - The queue moves one day: blue-sky goes out Fri 4 Dec, Antikythera Sat 5 Dec, Venus stays Sun 6 Dec. `not_before` limits builds to one per day.
 - Mon 7 Dec is unwritten. The writer needs the owner to log in to the claude CLI again.
 - tts.py no longer waits and retries when the only errors are daily-quota errors.
+- 2026-12-04: Antikythera failed three times. Run 1: Antikythera mispronounced. Run 2: colloquial/formal swaps. Run 3: the daily TTS quota ran out, because every run re-voices every chunk. It moves to Sat 5 Dec; Venus stays Sun 6 Dec. Builds start after the 08:00Z quota reset. The checker now ignores register swaps and keeps the best take of each chunk.
