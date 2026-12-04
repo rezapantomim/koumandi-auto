@@ -82,7 +82,7 @@
       "style": "Read the following Persian (Farsi) text aloud in natural, everyday spoken Tehrani Persian, like a friendly, energetic YouTuber talking to one viewer: relaxed and conversational, never formal, bookish or newsreader-like. Smile in the voice, let questions sound like real questions, build a little suspense on teasers, keep a lively but unhurried pace. The text carries diacritics (fatha, kasra, damma) on special words: they are authoritative - pronounce those words exactly as marked.",
       "check_model": "gemini-3.5-flash",
       "check_fallback_models": ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"],
-      "retries": 1,
+      "retries": 2,
       "_note": "Owner picked Puck (2026-11-27). Gemini guesses homographs wrong without diacritics (read عِلم as عَلَم); with diacritics OK. Every episode is listened back by check_model; beats with wrong words are re-voiced, still wrong -> not published.",
       "chunk_words": 260,
       "fallback_models": [
