@@ -1,0 +1,497 @@
+{
+ "id": "L-20261209-starlight-past",
+ "kind": "long",
+ "topic_id": "T06",
+ "publish_at": "2026-12-09T15:30:00Z",
+ "playlist": "long",
+ "thumb_text": "ستاره‌ای از گذشته",
+ "thumb_highlight": "گذشته",
+ "upload": {
+  "title": "نور ستاره‌ها از گذشته میاد! چقدر تو زمان به عقب نگاه می‌کنیم؟",
+  "description": "هر بار که به آسمون شب نگاه می‌کنی، داری گذشته رو می‌بینی! با کوروش، میا و ایمان یه شب زیر ستاره‌ها چادر بزن و بفهم نور خورشید چقدر تو راهه، سال نوری یعنی چی، نور بتلجوز از کی راه افتاده، و قدیمی‌ترین نوری که آدما تا حالا دیدن چند سال سفر کرده.\n\n{CHAPTERS}\n\nمنابع:\nNASA Space Place: What is a light-year?: https://spaceplace.nasa.gov/light-year/en/\nNASA Imagine the Universe: The nearest star: https://imagine.gsfc.nasa.gov/features/cosmic/nearest_star_info.html\nNASA: Moon facts: https://science.nasa.gov/moon/facts/\nNASA: Galaxies (universe ~13.8 billion years): https://science.nasa.gov/universe/galaxies/\nNASA: James Webb Space Telescope: https://science.nasa.gov/mission/webb/\nWikipedia: Light-second: https://en.wikipedia.org/wiki/Light-second\nWikipedia: Sirius: https://en.wikipedia.org/wiki/Sirius\nWikipedia: Betelgeuse: https://en.wikipedia.org/wiki/Betelgeuse\nWikipedia: Andromeda Galaxy: https://en.wikipedia.org/wiki/Andromeda_Galaxy\n\n#کومندی #نجوم #دانستنی",
+  "tags": [
+   "کومندی",
+   "نور ستاره‌ها",
+   "سال نوری چیست",
+   "سرعت نور",
+   "نور خورشید چند دقیقه",
+   "دیدن گذشته",
+   "کهکشان آندرومدا",
+   "بتلجوز",
+   "سیریوس",
+   "تلسکوپ جیمز وب",
+   "نجوم",
+   "فضا",
+   "دانستنی",
+   "بازی آموزشی",
+   "کوروش میا ایمان",
+   "light year",
+   "looking back in time",
+   "speed of light",
+   "koumandi"
+  ],
+  "hashtags": [
+   "#کومندی",
+   "#نجوم",
+   "#دانستنی"
+  ],
+  "pinned_comment": "جواب معمای نور ماه رو درست حدس زدی؟ 🌙 حالا بگو: اگه یه تلسکوپ جادویی داشتی، دلت می‌خواست نور کدوم لحظه از گذشته رو ببینی؟ 👇"
+ },
+ "sources": [
+  {"title": "NASA Space Place: What is a light-year? (300,000 km/s, Sun ~8.3 min)", "url": "https://spaceplace.nasa.gov/light-year/en/"},
+  {"title": "NASA Imagine the Universe: The nearest star (Alpha Centauri ~4.3 ly, light-year 9.46e12 km)", "url": "https://imagine.gsfc.nasa.gov/features/cosmic/nearest_star_info.html"},
+  {"title": "NASA: Moon facts (384,400 km)", "url": "https://science.nasa.gov/moon/facts/"},
+  {"title": "Wikipedia: Light-second (Moon ~1.3 light-seconds, Sun 8.3 light-minutes)", "url": "https://en.wikipedia.org/wiki/Light-second"},
+  {"title": "Wikipedia: Sirius (8.6 ly, brightest star of the night sky)", "url": "https://en.wikipedia.org/wiki/Sirius"},
+  {"title": "Wikipedia: Betelgeuse (about 400-600 ly; supernova likely within 100,000 years)", "url": "https://en.wikipedia.org/wiki/Betelgeuse"},
+  {"title": "Wikipedia: Andromeda Galaxy (2.5 million ly, one of the most distant naked-eye objects)", "url": "https://en.wikipedia.org/wiki/Andromeda_Galaxy"},
+  {"title": "NASA: James Webb Space Telescope (peers back over 13.5 billion years)", "url": "https://science.nasa.gov/mission/webb/"},
+  {"title": "NASA: Galaxies (universe formed ~13.8 billion years ago)", "url": "https://science.nasa.gov/universe/galaxies/"}
+ ],
+ "from_shorts": ["TG-83"],
+ "pronunciation_checked": [
+  "گُذَشته (past)",
+  "دَورِ زَمین (around), not دور = far; دُور / دُورتَر (far)",
+  "کُره‌یِ زَمین (globe), not کَره",
+  "مُرده (dead), not مَرده; زِنده",
+  "می‌رِسه / رِسیده (arrives), not رَسیده",
+  "شِکارچی (Orion), not شَکارچی",
+  "names/terms: سیریوس، بِتِلجوز، آندرومِدا، آلفا قَنطورِس، جِیمز وِب، تِلِسکوپ، کَهکِشان، اَبَرنُواَختَر، صَفَویه، سَیّاره، کیلومِتر، میلیارد",
+  "سالِ نوری (light-year) with ezafe",
+  "numbers: سیصَد هِزار، هَفت دور و نیم، یِک ثانیه و سه دَهُم، هَشت دَقیقه و بیست ثانیه، نُه هِزار و پونصَد میلیارد، هَشت و نیم، دَوازده، چِهارصَد تا شِشصَد، دو و نیم میلیون، سیزده و نیم میلیارد، سیزده و هَشت دَهُم میلیارد",
+  "یِک (one) in the summary vs یه (a)",
+  "ezafe kasra marked: آسِمونِ شَب، نورِ خورشید، سُرعَتِ نور، صورَتِ فَلَکیِ شِکارچی، تِلِسکوپِ فَضاییِ جِیمز وِب، تاریخِ کِیهان"
+ ],
+ "scenes": [
+  {
+   "title": "آسمونی که از گذشته میاد",
+   "layer": "hook",
+   "beats": [
+    {
+     "text": "می‌دونستی هر بار به آسمون شب نگاه می‌کنی، داری گذشته رو می‌بینی؟ جدی می‌گم!",
+     "say": "می‌دونِستی هَر بار به آسِمونِ شَب نِگاه می‌کُنی، داری گُذَشته رو می‌بینی؟ جِدّی می‌گَم!",
+     "visual": {"type": "stock", "clip": {"provider": "pixabay", "id": "31569", "url": "https://cdn.pixabay.com/video/2020/01/25/31569-387675206_large.mp4", "checked": "Milky Way full of stars over dark mountains, a lit tent in the corner"}},
+     "sfx": "riser"
+    },
+    {
+     "text": "بعضی از این نورها از وقتی راه افتادن که هنوز هیچ آدمی روی زمین نبود!",
+     "say": "بَعضی از این نورها از وَقتی راه اُفتادَن که هَنوز هیچ آدَمی رویِ زَمین نَبود!",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Andromeda Galaxy 2025.png", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Andromeda_Galaxy_2025.png/1280px-Andromeda_Galaxy_2025.png", "license": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_2025.png", "checked": "the Andromeda galaxy: a golden spiral disc seen at an angle among stars"},
+      {"provider": "pixabay", "id": "1866822", "url": "https://pixabay.com/get/gdd03a697be3c16c5effa747cfe4163fed234da58478d72fe85e56dcfb28b3f6e8a0aae7cbc2628b3e482cf8ac43abcfdd4374e4ed6300778b2b8e40589446f89_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/astronomy-constellation-dark-1866822/", "checked": "black night sky with the Milky Way over trees"}
+     ]}
+    },
+    {
+     "text": "آخر ویدیو می‌گم قدیمی‌ترین نوری که آدما تا حالا دیدن، چند سال تو راه بوده. یه عدد تو ذهنت نگه دار!",
+     "say": "آخِرِ ویدیو می‌گَم قَدیمی‌تَرین نوری که آدَما تا حالا دیدَن، چَند سال تو راه بوده. یه عَدَد تو ذِهنِت نِگَه دار!",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Webb's First Deep Field.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Webb%27s_First_Deep_Field.jpg/1280px-Webb%27s_First_Deep_Field.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Webb%27s_First_Deep_Field.jpg", "checked": "Webb's first deep field: thousands of tiny galaxies, some stretched into arcs, on black", "caption": "چند سال؟"},
+      {"provider": "pixabay", "id": "5021238", "url": "https://pixabay.com/get/g0363567c8a1cf19f8ed8133e94c058e8622308b886b7418a3574bca6392307f50073af9f7e6b78e27fd1d984674462a0222a873e0dd11328f0705dfaa2087cbe_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/the-universe-icon-symbol-a-month-5021238/", "checked": "cartoon set of planets, a rocket and a satellite on black"}
+     ]},
+     "rehook": true,
+     "sfx": "tick"
+    },
+    {
+     "text": "امروز با کوروش، میا و ایمان می‌ریم یه سفر تو زمان؛ فقط با چشم!",
+     "say": "امروز با کوروش، میا و ایمان می‌ریم یه سَفَر تو زَمان؛ فَقَط با چَشم!",
+     "visual": {"type": "title", "text": "نوری که از گذشته میاد", "highlight": "گذشته"}
+    }
+   ]
+  },
+  {
+   "title": "یه شب زیر ستاره‌ها",
+   "layer": "story",
+   "beats": [
+    {
+     "text": "کوروش، میا و ایمان رفتن بالای کوه و چادر زدن. هوا صافه و آسمون پر از ستاره‌ست.",
+     "say": "کوروش، میا و ایمان رَفتَن بالایِ کوه و چادُر زَدَن. هَوا صافه و آسِمون پُر از سِتاره‌ست.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "4363073", "url": "https://pixabay.com/get/gca027a19fcbfe921d8d6857513c3154db05edb83bb158167931c9ba295f742326c69899a1cf06007afd743849c209d938fbec95d8df5e07e38ee803a07437360_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/camp-camping-tent-nature-adventure-4363073/", "checked": "flat illustration: orange tent among pine trees and mountains under a starry sky"},
+      {"provider": "pixabay", "id": "7103189", "url": "https://pixabay.com/get/g22d863dacf8a45e7dddd6fbbf3845a11b0835ab2ef999489c7da0d226e217dfd0c8ac4f66706006d867ce7c75d5647e40de2168fb0924a858c3703107b5b6383_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/camp-moon-adventure-travel-night-7103189/", "checked": "two small tents on hills at dusk, crescent moon and first stars"}
+     ]},
+     "sfx": "whoosh"
+    },
+    {
+     "text": "ایمان یه ستاره‌ی خیلی پرنور رو نشون می‌ده: «اون ستاره الان دقیقا همون‌جاست؟»",
+     "say": "ایمان یه سِتاره‌یِ خِیلی پُرنور رو نِشون می‌ده: «اون سِتاره اَلان دَقیقاً هَمون‌جاست؟»",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "2869817", "url": "https://pixabay.com/get/g03fe2d085335ed512fad47e742f6cd385268459741a0815ad4b910b133f40075b38b78262b3c0c7eeca92d88303d3f7309240ba0da9501f7f110544c8da43a24_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/illustrations/north-star-stars-night-night-sky-2869817/", "checked": "one very bright star with a glowing trail over a dark forest at night"}
+     ]}
+    },
+    {
+     "text": "میا لبخند می‌زنه: «شاید! ولی نوری که الان می‌بینی، خیلی وقت پیش از اون ستاره راه افتاده.»",
+     "say": "میا لَبخَند می‌زَنه: «شاید! ولی نوری که اَلان می‌بینی، خِیلی وَقت پیش از اون سِتاره راه اُفتاده.»",
+     "visual": {"type": "stock", "clip": {"provider": "pixabay", "id": "10339", "url": "https://cdn.pixabay.com/video/2017/06/28/10339-865412856_large.mp4", "checked": "deep blue night sky over mountains reflected in a still lake"}}
+    },
+    {
+     "text": "کوروش چراغ‌قوه‌شو روشن می‌کنه و می‌گیره سمت تپه‌ی روبه‌رو.",
+     "say": "کوروش چِراغ‌قوه‌شو رُوشَن می‌کُنه و می‌گیره سَمتِ تَپّه‌یِ روبه‌رو.",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "3770625", "url": "https://pixabay.com/get/g336f47cf7ed3cd41d54f4b769a7a5dad5964a7766260f9c42d66f6de3e1b71e0bdd8078b32299414af17b37909c54cca41cab024ab453eb7dd48d68074c3bb8b_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/flashlight-hand-led-light-bright-3770625/", "checked": "hand holding a switched-on flashlight"}
+     ]}
+    },
+    {
+     "text": "«ببینین، نور یهو اونجاست!» میا می‌گه: «نه دیگه، یهو نیست. فقط خیلی خیلی سریعه!»",
+     "say": "«بِبینین، نور یِهو اونجاست!» میا می‌گه: «نه دیگه، یِهو نیست. فَقَط خِیلی خِیلی سَریعه!»",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "3770623", "url": "https://pixabay.com/get/ge536ed8bb331a918572afe2f81a79ac2e594ae5321bbc5603b0375f81bfa31c55f24da2265ce4e84caf13c010e891d1c008b9faaeb9ec9041ae100f2705f74f7_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/flashlight-led-light-bright-3770623/", "checked": "flashlight shining a white beam sideways"},
+      {"provider": "pixabay", "id": "9080432", "url": "https://pixabay.com/get/g0abada85e92a6b2031f055d1dfe9d09752cfe111b0540c6e7159c190f3e99d4a16d4df5a6a421e929a6c416315e914595140f2d7ef947e4f90ac63dbc45c7864_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/student-confused-question-cartoon-9080432/", "checked": "cartoon boy holding his chin, puzzled, with a question mark"}
+     ]},
+     "rehook": true,
+     "sfx": "pop"
+    }
+   ]
+  },
+  {
+   "title": "نور چقدر سریعه؟",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "نور تو هر ثانیه حدود سیصد هزار کیلومتر می‌ره.",
+     "say": "نور تو هَر ثانیه حُدودِ سیصَد هِزار کیلومِتر می‌رِه.",
+     "visual": {"type": "stat", "value": "۳۰۰٬۰۰۰", "label": "کیلومتر در هر ثانیه"},
+     "sfx": "impact"
+    },
+    {
+     "text": "یعنی تو یه ثانیه می‌تونه هفت دور و نیم دور کره‌ی زمین بچرخه!",
+     "say": "یَعنی تو یه ثانیه می‌تونه هَفت دَور و نیم دَورِ کُره‌یِ زَمین بِچَرخه!",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "92968", "url": "https://pixabay.com/get/g8250a30efe16f0630abf6b6aad5ea3c5e60d75999d094747cf4ab5a123d9caf1abe20682f91052cee9d031925c170821_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/hurricane-earth-satellite-tracking-92968/", "checked": "Earth seen from orbit with clouds and the thin blue air layer"}
+     ], "labels": [{"text": "هفت دور و نیم!", "x": 50, "y": 15}]}
+    },
+    {
+     "text": "واسه همین رو زمین به نظر میاد نور اصلا وقت نمی‌بره. ولی فضا خیلی بزرگه.",
+     "say": "واسه هَمین رو زَمین به نَظَر میاد نور اَصلاً وَقت نِمی‌بَره. ولی فَضا خِیلی بُزُرگه.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "3262811", "url": "https://pixabay.com/get/gf74e9c4ed0c762bb971c084a4b8580cf08ebc8b951a9f9052221ae10cc58f366f12b09da3e91265fdb2b99caa7010c905786cb3c775bd5d27d7df58cca2c8132_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/illustrations/space-rocket-night-cartoon-3262811/", "checked": "cartoon rocket launching through clouds into a blue sky with a moon and stars"},
+      {"provider": "pixabay", "id": "5021238", "url": "https://pixabay.com/get/g0363567c8a1cf19f8ed8133e94c058e8622308b886b7418a3574bca6392307f50073af9f7e6b78e27fd1d984674462a0222a873e0dd11328f0705dfaa2087cbe_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/the-universe-icon-symbol-a-month-5021238/", "checked": "cartoon planets and a rocket in space"}
+     ]}
+    },
+    {
+     "text": "نور خورشید، با همین سرعت باورنکردنی، حدود هشت دقیقه و بیست ثانیه تو راهه تا به ما برسه.",
+     "say": "نورِ خورشید، با هَمین سُرعَتِ باوَرنَکَردَنی، حُدودِ هَشت دَقیقه و بیست ثانیه تو راهه تا به ما بِرِسه.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "11582", "url": "https://pixabay.com/get/g2b33c1c89f1b14907c9c7f5bb3cc0d72251b02bbf15eb5929c305518d1f31667c3f6fb422e713f2d1a90fd722f81806d_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/sun-solar-flare-space-outer-space-11582/", "checked": "the whole Sun as a glowing orange ball on black", "caption": "۸ دقیقه و ۲۰ ثانیه"},
+      {"provider": "pixabay", "id": "92968", "url": "https://pixabay.com/get/g8250a30efe16f0630abf6b6aad5ea3c5e60d75999d094747cf4ab5a123d9caf1abe20682f91052cee9d031925c170821_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/hurricane-earth-satellite-tracking-92968/", "checked": "Earth from orbit", "caption": "زمین"}
+     ]}
+    },
+    {
+     "text": "پس خورشیدی که می‌بینی، خورشید هشت دقیقه پیشه!",
+     "say": "پَس خورشیدی که می‌بینی، خورشیدِ هَشت دَقیقه پیشه!",
+     "visual": {"type": "stock", "clip": {"provider": "pixabay", "id": "331030", "url": "https://cdn.pixabay.com/video/2026/01/28/331030_small.mp4", "checked": "sun low near the horizon behind a bare tree, warm evening sky"}}
+    },
+    {
+     "text": "فکرشو بکن: اگه خورشید یهو خاموش بشه، ما تا حدود هشت دقیقه هیچی نمی‌فهمیم!",
+     "say": "فِکرِشو بُکُن: اگه خورشید یِهو خاموش بِشه، ما تا حُدودِ هَشت دَقیقه هیچی نِمی‌فَهمیم!",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "1482921", "url": "https://pixabay.com/get/g6d17fcb3056ef6bc8a4382cb49b72f41f489a3cfc8fb8a78b165d4942e90dd3471943236ff253bc1c69663a12bf017b76c338d13a003246f4a1a1fec1c641941_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/solar-eclipse-sun-flare-solar-1482921/", "checked": "dark disc with only a thin glowing ring of light around it, like the Sun going dark"},
+      {"provider": "pixabay", "id": "2519654", "url": "https://pixabay.com/get/g43111f406f249bb19406644fb2b7dd591e802ebdb6b26769a673e0f086330900cc5ff8ed35cfb60c388624d8d7a5ba21496c38514a859a357a0f32147ac0a618_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/questions-man-head-success-lamp-2519654/", "checked": "two silhouette heads with question marks and light bulbs"}
+     ]},
+     "rehook": true,
+     "sfx": "tick"
+    },
+    {
+     "text": "ولی نگران نباش؛ خورشید حالا حالاها روشنه و قرار نیست خاموش بشه.",
+     "say": "ولی نِگَران نَباش؛ خورشید حالا حالاها رُوشَنه و قَرار نیست خاموش بِشه.",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "11581", "url": "https://pixabay.com/get/gd174d192297beae18b75cfe718d64064deeaea054a0e03f6c9581384e3689c0042fd03b8158fa29cbf434957336f1f84_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/sun-solar-flare-sunlight-eruption-11581/", "checked": "close-up of the Sun's edge with bright red loops of hot gas"}
+     ]}
+    }
+   ]
+  },
+  {
+   "title": "سال نوری یعنی چی؟",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "نور هر ستاره مثل یه نامه‌ست. هرچی فرستنده دورتر باشه، خبرش قدیمی‌تر به دستت می‌رسه.",
+     "say": "نورِ هَر سِتاره مِثلِ یه نامه‌ست. هَرچی فِرِستَنده دُورتَر باشه، خَبَرِش قَدیمی‌تَر به دَستِت می‌رِسه.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "8052497", "url": "https://pixabay.com/get/g065bb456db0354e1bb8018fd25d3653bfdaa6066ea4f4eb5133f69ca9b9c991307d6f7a30ca399dc4d1ef87ab99a268a6a8731009332d4ac1fb4478ea483e06c_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/illustrations/letter-job-envelope-paper-mail-8052497/", "checked": "illustration of an open letter and envelopes with a stamp"},
+      {"provider": "pixabay", "id": "1168634", "url": "https://pixabay.com/get/g4585e8c7c0b1f1bd098f3623efa2eb6a2c707431a513347ece7f78a234f9443d8bde43a1c44ee13084e93c6e404e751588282b951c244eb5f022fb0c36b9c7fd_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/illustrations/post-letter-antique-old-vintage-1168634/", "checked": "old yellowed airmail envelope covered with stamps and postmarks"}
+     ]}
+    },
+    {
+     "text": "واسه همین ستاره‌شناسا یه واحد باحال ساختن: سال نوری.",
+     "say": "واسه هَمین سِتاره‌شِناسا یه واحِدِ باحال ساختَن: سالِ نوری.",
+     "visual": {"type": "keyword", "text": "سال نوری", "highlight": "نوری"}
+    },
+    {
+     "text": "سال نوری زمان نیست، فاصله‌ست: راهی که نور تو یه سال می‌ره. نزدیک نه هزار و پونصد میلیارد کیلومتر!",
+     "say": "سالِ نوری زَمان نیست، فاصِله‌ست: راهی که نور تو یه سال می‌رِه. نَزدیکِ نُه هِزار و پونصَد میلیارد کیلومِتر!",
+     "visual": {"type": "image", "images": [
+      {"provider": "wikimedia", "id": "The bright star Alpha Centauri and its surroundings.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/The_bright_star_Alpha_Centauri_and_its_surroundings.jpg/1280px-The_bright_star_Alpha_Centauri_and_its_surroundings.jpg", "license": "CC BY 4.0", "credit": "ESO/DSS 2, CC BY 4.0, via Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:The_bright_star_Alpha_Centauri_and_its_surroundings.jpg", "checked": "one dazzling blue-white star in the middle of a field of many faint stars"}
+     ]}
+    },
+    {
+     "text": "نزدیک‌ترین ستاره‌ها بعد از خورشید، تو منظومه‌ی آلفا قنطورس‌ان؛ حدود چهار سال نوری دورتر.",
+     "say": "نَزدیک‌تَرین سِتاره‌ها بَعد از خورشید، تو مَنظومه‌یِ آلفا قَنطورِس‌اَن؛ حُدودِ چَهار سالِ نوری دُورتَر.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Best image of Alpha Centauri A and B.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Best_image_of_Alpha_Centauri_A_and_B.jpg", "license": "CC BY 4.0", "credit": "ESA/Hubble & NASA, CC BY 4.0, via Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Best_image_of_Alpha_Centauri_A_and_B.jpg", "checked": "Hubble image: two bright stars side by side with long cross-shaped light spikes", "caption": "آلفا قنطورس"},
+      {"provider": "wikimedia", "id": "The bright star Alpha Centauri and its surroundings.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/The_bright_star_Alpha_Centauri_and_its_surroundings.jpg/1280px-The_bright_star_Alpha_Centauri_and_its_surroundings.jpg", "license": "CC BY 4.0", "credit": "ESO/DSS 2, CC BY 4.0, via Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:The_bright_star_Alpha_Centauri_and_its_surroundings.jpg", "checked": "bright blue-white star among many faint stars"}
+     ]}
+    },
+    {
+     "text": "حالا اون ستاره‌ی پرنوری که ایمان دید؟ اسمش سیریوسه، پرنورترین ستاره‌ی آسمون شب.",
+     "say": "حالا اون سِتاره‌یِ پُرنوری که ایمان دید؟ اسمِش سیریوسه، پُرنورتَرین سِتاره‌یِ آسِمونِ شَب.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "2869817", "url": "https://pixabay.com/get/g03fe2d085335ed512fad47e742f6cd385268459741a0815ad4b910b133f40075b38b78262b3c0c7eeca92d88303d3f7309240ba0da9501f7f110544c8da43a24_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/illustrations/north-star-stars-night-night-sky-2869817/", "checked": "one very bright star over a dark forest", "caption": "سیریوس"},
+      {"provider": "wikimedia", "id": "Orion Constellation (2006-01-1836).jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Orion_Constellation_%282006-01-1836%29.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Orion_Constellation_(2006-01-1836).jpg", "checked": "real photo of the winter night sky with Orion's bright stars"}
+     ]},
+     "rehook": true
+    },
+    {
+     "text": "سیریوس حدود هشت و نیم سال نوری از ما دوره.",
+     "say": "سیریوس حُدودِ هَشت و نیم سالِ نوری از ما دُوره.",
+     "visual": {"type": "stock", "clip": {"provider": "pixabay", "id": "31569", "url": "https://cdn.pixabay.com/video/2020/01/25/31569-387675206_large.mp4", "start": 4, "checked": "starry night sky over mountains"}}
+    },
+    {
+     "text": "یعنی اگه دوازده سالته، نوری که امشب ازش می‌بینی وقتی راه افتاده که تو حدود سه سالت بوده!",
+     "say": "یَعنی اگه دَوازده سالِته، نوری که اِمشَب اَزَش می‌بینی وَقتی راه اُفتاده که تو حُدودِ سه سالِت بوده!",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "3171905", "url": "https://pixabay.com/get/g0f315e15104df488e2109d8eed95999536e848d2c20d5a30d5eb8f6addfea787cb26c357f140fa69a0fa84a3dcb91d0b44acae5636a10c5681ec2ff40f351963_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/kids-drawing-scribble-lines-girl-3171905/", "checked": "group of happy cartoon kids drawn like stickers"},
+      {"provider": "pixabay", "id": "1866822", "url": "https://pixabay.com/get/gdd03a697be3c16c5effa747cfe4163fed234da58478d72fe85e56dcfb28b3f6e8a0aae7cbc2628b3e482cf8ac43abcfdd4374e4ed6300778b2b8e40589446f89_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/astronomy-constellation-dark-1866822/", "checked": "night sky full of stars over trees"}
+     ]},
+     "sfx": "reveal"
+    }
+   ]
+  },
+  {
+   "title": "ستاره‌ای که شاید دیگه نباشه",
+   "layer": "story",
+   "beats": [
+    {
+     "text": "میا یه ستاره‌ی نارنجی رو تو صورت فلکی شکارچی نشون می‌ده: «اونم بتلجوزه.»",
+     "say": "میا یه سِتاره‌یِ نارِنجی رو تو صورَتِ فَلَکیِ شِکارچی نِشون می‌ده: «اونَم بِتِلجوزه.»",
+     "visual": {"type": "image", "images": [
+      {"provider": "wikimedia", "id": "Betelgeuse position in Orion.png", "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Betelgeuse_position_in_Orion.png", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Betelgeuse_position_in_Orion.png", "checked": "photo of Orion with a white arrow pointing at the orange star Betelgeuse at top left"}
+     ], "labels": [{"text": "بتلجوز", "x": 35, "y": 8}]}
+    },
+    {
+     "text": "بتلجوز یه ستاره‌ی غول‌پیکره، حدود چهارصد تا ششصد سال نوری دورتر.",
+     "say": "بِتِلجوز یه سِتاره‌یِ غول‌پِیکَره، حُدودِ چِهارصَد تا شِشصَد سالِ نوری دُورتَر.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Betelgeuse captured by ALMA.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Betelgeuse_captured_by_ALMA.jpg/1280px-Betelgeuse_captured_by_ALMA.jpg", "license": "CC BY 4.0", "credit": "ALMA (ESO/NAOJ/NRAO)/E. O’Gorman/P. Kervella, CC BY 4.0, via Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Betelgeuse_captured_by_ALMA.jpg", "checked": "radio-telescope image of Betelgeuse: a big fuzzy orange disc on dark background", "caption": "بتلجوز"},
+      {"provider": "wikimedia", "id": "Orion Constellation (2006-01-1836).jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Orion_Constellation_%282006-01-1836%29.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Orion_Constellation_(2006-01-1836).jpg", "checked": "photo of the Orion constellation in the night sky"}
+     ]}
+    },
+    {
+     "text": "یعنی نوری که امشب ازش می‌بینیم، شاید حدود پونصد سال پیش راه افتاده؛ تقریبا زمان صفویه!",
+     "say": "یَعنی نوری که اِمشَب اَزَش می‌بینیم، شاید حُدودِ پونصَد سالِ پیش راه اُفتاده؛ تَقریباً زَمانِ صَفَویه!",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "1168634", "url": "https://pixabay.com/get/g4585e8c7c0b1f1bd098f3623efa2eb6a2c707431a513347ece7f78a234f9443d8bde43a1c44ee13084e93c6e404e751588282b951c244eb5f022fb0c36b9c7fd_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/illustrations/post-letter-antique-old-vintage-1168634/", "checked": "very old yellowed envelope with stamps", "caption": "نامه‌ی قدیمی"},
+      {"provider": "wikimedia", "id": "Betelgeuse captured by ALMA.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Betelgeuse_captured_by_ALMA.jpg/1280px-Betelgeuse_captured_by_ALMA.jpg", "license": "CC BY 4.0", "credit": "ALMA (ESO/NAOJ/NRAO)/E. O’Gorman/P. Kervella, CC BY 4.0, via Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Betelgeuse_captured_by_ALMA.jpg", "checked": "orange disc of Betelgeuse"}
+     ]},
+     "sfx": "reveal"
+    },
+    {
+     "text": "ایمان می‌پرسه: «پس اگه همین الان مرده باشه چی؟»",
+     "say": "ایمان می‌پُرسه: «پَس اگه هَمین اَلان مُرده باشه چی؟»",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "9080432", "url": "https://pixabay.com/get/g0abada85e92a6b2031f055d1dfe9d09752cfe111b0540c6e7159c190f3e99d4a16d4df5a6a421e929a6c416315e914595140f2d7ef947e4f90ac63dbc45c7864_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/student-confused-question-cartoon-9080432/", "checked": "puzzled cartoon boy with a question mark"}
+     ]},
+     "rehook": true,
+     "sfx": "tick"
+    },
+    {
+     "text": "سؤال خوبیه! بتلجوز یه روزی منفجر می‌شه و یه ابرنواختر می‌سازه.",
+     "say": "سُؤالِ خوبیه! بِتِلجوز یه روزی مُنفَجِر می‌شه و یه اَبَرنُواَختَر می‌سازه.",
+     "visual": {"type": "image", "images": [
+      {"provider": "wikimedia", "id": "The atmosphere of Betelgeuse (50225094147).jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/The_atmosphere_of_Betelgeuse_%2850225094147%29.jpg", "license": "CC BY 2.0", "credit": "European Space Agency, CC BY 2.0, via Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:The_atmosphere_of_Betelgeuse_(50225094147).jpg", "checked": "three panels zooming in on Betelgeuse, ending in a glowing star with a puffy gas cloud around it"}
+     ]}
+    },
+    {
+     "text": "اگه همین حالا هم منفجر شده باشه، ما تا صدها سال دیگه خبردار نمی‌شیم؛ چون خبرش هنوز تو راهه!",
+     "say": "اگه هَمین حالا هَم مُنفَجِر شُده باشه، ما تا صَدها سالِ دیگه خَبَردار نِمی‌شیم؛ چون خَبَرِش هَنوز تو راهه!",
+     "visual": {"type": "stock", "clip": {"provider": "pixabay", "id": "10339", "url": "https://cdn.pixabay.com/video/2017/06/28/10339-865412856_large.mp4", "start": 5, "checked": "calm night sky over mountains and a lake"}}
+    },
+    {
+     "text": "البته احتمالش خیلی کمه که درست همین الان اتفاق افتاده باشه. ولی فکرش هیجان‌انگیزه، نه؟",
+     "say": "اَلبَتّه اِحتِمالِش خِیلی کَمه که دُرُست هَمین اَلان اِتِّفاق اُفتاده باشه. ولی فِکرِش هَیَجان‌اَنگیزه، نه؟",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Betelgeuse position in Orion.png", "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Betelgeuse_position_in_Orion.png", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Betelgeuse_position_in_Orion.png", "checked": "Orion with an arrow at Betelgeuse"},
+      {"provider": "pixabay", "id": "4363073", "url": "https://pixabay.com/get/gca027a19fcbfe921d8d6857513c3154db05edb83bb158167931c9ba295f742326c69899a1cf06007afd743849c209d938fbec95d8df5e07e38ee803a07437360_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/camp-camping-tent-nature-adventure-4363073/", "checked": "tent under a starry sky illustration"}
+     ]}
+    }
+   ]
+  },
+  {
+   "title": "نوری از قبل از آدما",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "حالا یه چیز عجیب‌تر: اون لکه‌ی کم‌نور تو صورت فلکی آندرومدا رو می‌بینی؟",
+     "say": "حالا یه چیزِ عَجیب‌تَر: اون لَکّه‌یِ کَم‌نور تو صورَتِ فَلَکیِ آندرومِدا رو می‌بینی؟",
+     "visual": {"type": "stock", "clip": {"provider": "pixabay", "id": "31569", "url": "https://cdn.pixabay.com/video/2020/01/25/31569-387675206_large.mp4", "start": 7, "checked": "Milky Way and countless stars over mountains"}},
+     "sfx": "whoosh"
+    },
+    {
+     "text": "اون یه کهکشان کامله، با خیلی بیشتر از صد میلیارد ستاره! اسمش کهکشان آندرومداست.",
+     "say": "اون یه کَهکِشانِ کامِله، با خِیلی بیشتَر از صَد میلیارد سِتاره! اسمِش کَهکِشانِ آندرومِداست.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Andromeda Galaxy 2025.png", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Andromeda_Galaxy_2025.png/1280px-Andromeda_Galaxy_2025.png", "license": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_2025.png", "checked": "the Andromeda galaxy, golden spiral disc with two small companion galaxies", "caption": "آندرومدا"},
+      {"provider": "wikimedia", "id": "Andromeda galaxy.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Andromeda_galaxy.jpg/1280px-Andromeda_galaxy.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Andromeda_galaxy.jpg", "checked": "ultraviolet view of Andromeda: blue spiral arms around a bright yellow centre"}
+     ]}
+    },
+    {
+     "text": "آندرومدا حدود دو و نیم میلیون سال نوری از ما دوره.",
+     "say": "آندرومِدا حُدودِ دو و نیم میلیون سالِ نوری از ما دُوره.",
+     "visual": {"type": "stat", "value": "۲٫۵ میلیون", "label": "سال نوری تا کهکشان آندرومدا"},
+     "sfx": "impact"
+    },
+    {
+     "text": "یعنی نورش از وقتی راه افتاده که هنوز انسان امروزی روی زمین نبود!",
+     "say": "یَعنی نورِش از وَقتی راه اُفتاده که هَنوز اِنسانِ اِمروزی رویِ زَمین نَبود!",
+     "visual": {"type": "image", "images": [
+      {"provider": "wikimedia", "id": "Andromeda Galaxy 2025.png", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Andromeda_Galaxy_2025.png/1280px-Andromeda_Galaxy_2025.png", "license": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_2025.png", "checked": "Andromeda galaxy among stars"}
+     ], "labels": [{"text": "۲٫۵ میلیون سال تو راه", "x": 50, "y": 12}]}
+    },
+    {
+     "text": "و یکی از دورترین چیزاییه که تو یه شب تاریک، بدون تلسکوپ و فقط با چشم می‌تونی ببینی.",
+     "say": "و یکی از دُورتَرین چیزاییه که تو یه شَبِ تاریک، بِدونِ تِلِسکوپ و فَقَط با چَشم می‌تونی بِبینی.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "1173863", "url": "https://pixabay.com/get/gd5ebf3bfc53ed673680dcfa4dcadf21b80680ee91ce7b69baa6261cf8a8e23fe9f91b084ef2e2d32d330050b035a4598b71b8d073b73078cfd26ffface4d1979_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/eye-blue-eye-iris-pupil-eyeball-1173863/", "checked": "close-up of a bright blue human eye", "caption": "فقط با چشم"},
+      {"provider": "pixabay", "id": "1866822", "url": "https://pixabay.com/get/gdd03a697be3c16c5effa747cfe4163fed234da58478d72fe85e56dcfb28b3f6e8a0aae7cbc2628b3e482cf8ac43abcfdd4374e4ed6300778b2b8e40589446f89_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/astronomy-constellation-dark-1866822/", "checked": "dark night sky with the Milky Way"}
+     ]}
+    }
+   ]
+  },
+  {
+   "title": "معمای نور ماه",
+   "layer": "game",
+   "beats": [
+    {
+     "text": "خب، نوبت توئه! نور ماه چقدر تو راهه تا به ما برسه؟ سه تا گزینه داری.",
+     "say": "خب، نُوبَتِ توئه! نورِ ماه چِقَدر تو راهه تا به ما بِرِسه؟ سه تا گُزینه داری.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "1869760", "url": "https://pixabay.com/get/g6ca01466fbce2c36f374d333e3e4bf6b7c7af6c27d8851e551aaafa226465aa9a1c00a6cdb7100a44947e37ff8ab3bc3bf4d0899b25235538f83b5c08746c1a7_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/full-moon-night-sky-luna-moon-1869760/", "checked": "detailed full moon on black"},
+      {"provider": "pixabay", "id": "8006703", "url": "https://pixabay.com/get/g193aef63d0a6a286a7d0e365dd6f081d7a66c7788ecfb7b2ba825a22b100f6a1206d077e5fb9c793fa592153652ae95c45c0525838d4a7337626bd316c723656_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/moon-moon-phases-sky-8006703/", "checked": "row of moon phases from thin crescent to full moon on black"}
+     ]},
+     "rehook": true,
+     "sfx": "tick"
+    },
+    {
+     "text": "الف: یه کم بیشتر از یه ثانیه. ب: هشت دقیقه. ج: یه روز کامل.",
+     "say": "اَلِف: یه کَم بیشتَر از یه ثانیه. بِ: هَشت دَقیقه. ج: یه روزِ کامِل.",
+     "visual": {"type": "list", "items": ["الف: کمی بیشتر از ۱ ثانیه", "ب: ۸ دقیقه", "ج: یک روز کامل"]}
+    },
+    {
+     "text": "جواب: الف! نور ماه حدود یک ثانیه و سه دهم تو راهه. ماه از خورشید خیلی خیلی به ما نزدیک‌تره.",
+     "say": "جَواب: اَلِف! نورِ ماه حُدودِ یِک ثانیه و سه دَهُم تو راهه. ماه از خورشید خِیلی خِیلی به ما نَزدیک‌تَره.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "1869760", "url": "https://pixabay.com/get/g6ca01466fbce2c36f374d333e3e4bf6b7c7af6c27d8851e551aaafa226465aa9a1c00a6cdb7100a44947e37ff8ab3bc3bf4d0899b25235538f83b5c08746c1a7_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/full-moon-night-sky-luna-moon-1869760/", "checked": "full moon", "caption": "۱٫۳ ثانیه"},
+      {"provider": "pixabay", "id": "11582", "url": "https://pixabay.com/get/g2b33c1c89f1b14907c9c7f5bb3cc0d72251b02bbf15eb5929c305518d1f31667c3f6fb422e713f2d1a90fd722f81806d_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/sun-solar-flare-space-outer-space-11582/", "checked": "the glowing Sun", "caption": "۸ دقیقه"}
+     ]},
+     "sfx": "reveal"
+    }
+   ]
+  },
+  {
+   "title": "قدیمی‌ترین نوری که دیدیم",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "و حالا جواب سؤال اول ویدیو: قدیمی‌ترین نوری که آدما دیدن، چند سال تو راه بوده؟",
+     "say": "و حالا جَوابِ سُؤالِ اَوَّلِ ویدیو: قَدیمی‌تَرین نوری که آدَما دیدَن، چَند سال تو راه بوده؟",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "2519654", "url": "https://pixabay.com/get/g43111f406f249bb19406644fb2b7dd591e802ebdb6b26769a673e0f086330900cc5ff8ed35cfb60c388624d8d7a5ba21496c38514a859a357a0f32147ac0a618_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/questions-man-head-success-lamp-2519654/", "checked": "two silhouette heads with question marks and light bulbs"}
+     ]},
+     "rehook": true,
+     "sfx": "riser"
+    },
+    {
+     "text": "تلسکوپ فضایی جیمز وب نور کهکشان‌هایی رو گرفته که بیشتر از سیزده و نیم میلیارد سال تو راه بوده!",
+     "say": "تِلِسکوپِ فَضاییِ جِیمز وِب نورِ کَهکِشان‌هایی رو گِرِفته که بیشتَر از سیزده و نیم میلیارد سال تو راه بوده!",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Webb's First Deep Field.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Webb%27s_First_Deep_Field.jpg/1280px-Webb%27s_First_Deep_Field.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Webb%27s_First_Deep_Field.jpg", "checked": "Webb deep field packed with tiny distant galaxies", "caption": "جیمز وب"},
+      {"provider": "wikimedia", "id": "Webb’s First Deep Field (MIRI and NIRCam Images Side by Side).png", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Webb%E2%80%99s_First_Deep_Field_%28MIRI_and_NIRCam_Images_Side_by_Side%29.png/1280px-Webb%E2%80%99s_First_Deep_Field_%28MIRI_and_NIRCam_Images_Side_by_Side%29.png", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Webb%E2%80%99s_First_Deep_Field_(MIRI_and_NIRCam_Images_Side_by_Side).png", "checked": "the same patch of sky in two Webb cameras side by side, full of galaxies"}
+     ]},
+     "sfx": "reveal"
+    },
+    {
+     "text": "کل عمر جهان حدود سیزده و هشت دهم میلیارد ساله. پس این نور تقریبا از بچگی جهان میاد!",
+     "say": "کُلِ عُمرِ جَهان حُدودِ سیزده و هَشت دَهُم میلیارد ساله. پَس این نور تَقریباً از بَچِّگیِ جَهان میاد!",
+     "visual": {"type": "image", "images": [
+      {"provider": "wikimedia", "id": "Webb's First Deep Field.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Webb%27s_First_Deep_Field.jpg/1280px-Webb%27s_First_Deep_Field.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Webb%27s_First_Deep_Field.jpg", "checked": "deep field of faint, red, very distant galaxies"}
+     ], "labels": [{"text": "نور از بچگی جهان", "x": 50, "y": 10}]}
+    },
+    {
+     "text": "میا آروم می‌گه: «پس آسمون شب فقط ستاره نیست؛ یه پنجره‌ست به تاریخ کیهان.»",
+     "say": "میا آروم می‌گه: «پَس آسِمونِ شَب فَقَط سِتاره نیست؛ یه پَنجَره‌ست به تاریخِ کِیهان.»",
+     "visual": {"type": "stock", "clip": {"provider": "pixabay", "id": "31569", "url": "https://cdn.pixabay.com/video/2020/01/25/31569-387675206_large.mp4", "start": 2, "checked": "Milky Way over mountains with a glowing tent"}}
+    }
+   ]
+  },
+  {
+   "title": "سه نکته از سفر تو زمان",
+   "layer": "summary",
+   "beats": [
+    {
+     "text": "خب، سه تا نکته که باید یادت بمونه.",
+     "say": "خب، سه تا نُکته که باید یادِت بِمونه.",
+     "visual": {"type": "list", "items": ["نور هم وقت می‌بره", "سال نوری یعنی فاصله", "دورتر یعنی قدیمی‌تر"]}
+    },
+    {
+     "text": "یک: نور خیلی سریعه، ولی باز هم وقت می‌بره؛ نور خورشید حدود هشت دقیقه تو راهه.",
+     "say": "یِک: نور خِیلی سَریعه، ولی باز هَم وَقت می‌بَره؛ نورِ خورشید حُدودِ هَشت دَقیقه تو راهه.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "11582", "url": "https://pixabay.com/get/g2b33c1c89f1b14907c9c7f5bb3cc0d72251b02bbf15eb5929c305518d1f31667c3f6fb422e713f2d1a90fd722f81806d_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/sun-solar-flare-space-outer-space-11582/", "checked": "the Sun"},
+      {"provider": "pixabay", "id": "3770625", "url": "https://pixabay.com/get/g336f47cf7ed3cd41d54f4b769a7a5dad5964a7766260f9c42d66f6de3e1b71e0bdd8078b32299414af17b37909c54cca41cab024ab453eb7dd48d68074c3bb8b_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/flashlight-hand-led-light-bright-3770625/", "checked": "flashlight beam"}
+     ]}
+    },
+    {
+     "text": "دو: سال نوری یعنی فاصله‌ای که نور تو یه سال می‌ره.",
+     "say": "دو: سالِ نوری یَعنی فاصِله‌ای که نور تو یه سال می‌رِه.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Best image of Alpha Centauri A and B.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Best_image_of_Alpha_Centauri_A_and_B.jpg", "license": "CC BY 4.0", "credit": "ESA/Hubble & NASA, CC BY 4.0, via Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Best_image_of_Alpha_Centauri_A_and_B.jpg", "checked": "two bright stars of Alpha Centauri"},
+      {"provider": "pixabay", "id": "8052497", "url": "https://pixabay.com/get/g065bb456db0354e1bb8018fd25d3653bfdaa6066ea4f4eb5133f69ca9b9c991307d6f7a30ca399dc4d1ef87ab99a268a6a8731009332d4ac1fb4478ea483e06c_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/illustrations/letter-job-envelope-paper-mail-8052497/", "checked": "letter and envelopes illustration"}
+     ]}
+    },
+    {
+     "text": "سه: هرچی یه چیز دورتر باشه، نورش از گذشته‌ی دورتری به ما می‌رسه.",
+     "say": "سه: هَرچی یه چیز دُورتَر باشه، نورِش از گُذَشته‌یِ دُورتَری به ما می‌رِسه.",
+     "visual": {"type": "image", "images": [
+      {"provider": "wikimedia", "id": "Andromeda galaxy.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Andromeda_galaxy.jpg/1280px-Andromeda_galaxy.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Andromeda_galaxy.jpg", "checked": "blue spiral Andromeda galaxy"}
+     ]}
+    }
+   ]
+  },
+  {
+   "title": "نوبت توئه!",
+   "layer": "cta",
+   "beats": [
+    {
+     "text": "امشب یه سر به آسمون بزن و پرنورترین ستاره رو پیدا کن. یادت باشه داری به گذشته نگاه می‌کنی!",
+     "say": "اِمشَب یه سَر به آسِمون بِزَن و پُرنورتَرین سِتاره رو پِیدا کُن. یادِت باشه داری به گُذَشته نِگاه می‌کُنی!",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "7103189", "url": "https://pixabay.com/get/g22d863dacf8a45e7dddd6fbbf3845a11b0835ab2ef999489c7da0d226e217dfd0c8ac4f66706006d867ce7c75d5647e40de2168fb0924a858c3703107b5b6383_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/camp-moon-adventure-travel-night-7103189/", "checked": "tents on hills under the evening sky with a crescent moon"},
+      {"provider": "pixabay", "id": "2869817", "url": "https://pixabay.com/get/g03fe2d085335ed512fad47e742f6cd385268459741a0815ad4b910b133f40075b38b78262b3c0c7eeca92d88303d3f7309240ba0da9501f7f110544c8da43a24_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/illustrations/north-star-stars-night-night-sky-2869817/", "checked": "bright star over a dark forest"}
+     ]}
+    },
+    {
+     "text": "اپ کومندی به‌زودی میاد؛ با کوروش، میا و ایمان کلی سفر دیگه تو دنیای دانش داریم.",
+     "say": "اَپ کومَندی به‌زودی میاد؛ با کوروش، میا و ایمان کُلّی سَفَرِ دیگه تو دُنیایِ دانِش داریم.",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "3262811", "url": "https://pixabay.com/get/gf74e9c4ed0c762bb971c084a4b8580cf08ebc8b951a9f9052221ae10cc58f366f12b09da3e91265fdb2b99caa7010c905786cb3c775bd5d27d7df58cca2c8132_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/illustrations/space-rocket-night-cartoon-3262811/", "checked": "cartoon rocket launching toward the moon and stars"}
+     ]}
+    },
+    {
+     "text": "سابسکرایب کن و تو کامنتا بنویس: اگه یه تلسکوپ جادویی داشتی، کدوم لحظه از گذشته رو می‌دیدی؟",
+     "say": "سابسکرایب کُن و تو کامِنتا بِنِویس: اگه یه تِلِسکوپِ جادویی داشتی، کُدوم لَحظه از گُذَشته رو می‌دیدی؟",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Webb's First Deep Field.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Webb%27s_First_Deep_Field.jpg/1280px-Webb%27s_First_Deep_Field.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Webb%27s_First_Deep_Field.jpg", "checked": "Webb deep field of galaxies"},
+      {"provider": "pixabay", "id": "3171905", "url": "https://pixabay.com/get/g0f315e15104df488e2109d8eed95999536e848d2c20d5a30d5eb8f6addfea787cb26c357f140fa69a0fa84a3dcb91d0b44acae5636a10c5681ec2ff40f351963_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/kids-drawing-scribble-lines-girl-3171905/", "checked": "happy cartoon kids"}
+     ]},
+     "sfx": "pop"
+    }
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 8.5, "notes": [
+  "Facts re-checked against NASA (Space Place, Imagine, Webb, Galaxies, Moon facts) and Wikipedia (Light-second, Sirius, Betelgeuse, Andromeda): 300,000 km/s, 7.5 laps of Earth, Moon 1.3 s, Sun ~8 min 20 s, light-year ~9.46e12 km, Alpha Centauri ~4 ly, Sirius 8.6 ly, Betelgeuse 400-600 ly (hedged «شاید حدود پونصد»), Andromeda 2.5 million ly, Webb >13.5 billion years, universe 13.8 billion.",
+  "Round 1 fixes: Andromeda galaxy is IN (not next to) its constellation; star count changed to «خیلی بیشتر از صد میلیارد»; Betelgeuse 'already exploded' kept strictly conditional with «احتمالش خیلی کمه».",
+  "Pronunciation read line by line: دَور (around) vs دُور/دُورتَر (far) marked everywhere, کُره‌یِ زَمین, مُرده, گُذَشته, شِکارچی, می‌رِسه; names diacritized (بِتِلجوز، آندرومِدا، آلفا قَنطورِس، جِیمز وِب، صَفَویه); numbers in words.",
+  "Open loop (oldest light ever seen) set at 0:15 and paid off in the last fact scene; rehook roughly every 100-150 words; quiz on the Moon with answer.",
+  "Soft: camping story gives goal/obstacle/surprise; collages pair real space photos with friendly illustrations; no real children's faces."
+ ]}
+}

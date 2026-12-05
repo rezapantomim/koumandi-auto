@@ -1,0 +1,531 @@
+{
+ "id": "L-20261207-behistun-code",
+ "kind": "long",
+ "topic_id": "T05",
+ "publish_at": "2026-12-07T15:30:00Z",
+ "playlist": "long",
+ "thumb_text": "رمز صخره‌ی بیستون",
+ "thumb_highlight": "بیستون",
+ "upload": {
+  "title": "رمز صخره‌ی بیستون: چطوری یه کتیبه کلید خط میخی شد؟",
+  "description": "صد متر بالای زمین، کنار کرمانشاه، یه نوشته‌ی غول‌پیکر هست که بیشتر از دو هزار و پونصد ساله اونجاست. داریوش بزرگ یه داستانو سه بار، به سه زبان روش نوشت. با کوروش، میا و ایمان برو پای صخره‌ی بیستون، ببین راولینسون و یه پسر کرد شجاع چطوری با نردبون و طناب ازش کپی گرفتن، و چهار تا پاکت دربسته چطوری ثابت کردن رمز خط میخی واقعاً شکسته شده!\n\n{CHAPTERS}\n\nمنابع:\nEncyclopaedia Britannica: Bisitun: https://www.britannica.com/place/Bisitun\nEncyclopaedia Britannica: Persian Cuneiform Inscription at Behistun (Rawlinson): https://www.britannica.com/topic/Persian-Cuneiform-Inscription-at-Behistun\nUNESCO World Heritage: Bisotun (2006): https://whc.unesco.org/en/list/1222\nLivius: Behistun: https://www.livius.org/articles/place/behistun/\nLinda Hall Library: Henry Rawlinson: https://www.lindahall.org/about/news/scientist-of-the-day/henry-rawlinson/\nJournal of the Royal Asiatic Society: Comparative Translations (1857 test): https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/art-iv-comparative-translations/515A3FBDA0D8603D82800835246749A2\nWikipedia: Behistun Inscription: https://en.wikipedia.org/wiki/Behistun_Inscription\n\n#کومندی #بیستون #تاریخ_ایران",
+  "tags": [
+   "کومندی",
+   "کتیبه بیستون",
+   "بیستون",
+   "کرمانشاه",
+   "داریوش بزرگ",
+   "هخامنشیان",
+   "خط میخی",
+   "رمزگشایی خط میخی",
+   "راولینسون",
+   "سنگ روزتا",
+   "تاریخ ایران",
+   "ایران باستان",
+   "دانستنی",
+   "بازی آموزشی",
+   "کوروش میا ایمان",
+   "Behistun inscription",
+   "Bisotun",
+   "cuneiform decipherment",
+   "koumandi"
+  ],
+  "hashtags": [
+   "#کومندی",
+   "#بیستون",
+   "#تاریخ_ایران"
+  ],
+  "pinned_comment": "تو جای اون پسر کرد بودی، می‌رفتی بالای صخره؟ 🧗 تا حالا بیستونو از نزدیک دیدی؟ بگو کدوم آدم سنگی رو پیدا کردی! 👇"
+ },
+ "sources": [
+  {"title": "Encyclopaedia Britannica: Bisitun", "url": "https://www.britannica.com/place/Bisitun"},
+  {"title": "Encyclopaedia Britannica: Persian Cuneiform Inscription at Behistun (Rawlinson, 1846-51)", "url": "https://www.britannica.com/topic/Persian-Cuneiform-Inscription-at-Behistun"},
+  {"title": "UNESCO World Heritage: Bisotun (inscribed 2006)", "url": "https://whc.unesco.org/en/list/1222"},
+  {"title": "Livius: Behistun (ledge removed after carving, ~100 m up)", "url": "https://www.livius.org/articles/place/behistun/"},
+  {"title": "Linda Hall Library: Henry Rawlinson (the boy and the paper casts)", "url": "https://www.lindahall.org/about/news/scientist-of-the-day/henry-rawlinson/"},
+  {"title": "Journal of the Royal Asiatic Society: Comparative Translations (1857 sealed test)", "url": "https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/art-iv-comparative-translations/515A3FBDA0D8603D82800835246749A2"},
+  {"title": "Wikipedia: Behistun Inscription (15 x 25 m, 100 m up, three languages)", "url": "https://en.wikipedia.org/wiki/Behistun_Inscription"}
+ ],
+ "from_shorts": ["TG-96"],
+ "pronunciation_checked": [
+  "کُرد (Kurdish), not کَرد (did): پِسَرِ کُرد",
+  "مُهر و موم (seal), not مِهر",
+  "پُره / پُرماجَرا (full), not پَر",
+  "بِتَراشَن / تَراشیدَن (carve) instead of the homograph بکنن",
+  "خَط (script), خَطِ میخی; گُوِه (wedge)",
+  "لُوحِ گِلی (clay tablet), گِل not گُل",
+  "names/terms: بیسُتون، کِرمانشاه، داریوشِ بُزُرگ، هَخامَنِشی، راوْلینسون، هِنری، اِنگلیسی، ایلامی، بابِلی، اَکَّدی، آشوری، بِینُ‌النَهرِین، روزِتا، هیروگلیف، یونِسکو",
+  "کَتیبه، شورِش، شِکَست، نَردِبون، اَفسَر، قالِبِ کاغَذی، مُنتَشِر، پاکَت، دَربَسته، دوربینِ شِکاری",
+  "numbers: صَد مِتر، دو هِزار و پونصَد، هِزار و هَشتصَد و سی و پَنج، هِزار و هَشتصَد و چِهِل و شِش، هِزار و هَشتصَد و چِهِل و هَفت، هِزار و هَشتصَد و پَنجاه و هَفت، دو هِزار و شِش",
+  "یِک (one) in the summary vs یه (a)",
+  "ezafe kasra marked: نِوِشته‌یِ غول‌پِیکَر، صَخره‌یِ صاف، کَتیبه‌یِ بیسُتون، ایرانِ خودِمون، زَبانِ خودِ هَخامَنِشیا، لَبه‌یِ باریک، آخَرین پِلّه‌یِ نَردِبون، سَنگِ روزِتایِ خَطِ میخی، میراثِ جَهانیِ یونِسکو"
+ ],
+ "scenes": [
+  {
+   "title": "نوشته‌ای که کسی نمی‌تونست بخونه",
+   "layer": "hook",
+   "beats": [
+    {
+     "text": "فکرشو بکن: یه نوشته‌ی غول‌پیکر، صد متر بالای زمین، وسط یه صخره‌ی صاف!",
+     "say": "فِکرِشو بُکُن: یه نِوِشته‌یِ غول‌پِیکَر، صَد مِتر بالایِ زَمین، وَسَطِ یه صَخره‌یِ صاف!",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Darius I the Great's inscription.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Darius_I_the_Great%27s_inscription.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Darius_I_the_Great%27s_inscription.jpg", "checked": "photo of the Behistun relief panel high on a rough grey cliff face, smooth rock below it", "caption": "بیستون"},
+      {"provider": "wikimedia", "id": "Rock Inscription at Bisotun, Persia, a steel engraving, 1860.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Rock_Inscription_at_Bisotun%2C_Persia%2C_a_steel_engraving%2C_1860.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Rock_Inscription_at_Bisotun,_Persia,_a_steel_engraving,_1860.jpg", "checked": "1860 engraving: the carved panels of text and the row of figures set into a huge rocky cliff"}
+     ]},
+     "sfx": "riser"
+    },
+    {
+     "text": "بیشتر از دو هزار و پونصد ساله اونجاست، ولی تا همین دویست سال پیش هیچ‌کس نمی‌تونست یه کلمه‌شو بخونه.",
+     "say": "بیشتَر از دو هِزار و پونصَد ساله اونجاست، ولی تا هَمین دِویست سالِ پیش هیچ‌کَس نِمی‌تونِست یه کَلَمه‌شو بِخونه.",
+     "visual": {"type": "stock", "clip": {"provider": "pixabay", "id": "232185", "url": "https://cdn.pixabay.com/video/2024/09/19/232185_small.mp4", "checked": "aerial shot along tall bare limestone cliffs above green slopes"}}
+    },
+    {
+     "text": "این نوشته تو ایران خودمونه، کنار کرمانشاه. اسمش کتیبه‌ی بیستونه.",
+     "say": "این نِوِشته تو ایرانِ خودِمونه، کِنارِ کِرمانشاه. اسمِش کَتیبه‌یِ بیسُتونه.",
+     "visual": {"type": "image", "images": [
+      {"provider": "wikimedia", "id": "Behistun inscription reliefs.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Behistun_inscription_reliefs.jpg/1280px-Behistun_inscription_reliefs.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Behistun_inscription_reliefs.jpg", "checked": "close view of the whole Behistun relief: the king, a row of figures and blocks of cuneiform text around them"}
+     ], "labels": [{"text": "کتیبه‌ی بیستون", "x": 50, "y": 10}]}
+    },
+    {
+     "text": "یه روز یه پسر کرد، آویزون از همین صخره، از سخت‌ترین تیکه‌ش یه کپی کاغذی گرفت!",
+     "say": "یه روز یه پِسَرِ کُرد، آویزون از هَمین صَخره، از سَخت‌تَرین تیکه‌ش یه کُپیِ کاغَذی گِرِفت!",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "2264698", "url": "https://pixabay.com/get/g4f916a6936c98f4130bc439503419175b7a3f22a7dc134e7155a7aa8a0cff04166f3b502bcab4ea5d995e473e7f584eeca68e36157f747ed4d90fe03733e570d_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/rock-climbing-free-climbing-climbing-2264698/", "checked": "silhouette of a climber hanging from an overhanging red rock on a rope"},
+      {"provider": "pixabay", "id": "1840220", "url": "https://pixabay.com/get/gcda56d49cbfcf7ea0b2c83abc38af8f4958e8531df60c0c60d29cc69d02e14c66630373959dd48947c7c2bd95bfdc3edef08af187dce92d0d0203181a6b4a205_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/mountain-climbing-abseiling-1840220/", "checked": "tiny person hanging on a long rope down a huge red cliff wall"}
+     ]}
+    },
+    {
+     "text": "آخر ویدیو هم می‌گم چطوری چهار تا دانشمند با چهار تا پاکت دربسته ثابت کردن این رمز واقعا شکسته شده. پس تا آخر بمون!",
+     "say": "آخِرِ ویدیو هَم می‌گَم چِطوری چَهار تا دانِشمَند با چَهار تا پاکَتِ دَربَسته ثابِت کَردَن این رَمز واقِعاً شِکَسته شُده. پَس تا آخَر بِمون!",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "2742643", "url": "https://pixabay.com/get/g8502aec151e023b0488a77daf3652b52bdb7e5a9352c55cd32cf1b12d54e0a7ffce947cdb28f9b1ec1870834568b49cc8c2150acd2d71eb1420305a55dea223d_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/letter-envelope-wax-seal-2742643/", "checked": "old envelope with a red wax seal and a seal stamp on a wooden table"},
+      {"provider": "pixabay", "id": "967036", "url": "https://pixabay.com/get/ge586e17d3b6f0f38dc57b35b532bbd0c0533126cf82c343097315d3a3093af20e299afa3ad6c3121e657d3fd63b76c5efe8ba38ebeed6eb7aae68b7a693e0da6_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/postage-stamps-letter-rarity-back-967036/", "checked": "back of an old 19th-century envelope closed with a green wax seal and postmarks"}
+     ]},
+     "rehook": true,
+     "sfx": "tick"
+    },
+    {
+     "text": "امروز با کوروش، میا و ایمان می‌ریم سراغ رمز بیستون.",
+     "say": "امروز با کوروش، میا و ایمان می‌ریم سُراغِ رَمزِ بیسُتون.",
+     "visual": {"type": "title", "text": "رمز کتیبه‌ی بیستون", "highlight": "بیستون"}
+    }
+   ]
+  },
+  {
+   "title": "آدمای سنگی بالای صخره",
+   "layer": "story",
+   "beats": [
+    {
+     "text": "کوروش، میا و ایمان با خانواده رفتن کرمانشاه و از یه مسیر سنگی رفتن پای کوه بیستون.",
+     "say": "کوروش، میا و ایمان با خانِواده رَفتَن کِرمانشاه و از یه مَسیرِ سَنگی رَفتَن پایِ کوهِ بیسُتون.",
+     "visual": {"type": "stock", "clip": {"provider": "pixabay", "id": "285746", "url": "https://cdn.pixabay.com/video/2025/06/13/285746_large.mp4", "checked": "a hiker walking up a rocky trail on a mountain slope"}},
+     "sfx": "whoosh"
+    },
+    {
+     "text": "ایمان با دوربین شکاری بالا رو نگاه می‌کنه و داد می‌زنه: «اونجا! آدمای سنگی!»",
+     "say": "ایمان با دوربینِ شِکاری بالا رو نِگاه می‌کُنه و داد می‌زَنه: «اونجا! آدَمایِ سَنگی!»",
+     "visual": {"type": "image", "images": [
+      {"provider": "wikimedia", "id": "Behistun inscription reliefs.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Behistun_inscription_reliefs.jpg/1280px-Behistun_inscription_reliefs.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Behistun_inscription_reliefs.jpg", "checked": "the carved row of stone figures in the Behistun relief"}
+     ], "labels": [{"text": "آدمای سنگی!", "x": 55, "y": 75}]}
+    },
+    {
+     "text": "یه مرد بلندقد پاشو گذاشته رو یه نفر که افتاده زمین. جلوش هم نه نفر تو صف وایسادن، دستاشون بسته‌ست.",
+     "say": "یه مَردِ بُلَندقَد پاشو گُذاشته رو یه نَفَر که اُفتاده زَمین. جِلوش هَم نُه نَفَر تو صَف وایسادَن، دَستاشون بَسته‌ست.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Darius (Behistun relief).jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Darius_%28Behistun_relief%29.jpg", "license": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Darius_(Behistun_relief).jpg", "checked": "close-up of the carved king Darius with crown and long beard on the Behistun relief", "caption": "مرد بلندقد"},
+      {"provider": "wikimedia", "id": "Behistun Relief, Frâda - Skunkha.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Behistun_Relief%2C_Fr%C3%A2da_-_Skunkha.jpg", "license": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Behistun_Relief,_Fr%C3%A2da_-_Skunkha.jpg", "checked": "the last figures in the row of captives, one with a tall pointed hat", "caption": "صف نه نفره"}
+     ]}
+    },
+    {
+     "text": "میا می‌گه: «اون مرده داریوش بزرگه، شاه هخامنشی. اینا هم کسایی‌ان که باهاش جنگیدن و شکست خوردن.»",
+     "say": "میا می‌گه: «اون مَرده داریوشِ بُزُرگه، شاهِ هَخامَنِشی. اینا هَم کَسایی‌اَن که باهاش جَنگیدَن و شِکَست خوردَن.»",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Behistun Relief Phraortes.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Behistun_Relief_Phraortes.jpg", "license": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Behistun_Relief_Phraortes.jpg", "checked": "one of the bound captive figures on the relief with cuneiform text above his head"},
+      {"provider": "wikimedia", "id": "Behistun relief Vahyazdata.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Behistun_relief_Vahyazdata.jpg", "license": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Behistun_relief_Vahyazdata.jpg", "checked": "another captive figure's head with a block of cuneiform signs above"}
+     ]}
+    },
+    {
+     "text": "ولی دور و برشون پره از یه عالمه خط ریز، مثل جای میخ و گوه.",
+     "say": "ولی دُور و بَرِشون پُره از یه عالَمه خَطِ ریز، مِثلِ جایِ میخ و گُوِه.",
+     "visual": {"type": "image", "images": [
+      {"provider": "wikimedia", "id": "Behistun DB1 1-15.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Behistun_DB1_1-15.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Behistun_DB1_1-15.jpg", "checked": "rows of wedge-shaped cuneiform signs from column 1 of the inscription"}
+     ], "labels": [{"text": "میخ و گوه", "x": 30, "y": 50}]}
+    },
+    {
+     "text": "کوروش می‌پرسه: «اینا چی نوشتن؟ اصلا کسی می‌تونه اینو بخونه؟»",
+     "say": "کوروش می‌پُرسه: «اینا چی نِوِشتَن؟ اَصلاً کَسی می‌تونه اینو بِخونه؟»",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "9080432", "url": "https://pixabay.com/get/g0abada85e92a6b2031f055d1dfe9d09752cfe111b0540c6e7159c190f3e99d4a16d4df5a6a421e929a6c416315e914595140f2d7ef947e4f90ac63dbc45c7864_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/student-confused-question-cartoon-9080432/", "checked": "cartoon boy holding his chin, puzzled, with a yellow question mark"},
+      {"provider": "wikimedia", "id": "Behistun Relief, Assina.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Behistun_Relief%2C_Assina.jpg", "license": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Behistun_Relief,_Assina.jpg", "checked": "worn carved head on the relief with lines of cuneiform above it"}
+     ]},
+     "rehook": true
+    },
+    {
+     "text": "جواب این سؤال، یکی از باحال‌ترین معماهای تاریخه.",
+     "say": "جَوابِ این سُؤال، یکی از باحال‌تَرین مُعَمّاهایِ تاریخه.",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "20333", "url": "https://pixabay.com/get/g0dae9c4c491628c2190f0461584f857a79cb23003f1063763004e4be73ddec5b32dfc5ea832bcf56fface078767d4caa_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/hands-puzzle-pieces-connect-20333/", "checked": "two hands bringing two white puzzle pieces together"}
+     ]},
+     "sfx": "pop"
+    }
+   ]
+  },
+  {
+   "title": "داریوش چی نوشت؟",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "داریوش وقتی شاه شد، دستور داد این نقش و نوشته رو روی صخره بتراشن.",
+     "say": "داریوش وَقتی شاه شُد، دَستور داد این نَقش و نِوِشته رو رویِ صَخره بِتَراشَن.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Behistun Inscription Eger.png", "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Behistun_Inscription_Eger.png", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Behistun_Inscription_Eger.png", "checked": "line drawing of the whole relief: the king, the winged symbol above, the captives and the text blocks"},
+      {"provider": "wikimedia", "id": "Relief of Intaphrenes at the Behistun Inscription.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Relief_of_Intaphrenes_at_the_Behistun_Inscription.jpg", "license": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Relief_of_Intaphrenes_at_the_Behistun_Inscription.jpg", "checked": "carved Persian noble with beard, bow and spear standing behind the king"}
+     ]}
+    },
+    {
+     "text": "توش تعریف می‌کنه چطوری شاه شد و تو یه سال، کلی شورش رو شکست داد.",
+     "say": "توش تَعریف می‌کُنه چِطوری شاه شُد و تو یه سال، کُلّی شورِش رو شِکَست داد.",
+     "visual": {"type": "stock", "clip": {"provider": "pixabay", "id": "5393", "url": "https://cdn.pixabay.com/video/2016/09/21/5393-183629118_medium.mp4", "checked": "magnifying glass moving over the dense printed text of an open book"}}
+    },
+    {
+     "text": "حالا نکته‌ی اصلی: داریوش همین داستانو سه بار نوشت، به سه تا زبان!",
+     "say": "حالا نُکته‌یِ اَصلی: داریوش هَمین داستانو سِه بار نِوِشت، به سِه تا زَبان!",
+     "visual": {"type": "keyword", "text": "یه داستان، سه زبان", "highlight": "سه زبان"},
+     "rehook": true,
+     "sfx": "impact"
+    },
+    {
+     "text": "فارسی باستان، زبان خود هخامنشیا. ایلامی، زبان یه سرزمین باستانی تو جنوب‌غرب ایران. و بابلی، زبان بین‌النهرین.",
+     "say": "فارسیِ باستان، زَبانِ خودِ هَخامَنِشیا. ایلامی، زَبانِ یه سَرزَمینِ باستانی تو جُنوب‌غَربِ ایران. و بابِلی، زَبانِ بِینُ‌النَهرِین.",
+     "visual": {"type": "list", "items": ["فارسی باستان", "ایلامی", "بابلی"]}
+    },
+    {
+     "text": "هر سه تا هم با خط میخی نوشته شدن؛ خطی که نشونه‌هاش شبیه میخ و گوه‌ان.",
+     "say": "هَر سِه تا هَم با خَطِ میخی نِوِشته شُدَن؛ خَطی که نِشونه‌هاش شَبیهِ میخ و گُوِه‌اَن.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Cuneiform Akkadian clay tablet 1.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Cuneiform_Akkadian_clay_tablet_1.jpg/1280px-Cuneiform_Akkadian_clay_tablet_1.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Cuneiform_Akkadian_clay_tablet_1.jpg", "checked": "small brown clay tablet covered with wedge-shaped cuneiform signs"},
+      {"provider": "wikimedia", "id": "Clay Tablet with Cuneiform Writing- Nebuchadnezzar, King of Justice.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Clay_Tablet_with_Cuneiform_Writing-_Nebuchadnezzar%2C_King_of_Justice.jpg/1280px-Clay_Tablet_with_Cuneiform_Writing-_Nebuchadnezzar%2C_King_of_Justice.jpg", "license": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Clay_Tablet_with_Cuneiform_Writing-_Nebuchadnezzar,_King_of_Justice.jpg", "checked": "cracked clay tablet in a museum case, densely written in tiny cuneiform"}
+     ]}
+    },
+    {
+     "text": "یه چیز جالب دیگه: می‌گن بعد از تموم شدن کار، سنگای زیر کتیبه رو تراشیدن و برداشتن.",
+     "say": "یه چیزِ جالِبِ دیگه: می‌گَن بَعد از تَموم شُدَنِ کار، سَنگایِ زیرِ کَتیبه رو تَراشیدَن و بَرداشتَن.",
+     "visual": {"type": "image", "images": [
+      {"provider": "wikimedia", "id": "Darius I the Great's inscription.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Darius_I_the_Great%27s_inscription.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Darius_I_the_Great%27s_inscription.jpg", "checked": "the relief panel on the cliff with smooth, steep cut rock below it"}
+     ], "labels": [{"text": "سنگای تراشیده", "x": 50, "y": 85}]}
+    },
+    {
+     "text": "که چی؟ که هیچ‌کس نتونه بره بالا و بهش دست بزنه! واسه همینه که این‌قدر سالم مونده.",
+     "say": "که چی؟ که هیچ‌کَس نَتونه بِره بالا و بِهِش دَست بِزَنه! واسه هَمینه که این‌قَدر سالِم مونده.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Rock Inscription at Bisotun, Persia, a steel engraving, 1860.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Rock_Inscription_at_Bisotun%2C_Persia%2C_a_steel_engraving%2C_1860.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Rock_Inscription_at_Bisotun,_Persia,_a_steel_engraving,_1860.jpg", "checked": "engraving: the inscription panels high up in a wall of jagged rock"},
+      {"provider": "wikimedia", "id": "Behistun relief Frada.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Behistun_relief_Frada.jpg", "license": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Behistun_relief_Frada.jpg", "checked": "well-preserved carved standing figure on the relief with text above"}
+     ]},
+     "rehook": true
+    }
+   ]
+  },
+  {
+   "title": "مردی روی آخرین پله‌ی نردبون",
+   "layer": "story",
+   "beats": [
+    {
+     "text": "حالا بپریم به حدود دویست سال پیش. یه افسر جوون انگلیسی به اسم هنری راولینسون میاد ایران.",
+     "say": "حالا بِپَریم به حُدودِ دِویست سالِ پیش. یه اَفسَرِ جَوونِ اِنگلیسی به اسمِ هِنری راوْلینسون میاد ایران.",
+     "visual": {"type": "image", "images": [
+      {"provider": "wikimedia", "id": "Henry Creswicke Rawlinson.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Henry_Creswicke_Rawlinson.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Henry_Creswicke_Rawlinson.jpg", "checked": "black-and-white portrait of young Henry Creswicke Rawlinson sitting with papers"}
+     ], "labels": [{"text": "هنری راولینسون", "x": 50, "y": 90}]},
+     "sfx": "whoosh"
+    },
+    {
+     "text": "از سال هزار و هشتصد و سی و پنج، این کتیبه‌ی عجیب حسابی ذهنشو درگیر می‌کنه.",
+     "say": "از سالِ هِزار و هَشتصَد و سی و پَنج، این کَتیبه‌یِ عَجیب حِسابی ذِهنِشو دَرگیر می‌کُنه.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Behistun DB1 1-15.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Behistun_DB1_1-15.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Behistun_DB1_1-15.jpg", "checked": "lines of cuneiform signs from the inscription"},
+      {"provider": "pixabay", "id": "2519654", "url": "https://pixabay.com/get/g43111f406f249bb19406644fb2b7dd591e802ebdb6b26769a673e0f086330900cc5ff8ed35cfb60c388624d8d7a5ba21496c38514a859a357a0f32147ac0a618_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/questions-man-head-success-lamp-2519654/", "checked": "two silhouette heads: one full of question marks, one with light bulbs"}
+     ]}
+    },
+    {
+     "text": "ولی چطوری بره اون بالا؟ باید با نردبون از یه لبه‌ی باریک و خطرناک می‌رفت بالا.",
+     "say": "ولی چِطوری بِره اون بالا؟ باید با نَردِبون از یه لَبه‌یِ باریک و خَطَرناک می‌رَفت بالا.",
+     "visual": {"type": "stock", "clip": {"provider": "pixabay", "id": "232185", "url": "https://cdn.pixabay.com/video/2024/09/19/232185_small.mp4", "start": 6, "checked": "steep bare limestone cliffs seen from the air"}}
+    },
+    {
+     "text": "روی آخرین پله‌ی نردبون وایمیستاد؛ یه دست دفتر، یه دست مداد، و تکیه‌ش فقط به سنگ!",
+     "say": "رویِ آخَرین پِلّه‌یِ نَردِبون وایمیستاد؛ یه دَست دَفتَر، یه دَست مِداد، و تِکیه‌ش فَقَط به سَنگ!",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "2805903", "url": "https://pixabay.com/get/g02156a03cb823e4c441b01d641c9637f9c45f1bb06afe8abab56e4ddc0516efa5be5234279fb57b10cde499b5fbbd20583ecc726483c02a0c4b533b81d5d5471_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/climb-rockclimbing-climber-rock-2805903/", "checked": "climber pressed flat against a tall vertical rock wall"},
+      {"provider": "pixabay", "id": "2101262", "url": "https://pixabay.com/get/gec2c36a889013c2e75545682bf25e845dd6a9c610ea959cf39d188f93ddfd4fde6bfee59aa1be04f03496d1a8f263bc6cb88ba36dc4a5e8111eb8168ce9271d8_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/woman-climbing-recreation-2101262/", "checked": "climber leaning on a rock slab, holding on with one hand"}
+     ]},
+     "sfx": "tick"
+    },
+    {
+     "text": "چند سال طول کشید تا تیکه‌ی فارسی باستانو کامل کپی کنه.",
+     "say": "چَند سال طول کِشید تا تیکه‌یِ فارسیِ باستانو کامِل کُپی کُنه.",
+     "visual": {"type": "image", "images": [
+      {"provider": "wikimedia", "id": "Henry Creswicke Rawlinson, Vanity Fair, 1873-07-12.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Henry_Creswicke_Rawlinson%2C_Vanity_Fair%2C_1873-07-12.jpg/1280px-Henry_Creswicke_Rawlinson%2C_Vanity_Fair%2C_1873-07-12.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Henry_Creswicke_Rawlinson,_Vanity_Fair,_1873-07-12.jpg", "checked": "1873 caricature of Henry Creswicke Rawlinson standing in a dark suit"}
+     ]}
+    },
+    {
+     "text": "از سال هزار و هشتصد و چهل و شش هم ترجمه‌شو منتشر کرد. قفل فارسی باستان باز شد!",
+     "say": "از سالِ هِزار و هَشتصَد و چِهِل و شِش هَم تَرجُمه‌شو مُنتَشِر کَرد. قُفلِ فارسیِ باستان باز شُد!",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "156514", "url": "https://pixabay.com/get/g7c4fd097ee2b1b43bb4c1b3a37eae15c9302c8b85b1e358f4728df624684da07216767301f46d535ed56158ba8b6090b146116ae7a0c6ae7670e95938930e34d_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/encrypted-binary-file-computer-key-156514/", "checked": "cartoon document icon with a big golden key on it"},
+      {"provider": "wikimedia", "id": "Darius (Behistun relief).jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Darius_%28Behistun_relief%29.jpg", "license": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Darius_(Behistun_relief).jpg", "checked": "carved head of Darius with crown and cuneiform text above"}
+     ]},
+     "sfx": "reveal"
+    },
+    {
+     "text": "ولی صبر کن! سخت‌ترین قسمت هنوز مونده بود: متن بابلی.",
+     "say": "ولی صَبر کُن! سَخت‌تَرین قِسمَت هَنوز مونده بود: مَتنِ بابِلی.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Cuneiform Akkadian clay tablet 2.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Cuneiform_Akkadian_clay_tablet_2.jpg/1280px-Cuneiform_Akkadian_clay_tablet_2.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Cuneiform_Akkadian_clay_tablet_2.jpg", "checked": "reddish clay tablet with rows of Akkadian cuneiform", "caption": "بابلی؟"},
+      {"provider": "wikimedia", "id": "Behistun relief Skunkha.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Behistun_relief_Skunkha.jpg", "license": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Behistun_relief_Skunkha.jpg", "checked": "tall narrow view of the relief: figure with pointed hat under lines of text"}
+     ]},
+     "rehook": true,
+     "sfx": "tick"
+    },
+    {
+     "text": "این تیکه روی یه سنگ برآمده بود که با نردبون هم نمی‌شد بهش رسید.",
+     "say": "این تیکه رویِ یه سَنگِ بَرآمَده بود که با نَردِبون هَم نِمی‌شُد بِهِش رِسید.",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "2264698", "url": "https://pixabay.com/get/g4f916a6936c98f4130bc439503419175b7a3f22a7dc134e7155a7aa8a0cff04166f3b502bcab4ea5d995e473e7f584eeca68e36157f747ed4d90fe03733e570d_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/rock-climbing-free-climbing-climbing-2264698/", "checked": "a huge overhanging rock with a climber hanging below it"}
+     ], "labels": [{"text": "سنگ برآمده", "x": 30, "y": 25}]}
+    }
+   ]
+  },
+  {
+   "title": "پسری که از صخره آویزون شد",
+   "layer": "story",
+   "beats": [
+    {
+     "text": "سال هزار و هشتصد و چهل و هفت، یه پسر کرد اهل همون منطقه گفت: «من می‌رم!»",
+     "say": "سالِ هِزار و هَشتصَد و چِهِل و هَفت، یه پِسَرِ کُرد اَهلِ هَمون مَنطَقه گُفت: «مَن می‌رَم!»",
+     "visual": {"type": "stock", "clip": {"provider": "pixabay", "id": "285746", "url": "https://cdn.pixabay.com/video/2025/06/13/285746_large.mp4", "start": 5, "checked": "a hiker climbing a rocky mountain path"}},
+     "sfx": "impact"
+    },
+    {
+     "text": "از یه شکاف تو سنگ خودشو کشید بالا، میخ کوبید و طناب بست.",
+     "say": "از یه شِکاف تو سَنگ خودِشو کِشید بالا، میخ کوبید و طَناب بَست.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "1283693", "url": "https://pixabay.com/get/gb5ef2f60c129a281016f6e2f9cbc57b4d7360d3bfacece184855fd596eda946d5ec1597ead7fb218921f9d6990dc70bbcb6cc8cffca1edd3c056fc000e099c68_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/rock-climbing-ropes-rock-climber-1283693/", "checked": "hand holding a climbing rope that runs up a grey rock face to a climber"},
+      {"provider": "pixabay", "id": "2427191", "url": "https://pixabay.com/get/g6bdbd011fddaa370025ba42ffdd946f0cf693b6046da642247798691410983d5d9aa3e2ef222d46392b6407651a5bdacf544c51a2f47947e5be320417c08fb4c_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/mountain-climber-sky-landscape-2427191/", "checked": "climber on a steep rock slope against an evening sky"}
+     ]}
+    },
+    {
+     "text": "بعد یه جور تاب درست کرد، مثل صندلی نقاشای ساختمون، و روش آویزون شد.",
+     "say": "بَعد یه جور تاب دُرُست کَرد، مِثلِ صَندَلیِ نَقّاشایِ ساختِمون، و روش آویزون شُد.",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "1840220", "url": "https://pixabay.com/get/gcda56d49cbfcf7ea0b2c83abc38af8f4958e8531df60c0c60d29cc69d02e14c66630373959dd48947c7c2bd95bfdc3edef08af187dce92d0d0203181a6b4a205_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/mountain-climbing-abseiling-1840220/", "checked": "person dangling on a long rope in front of a giant cliff"}
+     ]}
+    },
+    {
+     "text": "اون بالا کاغذ خیسو روی نوشته‌ها فشار داد تا شکل حروف روی کاغذ بمونه.",
+     "say": "اون بالا کاغَذِ خیسو رویِ نِوِشته‌ها فِشار داد تا شِکلِ حُروف رویِ کاغَذ بِمونه.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Behistun Relief Phraortes.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Behistun_Relief_Phraortes.jpg", "license": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Behistun_Relief_Phraortes.jpg", "checked": "carved cuneiform lines on the rock right above a relief figure"},
+      {"provider": "wikimedia", "id": "Cuneiform Akkadian clay tablet 1.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Cuneiform_Akkadian_clay_tablet_1.jpg/1280px-Cuneiform_Akkadian_clay_tablet_1.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Cuneiform_Akkadian_clay_tablet_1.jpg", "checked": "deep wedge-shaped signs pressed into clay"}
+     ]}
+    },
+    {
+     "text": "به این می‌گن قالب کاغذی. حالا راولینسون یه کپی دقیق از متن بابلی داشت!",
+     "say": "به این می‌گَن قالِبِ کاغَذی. حالا راوْلینسون یه کُپیِ دَقیق از مَتنِ بابِلی داشت!",
+     "visual": {"type": "image", "images": [
+      {"provider": "wikimedia", "id": "Rawlinson, Sir Henry Creswick, par Arthur J.Melhuish, BNF Gallica.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Rawlinson%2C_Sir_Henry_Creswick%2C_par_Arthur_J.Melhuish%2C_BNF_Gallica.jpg/1280px-Rawlinson%2C_Sir_Henry_Creswick%2C_par_Arthur_J.Melhuish%2C_BNF_Gallica.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Rawlinson,_Sir_Henry_Creswick,_par_Arthur_J.Melhuish,_BNF_Gallica.jpg", "checked": "old studio photo of Sir Henry Creswicke Rawlinson standing in a decorated coat"}
+     ]},
+     "rehook": true,
+     "sfx": "reveal"
+    },
+    {
+     "text": "میا می‌گه: «پس یه پسر شجاع، کلید یکی از بزرگ‌ترین معماهای تاریخو آورد پایین!»",
+     "say": "میا می‌گه: «پَس یه پِسَرِ شُجاع، کِلیدِ یکی از بُزُرگ‌تَرین مُعَمّاهایِ تاریخو آوُرد پایین!»",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "3171905", "url": "https://pixabay.com/get/g0f315e15104df488e2109d8eed95999536e848d2c20d5a30d5eb8f6addfea787cb26c357f140fa69a0fa84a3dcb91d0b44acae5636a10c5681ec2ff40f351963_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/kids-drawing-scribble-lines-girl-3171905/", "checked": "group of happy cartoon kids drawn like stickers"},
+      {"provider": "pixabay", "id": "156514", "url": "https://pixabay.com/get/g7c4fd097ee2b1b43bb4c1b3a37eae15c9302c8b85b1e358f4728df624684da07216767301f46d535ed56158ba8b6090b146116ae7a0c6ae7670e95938930e34d_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/encrypted-binary-file-computer-key-156514/", "checked": "document icon with a golden key"}
+     ]}
+    }
+   ]
+  },
+  {
+   "title": "یه بازی کوچیک: رمزو چطوری بشکنیم؟",
+   "layer": "game",
+   "beats": [
+    {
+     "text": "بذار یه سؤال ازت بپرسم: اگه یه متن به سه زبان داشتی و فقط یکیشو بلد بودی، چیکار می‌کردی؟",
+     "say": "بِذار یه سُؤال اَزَت بِپُرسَم: اگه یه مَتن به سِه زَبان داشتی و فَقَط یکیشو بَلَد بودی، چیکار می‌کَردی؟",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "2519654", "url": "https://pixabay.com/get/g43111f406f249bb19406644fb2b7dd591e802ebdb6b26769a673e0f086330900cc5ff8ed35cfb60c388624d8d7a5ba21496c38514a859a357a0f32147ac0a618_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/questions-man-head-success-lamp-2519654/", "checked": "two silhouette heads with question marks and light bulbs"}
+     ]},
+     "rehook": true,
+     "sfx": "tick"
+    },
+    {
+     "text": "چند ثانیه فکر کن...",
+     "say": "چَند ثانیه فِکر کُن...",
+     "visual": {"type": "keyword", "text": "تو چیکار می‌کردی؟", "highlight": "تو"}
+    },
+    {
+     "text": "جواب: دنبال اسما می‌گردی! اسم شاه‌ها و شهرها تو هر سه زبان تقریبا یه‌جور گفته می‌شه.",
+     "say": "جَواب: دُنبالِ اسما می‌گَردی! اسمِ شاه‌ها و شَهرها تو هَر سِه زَبان تَقریباً یه‌جور گُفته می‌شه.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Darius (Behistun relief).jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Darius_%28Behistun_relief%29.jpg", "license": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Darius_(Behistun_relief).jpg", "checked": "carved king Darius on the relief", "caption": "داریوش"},
+      {"provider": "wikimedia", "id": "Behistun DB1 1-15.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Behistun_DB1_1-15.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Behistun_DB1_1-15.jpg", "checked": "the opening lines of the Old Persian text in cuneiform"}
+     ]},
+     "sfx": "reveal"
+    },
+    {
+     "text": "اسما رو پیدا می‌کنی، صداشونو می‌فهمی، و کم‌کم بقیه‌ی نشونه‌ها هم باز می‌شن.",
+     "say": "اسما رو پِیدا می‌کُنی، صِداشونو می‌فَهمی، و کَم‌کَم بَقیه‌یِ نِشونه‌ها هَم باز می‌شَن.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "7696621", "url": "https://pixabay.com/get/g83fd04ffd802352d24d70a39d54281984954eded8b70d4932f62bc45300e0be7b6bbf14cd223bc9c3d482b8e40880ef687d3fbc09da607b2c25a5d038fc4f0fd_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/puzzle-pieces-puzzle-share-game-7696621/", "checked": "a big pile of jigsaw puzzle pieces"},
+      {"provider": "pixabay", "id": "20333", "url": "https://pixabay.com/get/g0dae9c4c491628c2190f0461584f857a79cb23003f1063763004e4be73ddec5b32dfc5ea832bcf56fface078767d4caa_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/hands-puzzle-pieces-connect-20333/", "checked": "two hands fitting two puzzle pieces together"}
+     ]}
+    }
+   ]
+  },
+  {
+   "title": "سنگ روزتای خط میخی",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "حالا چرا متن بابلی این‌قدر مهم بود؟ چون بابلی شاخه‌ای از زبان اکدیه.",
+     "say": "حالا چِرا مَتنِ بابِلی این‌قَدر مُهِم بود؟ چون بابِلی شاخه‌ای از زَبانِ اَکَّدیه.",
+     "visual": {"type": "image", "images": [
+      {"provider": "wikimedia", "id": "Clay Tablet with Cuneiform Writing- Nebuchadnezzar, King of Justice.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Clay_Tablet_with_Cuneiform_Writing-_Nebuchadnezzar%2C_King_of_Justice.jpg/1280px-Clay_Tablet_with_Cuneiform_Writing-_Nebuchadnezzar%2C_King_of_Justice.jpg", "license": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Clay_Tablet_with_Cuneiform_Writing-_Nebuchadnezzar,_King_of_Justice.jpg", "checked": "Babylonian clay tablet full of small cuneiform signs in a museum"}
+     ]}
+    },
+    {
+     "text": "زبان بابل و آشور، که هزاران لوح گلی باهاش نوشته شده بود و دیگه هیچ‌کس نمی‌تونست بخونه.",
+     "say": "زَبانِ بابِل و آشور، که هِزاران لُوحِ گِلی باهاش نِوِشته شُده بود و دیگه هیچ‌کَس نِمی‌تونِست بِخونه.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Cuneiform Akkadian clay tablet 2.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Cuneiform_Akkadian_clay_tablet_2.jpg/1280px-Cuneiform_Akkadian_clay_tablet_2.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Cuneiform_Akkadian_clay_tablet_2.jpg", "checked": "clay tablet with Akkadian cuneiform"},
+      {"provider": "wikimedia", "id": "Clay Tablet with Cuneiform Inscription LACMA M.79.106.1.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Clay_Tablet_with_Cuneiform_Inscription_LACMA_M.79.106.1.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Clay_Tablet_with_Cuneiform_Inscription_LACMA_M.79.106.1.jpg", "checked": "orange-red clay tablet with big cuneiform signs on grey"},
+      {"provider": "wikimedia", "id": "Cuneiform Akkadian clay tablet 1.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Cuneiform_Akkadian_clay_tablet_1.jpg/1280px-Cuneiform_Akkadian_clay_tablet_1.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Cuneiform_Akkadian_clay_tablet_1.jpg", "checked": "brown clay tablet with cuneiform"}
+     ]}
+    },
+    {
+     "text": "واسه همین به بیستون می‌گن «سنگ روزتای خط میخی».",
+     "say": "واسه هَمین به بیسُتون می‌گَن «سَنگِ روزِتایِ خَطِ میخی».",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "The Rosetta Stone.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/The_Rosetta_Stone.jpg/1280px-The_Rosetta_Stone.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:The_Rosetta_Stone.jpg", "checked": "the dark Rosetta Stone slab with three bands of writing, on white", "caption": "سنگ روزتا"},
+      {"provider": "wikimedia", "id": "Behistun inscription reliefs.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Behistun_inscription_reliefs.jpg/1280px-Behistun_inscription_reliefs.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Behistun_inscription_reliefs.jpg", "checked": "the Behistun relief with its text blocks", "caption": "بیستون"}
+     ]}
+    },
+    {
+     "text": "سنگ روزتا تو مصر کمک کرد خط هیروگلیف خونده بشه. بیستون همین کارو برای خط میخی کرد.",
+     "say": "سَنگِ روزِتا تو مِصر کُمَک کَرد خَطِ هیروگلیف خونده بِشه. بیسُتون هَمین کارو بَرایِ خَطِ میخی کَرد.",
+     "visual": {"type": "image", "images": [
+      {"provider": "wikimedia", "id": "June 2008 Rosetta stone.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/June_2008_Rosetta_stone.jpg/1280px-June_2008_Rosetta_stone.jpg", "license": "CC0", "page": "https://commons.wikimedia.org/wiki/File:June_2008_Rosetta_stone.jpg", "checked": "the Rosetta Stone on display in a museum case"}
+     ]}
+    },
+    {
+     "text": "ولی از کجا مطمئن بشیم این دانشمندا الکی ترجمه نمی‌کنن؟ اینجاست که اون چهار تا پاکت میان وسط!",
+     "say": "ولی از کُجا مُطمَئِن بِشیم این دانِشمَندا اَلَکی تَرجُمه نِمی‌کُنَن؟ اینجاست که اون چَهار تا پاکَت میان وَسَط!",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "2742643", "url": "https://pixabay.com/get/g8502aec151e023b0488a77daf3652b52bdb7e5a9352c55cd32cf1b12d54e0a7ffce947cdb28f9b1ec1870834568b49cc8c2150acd2d71eb1420305a55dea223d_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/letter-envelope-wax-seal-2742643/", "checked": "envelope with red wax seal"},
+      {"provider": "pixabay", "id": "967036", "url": "https://pixabay.com/get/ge586e17d3b6f0f38dc57b35b532bbd0c0533126cf82c343097315d3a3093af20e299afa3ad6c3121e657d3fd63b76c5efe8ba38ebeed6eb7aae68b7a693e0da6_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/postage-stamps-letter-rarity-back-967036/", "checked": "old envelope sealed with green wax"}
+     ]},
+     "rehook": true,
+     "sfx": "riser"
+    },
+    {
+     "text": "سال هزار و هشتصد و پنجاه و هفت، تو لندن، به چهار تا دانشمند یه متن آشوری تازه‌پیداشده دادن. یکیشون خود راولینسون بود.",
+     "say": "سالِ هِزار و هَشتصَد و پَنجاه و هَفت، تو لَندَن، به چَهار تا دانِشمَند یه مَتنِ آشوریِ تازه‌پِیداشُده دادَن. یکیشون خودِ راوْلینسون بود.",
+     "visual": {"type": "image", "images": [
+      {"provider": "wikimedia", "id": "Henry Creswicke Rawlinson.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Henry_Creswicke_Rawlinson.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Henry_Creswicke_Rawlinson.jpg", "checked": "portrait of Henry Creswicke Rawlinson with papers"}
+     ]}
+    },
+    {
+     "text": "هر کدوم جدا جدا ترجمه کرد، گذاشت تو یه پاکت و درشو مهر و موم کرد.",
+     "say": "هَر کُدوم جُدا جُدا تَرجُمه کَرد، گُذاشت تو یه پاکَت و دَرِشو مُهر و موم کَرد.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "3237984", "url": "https://pixabay.com/get/g6911d16f478eeb48848d6f13b2e4a88a6ed2c8bc980a478bd1e94d1e24764d7a2874ee62fa4950dacf00e7dea3c42b15fa7b8f6e9899cb10a3ec871d2f83f25b_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/seal-sealed-write-communicate-3237984/", "checked": "close-up of a dark red wax seal being pressed with a brass stamp"},
+      {"provider": "pixabay", "id": "2742640", "url": "https://pixabay.com/get/g83670a176fe9f7c54d815e0909aedfba99f6c0213060c995684d9eba91b4c872f81ec0e4bf7820e7885a896fb014ce001095827c62ef68aef4041406e5a72c3c_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/letter-envelope-wax-seal-2742640/", "checked": "old envelope with a fountain pen, a wax stick and a seal stamp on wood"}
+     ]}
+    },
+    {
+     "text": "پاکتا رو باز کردن و... ترجمه‌ها خیلی به هم نزدیک بودن! رمز واقعا شکسته شده بود.",
+     "say": "پاکَتا رو باز کَردَن و... تَرجُمه‌ها خِیلی به هَم نَزدیک بودَن! رَمز واقِعاً شِکَسته شُده بود.",
+     "visual": {"type": "keyword", "text": "رمز شکسته شد!", "highlight": "شکسته شد"},
+     "sfx": "reveal"
+    }
+   ]
+  },
+  {
+   "title": "سه نکته از بیستون",
+   "layer": "summary",
+   "beats": [
+    {
+     "text": "خب، سه تا نکته که باید یادت بمونه.",
+     "say": "خب، سِه تا نُکته که باید یادِت بِمونه.",
+     "visual": {"type": "list", "items": ["یه کتیبه، سه زبان", "نردبون، طناب و یه پسر شجاع", "کلید خط میخی"]}
+    },
+    {
+     "text": "یک: کتیبه‌ی بیستونو داریوش بزرگ به سه زبان، صد متر بالای زمین نوشت.",
+     "say": "یِک: کَتیبه‌یِ بیسُتونو داریوشِ بُزُرگ به سِه زَبان، صَد مِتر بالایِ زَمین نِوِشت.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Darius I the Great's inscription.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Darius_I_the_Great%27s_inscription.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Darius_I_the_Great%27s_inscription.jpg", "checked": "the relief high on the cliff"},
+      {"provider": "wikimedia", "id": "Darius (Behistun relief).jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Darius_%28Behistun_relief%29.jpg", "license": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Darius_(Behistun_relief).jpg", "checked": "carved Darius close-up"}
+     ]}
+    },
+    {
+     "text": "دو: راولینسون و یه پسر کرد شجاع، با نردبون و طناب ازش کپی گرفتن.",
+     "say": "دو: راوْلینسون و یه پِسَرِ کُردِ شُجاع، با نَردِبون و طَناب اَزَش کُپی گِرِفتَن.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Henry Creswicke Rawlinson, Vanity Fair, 1873-07-12.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Henry_Creswicke_Rawlinson%2C_Vanity_Fair%2C_1873-07-12.jpg/1280px-Henry_Creswicke_Rawlinson%2C_Vanity_Fair%2C_1873-07-12.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Henry_Creswicke_Rawlinson,_Vanity_Fair,_1873-07-12.jpg", "checked": "caricature of Rawlinson"},
+      {"provider": "pixabay", "id": "1840220", "url": "https://pixabay.com/get/gcda56d49cbfcf7ea0b2c83abc38af8f4958e8531df60c0c60d29cc69d02e14c66630373959dd48947c7c2bd95bfdc3edef08af187dce92d0d0203181a6b4a205_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/mountain-climbing-abseiling-1840220/", "checked": "person hanging on a rope on a huge cliff"}
+     ]}
+    },
+    {
+     "text": "سه: همین کتیبه کلید خوندن خط میخی و هزاران لوح گلی شد.",
+     "say": "سِه: هَمین کَتیبه کِلیدِ خوندَنِ خَطِ میخی و هِزاران لُوحِ گِلی شُد.",
+     "visual": {"type": "image", "images": [
+      {"provider": "wikimedia", "id": "Clay Tablet with Cuneiform Inscription LACMA M.79.106.1.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Clay_Tablet_with_Cuneiform_Inscription_LACMA_M.79.106.1.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Clay_Tablet_with_Cuneiform_Inscription_LACMA_M.79.106.1.jpg", "checked": "clay tablet with cuneiform signs"}
+     ]}
+    },
+    {
+     "text": "امروز هم بیستون از سال دو هزار و شش جزو میراث جهانی یونسکوئه.",
+     "say": "اِمروز هَم بیسُتون از سالِ دو هِزار و شِش جُزوِ میراثِ جَهانیِ یونِسکوئه.",
+     "visual": {"type": "stock", "clip": {"provider": "pixabay", "id": "232185", "url": "https://cdn.pixabay.com/video/2024/09/19/232185_small.mp4", "start": 3, "checked": "wide aerial view of tall limestone cliffs"}}
+    }
+   ]
+  },
+  {
+   "title": "نوبت توئه!",
+   "layer": "cta",
+   "beats": [
+    {
+     "text": "اگه رفتی کرمانشاه، حتما از نزدیک ببینش و بگو کدوم آدم سنگی رو پیدا کردی!",
+     "say": "اگه رَفتی کِرمانشاه، حَتماً از نَزدیک بِبینِش و بُگو کُدوم آدَمِ سَنگی رو پِیدا کَردی!",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Behistun Relief, Frâda - Skunkha.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Behistun_Relief%2C_Fr%C3%A2da_-_Skunkha.jpg", "license": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Behistun_Relief,_Fr%C3%A2da_-_Skunkha.jpg", "checked": "relief figures, one with a tall pointed hat"},
+      {"provider": "wikimedia", "id": "Relief of Intaphrenes at the Behistun Inscription.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Relief_of_Intaphrenes_at_the_Behistun_Inscription.jpg", "license": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Relief_of_Intaphrenes_at_the_Behistun_Inscription.jpg", "checked": "carved Persian noble with bow and spear"}
+     ]}
+    },
+    {
+     "text": "اپ کومندی به‌زودی میاد؛ با کوروش، میا و ایمان کلی معمای دیگه رو با هم حل می‌کنیم.",
+     "say": "اَپ کومَندی به‌زودی میاد؛ با کوروش، میا و ایمان کُلّی مُعَمّایِ دیگه رو با هَم حَل می‌کُنیم.",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "3171905", "url": "https://pixabay.com/get/g0f315e15104df488e2109d8eed95999536e848d2c20d5a30d5eb8f6addfea787cb26c357f140fa69a0fa84a3dcb91d0b44acae5636a10c5681ec2ff40f351963_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/kids-drawing-scribble-lines-girl-3171905/", "checked": "happy cartoon kids"}
+     ]}
+    },
+    {
+     "text": "سابسکرایب کن و تو کامنتا بنویس: تو جای اون پسر بودی، می‌رفتی بالای صخره؟",
+     "say": "سابسکرایب کُن و تو کامِنتا بِنِویس: تو جایِ اون پِسَر بودی، می‌رَفتی بالایِ صَخره؟",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "2264698", "url": "https://pixabay.com/get/g4f916a6936c98f4130bc439503419175b7a3f22a7dc134e7155a7aa8a0cff04166f3b502bcab4ea5d995e473e7f584eeca68e36157f747ed4d90fe03733e570d_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/rock-climbing-free-climbing-climbing-2264698/", "checked": "climber silhouette hanging from an overhang"},
+      {"provider": "pixabay", "id": "9080432", "url": "https://pixabay.com/get/g0abada85e92a6b2031f055d1dfe9d09752cfe111b0540c6e7159c190f3e99d4a16d4df5a6a421e929a6c416315e914595140f2d7ef947e4f90ac63dbc45c7864_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/student-confused-question-cartoon-9080432/", "checked": "cartoon boy thinking with a question mark"}
+     ]},
+     "sfx": "pop"
+    }
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 8.6, "notes": [
+  "Facts re-checked against Britannica, Wikipedia, Livius, UNESCO, Linda Hall and JRAS: ~100 m up, >2,500 years, three languages, ledge cut away (hedged with «می‌گن»), Rawlinson from 1835 on ladders, Old Persian published from 1846, Kurdish boy 1847 with paper casts, 1857 sealed four-translator test, UNESCO 2006.",
+  "Round 1 fixes: «بعد از سال ۱۸۴۶» -> «از سال ۱۸۴۶» (publication ran 1846-51); روزتا say kept to the on-screen letters (روزِتا).",
+  "Pronunciation read line by line: کُرد x3, مَرده (that man, not مُرده), نُه (nine), مُهر, دَرِش, کِشید, پُره, بِتَراشَن marked; names diacritized; numbers in words.",
+  "Open loop (four sealed envelopes) set in the hook and paid off in the last fact scene; rehook every ~100-150 words.",
+  "Soft: story has goal (read the stones), obstacle (cliff, overhang), surprise (a boy does it), payoff (sealed test). Captive figures shown are historical carvings, not violent."
+ ]}
+}

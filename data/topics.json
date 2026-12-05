@@ -40,5 +40,25 @@
   ],
   "status": "queued",
   "episode": "L-20261204-antikythera-computer"
+ },
+ {
+  "id": "T05",
+  "title": "رمز صخره‌ی بیستون",
+  "brief": "How did anyone learn to read the Behistun inscription, 100 m up a cliff near Kermanshah? Darius wrote one story in three languages; Rawlinson on ladders and a Kurdish boy on ropes copied it, and it became the key to cuneiform (1857 sealed four-translator test). Kids love codes, climbing and Iranian history.",
+  "from_shorts": [
+   "TG-96"
+  ],
+  "status": "queued",
+  "episode": "L-20261207-behistun-code"
+ },
+ {
+  "id": "T06",
+  "title": "نوری که از گذشته میاد",
+  "brief": "Why is looking at the night sky looking into the past? Speed of light, Sun 8 min 20 s, light-year, Sirius, Betelgeuse, Andromeda (2.5 million years) and Webb's 13.5-billion-year-old light. A mind-blowing, easy-to-retell idea for kids.",
+  "from_shorts": [
+   "TG-83"
+  ],
+  "status": "queued",
+  "episode": "L-20261209-starlight-past"
  }
 ]
