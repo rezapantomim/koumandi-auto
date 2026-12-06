@@ -28,8 +28,9 @@
   "from_shorts": [
    "TG-115"
   ],
-  "status": "queued",
-  "episode": "L-20261206-venus-long-day"
+  "status": "done",
+  "episode": "L-20261206-venus-long-day",
+  "video_id": "HO4oDf3GH80"
  },
  {
   "id": "T04",
@@ -49,8 +50,9 @@
   "from_shorts": [
    "TG-96"
   ],
-  "status": "queued",
-  "episode": "L-20261207-behistun-code"
+  "status": "done",
+  "episode": "L-20261207-behistun-code",
+  "video_id": "HHRFRiEw1PE"
  },
  {
   "id": "T06",
