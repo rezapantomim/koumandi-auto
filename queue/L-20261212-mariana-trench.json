@@ -1,0 +1,560 @@
+{
+ "id": "L-20261212-mariana-trench",
+ "kind": "long",
+ "topic_id": "T08",
+ "publish_at": "2026-12-12T15:30:00Z",
+ "playlist": "long",
+ "thumb_text": "اورست زیر آب!",
+ "thumb_highlight": "اورست",
+ "upload": {
+  "title": "گودال ماریانا: جایی که کوه اورست هم زیر آب گم می‌شه!",
+  "description": "اگه بلندترین کوه دنیا رو بندازی ته گودال ماریانا، باز هم بیشتر از دو کیلومتر آب بالای قله‌ش هست! با کوروش، میا و ایمان سوار آسانسور خیالی اقیانوس شو و برو تا عمیق‌ترین جای زمین: از تاریکی مطلق و فشاری که لیوانو کوچیک می‌کنه، تا سفر پرماجرای تریسته در سال ۱۹۶۰ و موجوداتی که اون پایین زندگی می‌کنن.\n\n{CHAPTERS}\n\nمنابع:\nNOAA Ocean Explorer: How big is the Pacific Ocean?: https://oceanexplorer.noaa.gov/facts/pacific-size.html\nBritannica: Pacific Ocean: https://www.britannica.com/place/Pacific-Ocean\nWikipedia: Challenger Deep: https://en.wikipedia.org/wiki/Challenger_Deep\nOffice of Naval Research: Navy celebrates 60th anniversary of deepest ocean dive: https://www.onr.navy.mil/media-center/news-releases/lucky-day-navy-celebrates-60th-anniversary-deepest-ocean-dive\nIEEE Spectrum: Don Walsh describes the trip to the bottom of the Mariana Trench: https://spectrum.ieee.org/don-walsh-describes-the-trip-to-the-bottom-of-the-mariana-trench\nNational Geographic: James Cameron returns from the Mariana Trench: https://www.nationalgeographic.com/adventure/article/120325-james-cameron-mariana-trench-challenger-deepest-returns-science-sub\nNatural History Museum: Deepest ever fish filmed at 8,336 metres: https://www.nhm.ac.uk/discover/news/2023/april/deepest-ever-fish-filmed-depth-8336-metres.html\nScripps / UC San Diego: Giant amoebas (xenophyophores) in the Mariana Trench: https://scripps.ucsd.edu/news/scientists-id-giant-amoebas-extreme-deep\nNOAA Ocean Explorer: How far does light travel in the ocean?: https://oceanservice.noaa.gov/facts/light_travel.html\n\n#کومندی #گودال_ماریانا #اقیانوس #دانستنی",
+  "tags": [
+   "کومندی",
+   "گودال ماریانا",
+   "چلنجر دیپ",
+   "عمیق ترین نقطه زمین",
+   "اقیانوس آرام",
+   "کوه اورست",
+   "فشار آب",
+   "تریسته",
+   "زیردریایی",
+   "اعماق اقیانوس",
+   "موجودات اعماق دریا",
+   "دانستنی",
+   "جغرافیا",
+   "بازی آموزشی",
+   "کوروش میا ایمان",
+   "Mariana Trench",
+   "Challenger Deep",
+   "Trieste 1960",
+   "koumandi"
+  ],
+  "hashtags": [
+   "#کومندی",
+   "#گودال_ماریانا",
+   "#دانستنی"
+  ],
+  "pinned_comment": "جواب معما رو درست گفتی؟ 🌊 حالا بگو: اگه یه بلیت سفر به ته گودال ماریانا داشتی، می‌رفتی یا ترجیح می‌دادی بری فضا؟ 👇"
+ },
+ "sources": [
+  {"title": "NOAA Ocean Explorer: How big is the Pacific Ocean? (larger than all continents combined, over 30% of Earth's surface)", "url": "https://oceanexplorer.noaa.gov/facts/pacific-size.html"},
+  {"title": "Britannica: Pacific Ocean (about 165 million km², more than the whole land area of the globe)", "url": "https://www.britannica.com/place/Pacific-Ocean"},
+  {"title": "Wikipedia: Challenger Deep (about 10,900-10,935 m; named after HMS Challenger surveys)", "url": "https://en.wikipedia.org/wiki/Challenger_Deep"},
+  {"title": "Office of Naval Research (2020): Trieste, 23 Jan 1960, Walsh and Piccard, nearly five-hour descent, 20 minutes at the bottom", "url": "https://www.onr.navy.mil/media-center/news-releases/lucky-day-navy-celebrates-60th-anniversary-deepest-ocean-dive"},
+  {"title": "IEEE Spectrum: Don Walsh describes the trip (outer Plexiglas window of the entrance tunnel cracked at about 9,000 m, cabin safe)", "url": "https://spectrum.ieee.org/don-walsh-describes-the-trip-to-the-bottom-of-the-mariana-trench"},
+  {"title": "Wikipedia: Trieste (bathyscaphe) (gasoline float, crew sphere, entrance tunnel)", "url": "https://en.wikipedia.org/wiki/Bathyscaphe_Trieste"},
+  {"title": "National Geographic (2012): James Cameron's solo dive to the Challenger Deep, about three hours on the bottom", "url": "https://www.nationalgeographic.com/adventure/article/120325-james-cameron-mariana-trench-challenger-deepest-returns-science-sub"},
+  {"title": "Natural History Museum (2023): deepest fish; Mariana snailfish seen at 8,178 m; fish limit around 8,400 m", "url": "https://www.nhm.ac.uk/discover/news/2023/april/deepest-ever-fish-filmed-depth-8336-metres.html"},
+  {"title": "Scripps / UC San Diego (2011): xenophyophores, single cells often over 10 cm, found to 10,641 m in the Mariana Trench", "url": "https://scripps.ucsd.edu/news/scientists-id-giant-amoebas-extreme-deep"},
+  {"title": "NOAA Ocean Service: light rarely significant below 200 m; NOAA Ocean Explorer: no sunlight below 1,000 m", "url": "https://oceanservice.noaa.gov/facts/light_travel.html"},
+  {"title": "NOAA JetStream: Layers of the ocean (midnight zone 1,000-4,000 m; sperm whales dive to this level for food)", "url": "https://www.noaa.gov/jetstream/ocean/layers-of-ocean"},
+  {"title": "NOAA Ocean Explorer: Styrofoam cups shrink under deep-sea pressure (gas forced out of the foam)", "url": "https://oceanexplorer.noaa.gov/explorations/deepeast01/logs/sep14/media/cups.html"},
+  {"title": "Challenger Deep pressure: more than 1,000 times surface air pressure (about 1,086 bar, i.e. over 1 tonne per cm²)", "url": "https://www.nationalgeographic.org/article/deep-knowledge/"},
+  {"title": "National Geographic (2012): DEEPSEA CHALLENGE results, amphipods as long as 17 cm (New Britain Trench lander traps)", "url": "https://www.nationalgeographic.com/travel/article/121204-challengerdeep-trenches-ocean-science"}
+ ],
+ "from_shorts": ["TG-92"],
+ "pronunciation_checked": [
+  "کِشتی (ship), not کُشتی (wrestling): کِشتیِ تَحقیقاتی، لَبه‌یِ کِشتی، کِشتیِ اِنگِلیسی",
+  "کُره (sphere), not کَره (butter): کُره‌یِ فِلِزّی، تو کُره، خودِ کُره",
+  "تَرَک (crack) and صِدایِ تَرَق, not تُرک",
+  "تُن (tonne), not تَن (body)",
+  "عُمق / عُمقِش (depth); عَمیق‌تَرین",
+  "قُلّه‌ش (its peak); بُلَند / بُلَندتَرین",
+  "پُر از بِنزین / پُر از آب (full), not پَر",
+  "تَهِ گودال / تَهِ دَریا (bottom), ezafe marked",
+  "سَرِت / سَرِشون (head), not سِرّ; سَرما (cold)",
+  "سَبُک‌تَر (lighter), not سَبک (style)",
+  "مَنهایِ (minus); بِ (the letter for answer b)",
+  "نَهَنگِ عَنبَر (sperm whale); شیرجه",
+  "می‌رِه / بِره / بِرَن (go), not بَره (lamb)",
+  "names/terms: اِوِرِست، ماریانا، چَلِنجِر دیپ، تِریِسته، ژاک پیکار، دان والش، جِیمز کامِرون، گوام، آمفی‌پاد، زِنوفیوفور، ماهیِ حَلَزونی، یونولیتی، فوم، اُقیانوسِ آرام، سَیّاره",
+  "numbers: دِویست مِتر، هِزار مِتر، یازده هِزار مِتر، یازده کیلومِتر، هَشت هِزار و هَشتصَد، دو کیلومِتر، هِزار و نُهصَد و شَصت، پَنج ساعَت، نُه هِزار مِتری، بیست دَقیقه، پَنجاه و دو سال، سه ساعَت، هَشت هِزار و چَهارصَد، هِفده سانتی‌مِتر، دَه هِزار و شِشصَد، یک‌سِوُّم",
+  "ezafe kasra marked: کوهِ دُنیا، وَسَطِ اُقیانوس، گودالِ ماریانا، فِشارِ آب، فِشارِ هَوا، سانتی‌مِترِ مُرَبَّع، نوکِ اَنگُشتِت، ماشینِ کوچیک، شیشه‌یِ یه تونِلِ وُرودی، تاریکیِ مُطلَق، سَطحِ کُلِّ سَیّاره، کَفِ دَست"
+ ],
+ "scenes": [
+  {
+   "title": "جایی که اورست غرق می‌شه",
+   "layer": "hook",
+   "beats": [
+    {
+     "text": "اگه بلندترین کوه دنیا، اورست رو برداری و بندازی تو یه گودال وسط اقیانوس، چی می‌شه؟",
+     "say": "اگه بُلَندتَرین کوهِ دُنیا، اِوِرِست رو بَرداری و بِندازی تو یه گودال وَسَطِ اُقیانوس، چی می‌شه؟",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "413", "url": "https://pixabay.com/get/g9b5e459afe77afbbb73305ecf43f9ecf20a298d9c58c03b00a8ec8149cf2a3f3f258f528215955585cec306aceaf17fd_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/mount-everest-himalaya-nepal-413/", "checked": "dark snowy pyramid peak of Mount Everest against a deep blue sky", "caption": "اورست"},
+      {"provider": "wikimedia", "id": "Geography 057 - Globe with its center the Pacific Ocean.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Geography_057_-_Globe_with_its_center_the_Pacific_Ocean.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Geography_057_-_Globe_with_its_center_the_Pacific_Ocean.jpg", "checked": "Earth seen from space centred on the Pacific: almost all blue ocean", "caption": "اقیانوس"}
+     ]},
+     "sfx": "riser"
+    },
+    {
+     "text": "کل کوه می‌ره زیر آب، و تازه بالای قله‌ش بیشتر از دو کیلومتر آب هست!",
+     "say": "کُلِّ کوه می‌رِه زیرِ آب، و تازه بالایِ قُلّه‌ش بیشتَر از دو کیلومِتر آب هَست!",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "5295184", "url": "https://pixabay.com/get/g4786bb1f5122a39f84d2e716100cae8040cf3508782b6041ea63d54a610ada85d1a0ad89237c382c2f0789a5279d26b398cc2b92278dbcb08763525c70ed6c0b_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/mount-everest-nepal-mountain-5295184/", "checked": "Everest's dark summit pyramid above white snowy ridges"}
+     ], "labels": [{"text": "همه زیر آب!", "x": 60, "y": 20}]}
+    },
+    {
+     "text": "اسم این گودال، گودال ماریاناست؛ عمیق‌ترین جای همه‌ی اقیانوسای زمین.",
+     "say": "اسمِ این گودال، گودالِ ماریاناست؛ عَمیق‌تَرین جایِ هَمه‌یِ اُقیانوسایِ زَمین.",
+     "visual": {"type": "image", "images": [
+      {"provider": "wikimedia", "id": "Mariana trench location.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Mariana_trench_location.jpg", "license": "CC BY 2.5", "credit": "Wikimedia Commons, CC BY 2.5, via Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Mariana_trench_location.jpg", "checked": "map of the western Pacific with the Mariana Trench marked near Guam, between Japan, the Philippines and Australia"}
+     ]}
+    },
+    {
+     "text": "شصت و چند سال پیش، دو نفر با یه زیردریایی عجیب رفتن ته همین گودال. وسط راه، یه صدای ترق بلند اومد!",
+     "say": "شَصت و چَند سال پیش، دو نَفَر با یه زیردَریاییِ عَجیب رَفتَن تَهِ هَمین گودال. وَسَطِ راه، یه صِدایِ تَرَقِ بُلَند اومَد!",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Bathyscaphe Trieste with USS Lewis (DE-535) over the Marianas Trench, 23 January 1960 (NH 96797).jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Bathyscaphe_Trieste_with_USS_Lewis_%28DE-535%29_over_the_Marianas_Trench%2C_23_January_1960_%28NH_96797%29.jpg/1280px-Bathyscaphe_Trieste_with_USS_Lewis_%28DE-535%29_over_the_Marianas_Trench%2C_23_January_1960_%28NH_96797%29.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste_with_USS_Lewis_(DE-535)_over_the_Marianas_Trench,_23_January_1960_(NH_96797).jpg", "checked": "black-and-white photo of the long Trieste floating in rough sea with a navy ship behind, over the Mariana Trench on the dive day"},
+      {"provider": "pixabay", "id": "1497232", "url": "https://pixabay.com/get/g6e5b6d11221a753873d6e13cce9c3d49f128891dd3e82788ebd00a2860ee868987c7b0eac1e567584f2833a1ad4c0e26401fcdcda00bc866331ed3c89d555ade_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/glass-pane-glass-broken-splintered-1497232/", "checked": "a glass pane with a star-shaped crack spreading from one point", "caption": "ترق!"}
+     ]},
+     "rehook": true,
+     "sfx": "impact"
+    },
+    {
+     "text": "آخر ویدیو می‌گم اون صدا چی بود و بعدش چی شد. پس تا آخر بمون!",
+     "say": "آخِرِ ویدیو می‌گَم اون صِدا چی بود و بَعدِش چی شُد. پَس تا آخَر بِمون!",
+     "visual": {"type": "image", "images": [
+      {"provider": "wikimedia", "id": "Bathyscaphe Trieste.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Bathyscaphe_Trieste.jpg/1280px-Bathyscaphe_Trieste.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste.jpg", "checked": "the striped Trieste hanging from crane cables above the water, the small round crew ball underneath"}
+     ]},
+     "rehook": true,
+     "sfx": "tick"
+    },
+    {
+     "text": "امروز با کوروش، میا و ایمان می‌ریم به عمیق‌ترین سفر دنیا.",
+     "say": "امروز با کوروش، میا و ایمان می‌ریم به عَمیق‌تَرین سَفَرِ دُنیا.",
+     "visual": {"type": "title", "text": "سفر به ته اقیانوس", "highlight": "ته اقیانوس"}
+    }
+   ]
+  },
+  {
+   "title": "آسانسور خیالی اقیانوس",
+   "layer": "story",
+   "beats": [
+    {
+     "text": "کوروش، میا و ایمان سوار یه کشتی تحقیقاتی شدن، درست وسط اقیانوس آرام.",
+     "say": "کوروش، میا و ایمان سَوارِ یه کِشتیِ تَحقیقاتی شُدَن، دُرُست وَسَطِ اُقیانوسِ آرام.",
+     "visual": {"type": "stock", "clip": {"provider": "pixabay", "id": "13864", "url": "https://cdn.pixabay.com/video/2018/01/21/13864-252799058_large.mp4", "checked": "aerial view straight down on dark blue open ocean water with small waves, no land in sight"}},
+     "sfx": "whoosh"
+    },
+    {
+     "text": "ایمان از لبه‌ی کشتی به آب نگاه می‌کنه: «یعنی زیر پای ما چقدر آبه؟»",
+     "say": "ایمان از لَبه‌یِ کِشتی به آب نِگاه می‌کُنه: «یَعنی زیرِ پایِ ما چِقَدر آبه؟»",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "5537040", "url": "https://pixabay.com/get/g02ecddd6cc0e5f1ae5cf66003a0b4d75af121ac66794c08a9e2bfb1953285e288c1cb456974fe94776922bb3a27f5d870f09cf9901212534dec12dfcbdb88241_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/rv-cefas-endeavour-research-ship-5537040/", "checked": "a blue-and-white research ship alone on a calm grey sea", "caption": "کشتی تحقیقاتی"},
+      {"provider": "pixabay", "id": "10393839", "url": "https://pixabay.com/get/g53f3a67d89b45f63ed88c8829832a2440ff2202d4490c85a2a3a5044c55f0544b6de956ee85ded9e2ced836f7ab99b099e370417d1e4605a245982f963a8a0ab_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/sea-ocean-fish-diving-coral-reef-10393839/", "checked": "a huge school of fish in deep blue water that fades to dark below", "caption": "زیر پامون؟"}
+     ]}
+    },
+    {
+     "text": "میا نقشه رو باز می‌کنه: «ما الان بالای گودال ماریاناییم، نزدیک جزیره‌ی گوام.»",
+     "say": "میا نَقشه رو باز می‌کُنه: «ما اَلان بالایِ گودالِ ماریاناییم، نَزدیکِ جَزیره‌یِ گوام.»",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Pacific Ocean - en.png", "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Pacific_Ocean_-_en.png", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Pacific_Ocean_-_en.png", "checked": "round map of the Pacific Ocean with a small triangle labelled Mariana Trench in the west"},
+      {"provider": "wikimedia", "id": "Pseudoliparis swirei in Mariana Trench map.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Pseudoliparis_swirei_in_Mariana_Trench_map.jpg/1280px-Pseudoliparis_swirei_in_Mariana_Trench_map.jpg", "license": "CC BY 3.0", "credit": "Gerringer et al. (2017), CC BY 3.0, via Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Pseudoliparis_swirei_in_Mariana_Trench_map.jpg", "checked": "colour depth map of the Mariana Trench: a long dark-blue curved trough with Challenger Deep marked, red shallower sea around"}
+     ]}
+    },
+    {
+     "text": "کوروش می‌گه: «بیاین تصور کنیم سوار یه آسانسوریم که می‌ره تا ته دریا!»",
+     "say": "کوروش می‌گه: «بیاین تَصَوُّر کُنیم سَوارِ یه آسانسوریم که می‌رِه تا تَهِ دَریا!»",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "1698530", "url": "https://pixabay.com/get/gf150fea9890cab3d010807d4e2d40fbb2d847a4d0a67e39eff981095bf6e2fd1ee88c680f1f034bb6b9b1f2a1439e07fe30d9f34263ae70ef982a0922c280cc6_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/submarine-yellow-sea-ocean-nature-1698530/", "checked": "cartoon yellow submarine with a big round window among blue fish and seaweed"}
+     ]},
+     "sfx": "pop"
+    },
+    {
+     "text": "دکمه رو می‌زنن و آسانسور خیالی‌شون راه می‌افته پایین.",
+     "say": "دُکمه رو می‌زَنَن و آسانسورِ خیالی‌شون راه می‌اُفته پایین.",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "2777738", "url": "https://pixabay.com/get/g1a84ad0d8632c8169f8bee1033eab3ae6b2355827e76b8139b66e2fd41118beca09934a5e2ea34babed914654a9ae862269bee0e7dd36b41a1270ed7bded1ef6_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/rescue-vehicle-srv-submarine-water-2777738/", "checked": "a small white submersible being lowered into the sea from a ship's big crane arm"}
+     ]}
+    },
+    {
+     "text": "دویست متر پایین‌تر، نور خورشید دیگه خیلی کم شده و همه‌جا آبی تیره‌ست.",
+     "say": "دِویست مِتر پایین‌تَر، نورِ خورشید دیگه خِیلی کَم شُده و هَمه‌جا آبیِ تیره‌ست.",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "9757343", "url": "https://pixabay.com/get/ge091da19f1714cae2a61684dadf1808fa604ff91acf01d98ae24f0340df1534abd41fedf174d0ae677ddce65544ca2a69e2a3fd5cf5e951c52437db2caf0637a_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/manta-manta-rays-smelled-dive-9757343/", "checked": "a manta ray and a diver as dark shapes in water that goes from pale blue at the top to almost black below"}
+     ]}
+    },
+    {
+     "text": "هزار متر پایین‌تر، دیگه هیچ نوری از خورشید نمی‌رسه. فقط تاریکی!",
+     "say": "هِزار مِتر پایین‌تَر، دیگه هیچ نوری از خورشید نِمی‌رِسه. فَقَط تاریکی!",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "1299982", "url": "https://pixabay.com/get/gdfa5f506119eb796e5c56b592c743cc7f454e05ceadde5f2335c342ea77b3d9e006f837669d299ebbb7fd991ebbc1283a35f9aa89ab655a3a8a34ec1e2e654d2_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/alphabet-word-images-amarillo-blue-1299982/", "checked": "cartoon blue-and-yellow submarine with round windows on a black background"},
+      {"provider": "pixabay", "id": "10393839", "url": "https://pixabay.com/get/g53f3a67d89b45f63ed88c8829832a2440ff2202d4490c85a2a3a5044c55f0544b6de956ee85ded9e2ced836f7ab99b099e370417d1e4605a245982f963a8a0ab_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/sea-ocean-fish-diving-coral-reef-10393839/", "checked": "fish fading into black water at the bottom of the picture", "caption": "تاریکی"}
+     ]}
+    },
+    {
+     "text": "اینجا نهنگ عنبر برای پیدا کردن غذا شیرجه می‌زنه. ولی ما هنوز خیلی راه داریم!",
+     "say": "اینجا نَهَنگِ عَنبَر بَرایِ پِیدا کَردَنِ غَذا شیرجه می‌زَنه. وَلی ما هَنوز خِیلی راه داریم!",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "10187602", "url": "https://pixabay.com/get/g6e30fd7b7ff9844c1d5ffd8dbd0d104092dcbbbbdf09055a2e3e4b5fd23956ed57d177e7107444188a9d42fe5d01c075f6521c90c210955654dea9e11e994022_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/illustrations/sperm-whale-ocean-marine-animal-10187602/", "checked": "a sperm whale diving head-down from the bright surface into dark blue water"}
+     ]},
+     "rehook": true
+    }
+   ]
+  },
+  {
+   "title": "چقدر بزرگ، چقدر عمیق؟",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "قبل از اینکه ادامه بدیم، بذار یه چیزی بگم: اقیانوس آرام از همه‌ی خشکی‌های زمین روی هم بزرگ‌تره!",
+     "say": "قَبل از اینکه اِدامه بِدیم، بِذار یه چیزی بِگَم: اُقیانوسِ آرام از هَمه‌یِ خُشکی‌هایِ زَمین رویِ هَم بُزُرگ‌تَره!",
+     "visual": {"type": "image", "images": [
+      {"provider": "wikimedia", "id": "Geography 057 - Globe with its center the Pacific Ocean.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Geography_057_-_Globe_with_its_center_the_Pacific_Ocean.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Geography_057_-_Globe_with_its_center_the_Pacific_Ocean.jpg", "checked": "globe centred on the Pacific: one side of Earth almost entirely blue water, land only at the edges"}
+     ]},
+     "sfx": "whoosh"
+    },
+    {
+     "text": "تقریبا یک‌سوم سطح کل سیاره رو پوشونده.",
+     "say": "تَقریباً یک‌سِوُّمِ سَطحِ کُلِّ سَیّاره رو پوشونده.",
+     "visual": {"type": "stat", "value": "۱/۳", "label": "سطح زمین زیر اقیانوس آرام"}
+    },
+    {
+     "text": "عمیق‌ترین نقطه‌ی گودال ماریانا اسمش «چلنجر دیپه»؛ به اسم یه کشتی انگلیسی به اسم چلنجر.",
+     "say": "عَمیق‌تَرین نُقطه‌یِ گودالِ ماریانا اسمِش «چَلِنجِر دیپه»؛ به اسمِ یه کِشتیِ اِنگِلیسی به اسمِ چَلِنجِر.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Mariana Trench Map 1907.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Mariana_Trench_Map_1907.jpg/1280px-Mariana_Trench_Map_1907.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Mariana_Trench_Map_1907.jpg", "checked": "old 1907 printed map of the Mariana Trench with depth lines and soundings", "caption": "نقشه‌ی قدیمی"},
+      {"provider": "wikimedia", "id": "Pseudoliparis swirei in Mariana Trench map.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Pseudoliparis_swirei_in_Mariana_Trench_map.jpg/1280px-Pseudoliparis_swirei_in_Mariana_Trench_map.jpg", "license": "CC BY 3.0", "credit": "Gerringer et al. (2017), CC BY 3.0, via Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Pseudoliparis_swirei_in_Mariana_Trench_map.jpg", "checked": "modern colour depth map of the trench with the label Challenger Deep in the deepest blue part", "caption": "چلنجر دیپ"}
+     ]}
+    },
+    {
+     "text": "عمقش؟ نزدیک یازده هزار متر. یعنی تقریبا یازده کیلومتر آب!",
+     "say": "عُمقِش؟ نَزدیکِ یازده هِزار مِتر. یَعنی تَقریباً یازده کیلومِتر آب!",
+     "visual": {"type": "stat", "value": "۱۱ کیلومتر", "label": "عمق چلنجر دیپ"},
+     "sfx": "impact"
+    },
+    {
+     "text": "اورست حدود هشت هزار و هشتصد متره. پس اگه بندازیمش این تو، قله‌ش هنوز بیشتر از دو کیلومتر زیر آبه.",
+     "say": "اِوِرِست حُدودِ هَشت هِزار و هَشتصَد مِتره. پَس اگه بِندازیمِش این تو، قُلّه‌ش هَنوز بیشتَر از دو کیلومِتر زیرِ آبه.",
+     "visual": {"type": "compare", "left": "اورست: ۸۸۴۹ متر", "right": "چلنجر دیپ: حدود ۱۰۹۰۰ متر", "verdict": "right"}
+    },
+    {
+     "text": "ولی صبر کن؛ سخت‌ترین چیز اون پایین، تاریکی نیست. یه چیز نامرئیه!",
+     "say": "وَلی صَبر کُن؛ سَخت‌تَرین چیز اون پایین، تاریکی نیست. یه چیزِ نامَرئیه!",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "9080432", "url": "https://pixabay.com/get/g0abada85e92a6b2031f055d1dfe9d09752cfe111b0540c6e7159c190f3e99d4a16d4df5a6a421e929a6c416315e914595140f2d7ef947e4f90ac63dbc45c7864_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/student-confused-question-cartoon-9080432/", "checked": "cartoon boy holding his chin, puzzled, with a yellow question mark"},
+      {"provider": "pixabay", "id": "1698530", "url": "https://pixabay.com/get/gf150fea9890cab3d010807d4e2d40fbb2d847a4d0a67e39eff981095bf6e2fd1ee88c680f1f034bb6b9b1f2a1439e07fe30d9f34263ae70ef982a0922c280cc6_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/submarine-yellow-sea-ocean-nature-1698530/", "checked": "cartoon yellow submarine under water"}
+     ]},
+     "rehook": true,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "title": "یه فشار باورنکردنی",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "اون چیز نامرئی، فشار آبه. هر چی پایین‌تر بری، آب بیشتری روی سرت سنگینی می‌کنه.",
+     "say": "اون چیزِ نامَرئی، فِشارِ آبه. هَر چی پایین‌تَر بِری، آبِ بیشتَری رویِ سَرِت سَنگینی می‌کُنه.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "9757343", "url": "https://pixabay.com/get/ge091da19f1714cae2a61684dadf1808fa604ff91acf01d98ae24f0340df1534abd41fedf174d0ae677ddce65544ca2a69e2a3fd5cf5e951c52437db2caf0637a_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/manta-manta-rays-smelled-dive-9757343/", "checked": "diver deep under a huge mass of blue water with light far above"},
+      {"provider": "pixabay", "id": "10187602", "url": "https://pixabay.com/get/g6e30fd7b7ff9844c1d5ffd8dbd0d104092dcbbbbdf09055a2e3e4b5fd23956ed57d177e7107444188a9d42fe5d01c075f6521c90c210955654dea9e11e994022_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/illustrations/sperm-whale-ocean-marine-animal-10187602/", "checked": "whale heading down into darker water, light from the surface above"}
+     ]},
+     "sfx": "impact"
+    },
+    {
+     "text": "ته گودال ماریانا، فشار بیشتر از هزار برابر فشار هوای روی زمینه.",
+     "say": "تَهِ گودالِ ماریانا، فِشار بیشتَر از هِزار بَرابَرِ فِشارِ هَوایِ رویِ زَمینه.",
+     "visual": {"type": "stat", "value": "+۱۰۰۰ برابر", "label": "فشار ته گودال ماریانا"}
+    },
+    {
+     "text": "فکرشو بکن: روی هر سانتی‌متر مربع، یعنی تقریبا قد نوک انگشتت، بیشتر از یه تن وزن!",
+     "say": "فِکرِشو بُکُن: رویِ هَر سانتی‌مِترِ مُرَبَّع، یَعنی تَقریباً قَدِ نوکِ اَنگُشتِت، بیشتَر از یه تُن وَزن!",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "9725296", "url": "https://pixabay.com/get/gf0e79c9319ef2bc490be75368ca3dcc4854ac055862b881f8e6547de699d2d64ceec88a8826744a78fe2eb6164e79cb96ccd0cbfac3c80d39e0d7d5e633c5288_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/nature-animal-animal-wing-9725296/", "checked": "close-up of a fingertip with a small butterfly sitting on it"}
+     ], "labels": [{"text": "نوک انگشت", "x": 50, "y": 85}]}
+    },
+    {
+     "text": "یعنی انگار یه ماشین کوچیک روی نوک انگشتت پارک کرده باشه!",
+     "say": "یَعنی اِنگار یه ماشینِ کوچیک رویِ نوکِ اَنگُشتِت پارک کَرده باشه!",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "155267", "url": "https://pixabay.com/get/g07b8206a06ba0e6c51053286ebeabf927d1664bc460bdccfbd9619861049260cfa1ab71af02348d0873fd5ed194b418fb4d372c8ece5900fc8454a60317e1c9a_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/passenger-car-car-automobile-old-155267/", "checked": "cartoon drawing of a small light-blue rounded car, no logo"},
+      {"provider": "pixabay", "id": "9725296", "url": "https://pixabay.com/get/gf0e79c9319ef2bc490be75368ca3dcc4854ac055862b881f8e6547de699d2d64ceec88a8826744a78fe2eb6164e79cb96ccd0cbfac3c80d39e0d7d5e633c5288_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/nature-animal-animal-wing-9725296/", "checked": "fingertip close-up"}
+     ]},
+     "sfx": "pop"
+    },
+    {
+     "text": "دانشمندا یه آزمایش باحال دارن: لیوانای یونولیتی رو می‌بندن به دستگاهاشون و می‌فرستن پایین.",
+     "say": "دانِشمَندا یه آزمایشِ باحال دارَن: لیوانایِ یونولیتی رو می‌بَندَن به دَستگاهاشون و می‌فِرِستَن پایین.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "2777738", "url": "https://pixabay.com/get/g1a84ad0d8632c8169f8bee1033eab3ae6b2355827e76b8139b66e2fd41118beca09934a5e2ea34babed914654a9ae862269bee0e7dd36b41a1270ed7bded1ef6_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/rescue-vehicle-srv-submarine-water-2777738/", "checked": "a crane on a ship lowering a small submersible into the sea"},
+      {"provider": "wikimedia", "id": "Underwater Ice Station Zebra, 19 - Flickr - The Central Intelligence Agency.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Underwater_Ice_Station_Zebra%2C_19_-_Flickr_-_The_Central_Intelligence_Agency.jpg/1280px-Underwater_Ice_Station_Zebra%2C_19_-_Flickr_-_The_Central_Intelligence_Agency.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Underwater_Ice_Station_Zebra,_19_-_Flickr_-_The_Central_Intelligence_Agency.jpg", "checked": "two normal white foam cups next to several much smaller shrunken foam cups that went down on a deep-sea vehicle", "caption": "لیوان یونولیتی"}
+     ]}
+    },
+    {
+     "text": "وقتی برمی‌گردن، فشار هوای لای فوم رو بیرون کرده و لیوانا کلی کوچیک شدن!",
+     "say": "وَقتی بَرمی‌گَردَن، فِشار هَوایِ لایِ فوم رو بیرون کَرده و لیوانا کُلّی کوچیک شُدَن!",
+     "visual": {"type": "image", "images": [
+      {"provider": "wikimedia", "id": "Underwater Ice Station Zebra, 19 - Flickr - The Central Intelligence Agency.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Underwater_Ice_Station_Zebra%2C_19_-_Flickr_-_The_Central_Intelligence_Agency.jpg/1280px-Underwater_Ice_Station_Zebra%2C_19_-_Flickr_-_The_Central_Intelligence_Agency.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Underwater_Ice_Station_Zebra,_19_-_Flickr_-_The_Central_Intelligence_Agency.jpg", "checked": "big normal foam cups at the top left, small squeezed cups at the bottom: before and after the deep dive"}
+     ], "labels": [{"text": "قبل", "x": 25, "y": 15}, {"text": "بعد", "x": 40, "y": 75}]},
+     "sfx": "reveal"
+    },
+    {
+     "text": "حالا فکر کن یه آدم بخواد با یه زیردریایی بره اون پایین! کی جرئت داشت؟",
+     "say": "حالا فِکر کُن یه آدَم بِخواد با یه زیردَریایی بِره اون پایین! کی جُرئَت داشت؟",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Bathyscaphe Trieste thumbnail.png", "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Bathyscaphe_Trieste_thumbnail.png", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste_thumbnail.png", "checked": "cut-out photo of the striped Trieste with its ball-shaped cabin underneath, on white"},
+      {"provider": "pixabay", "id": "9080432", "url": "https://pixabay.com/get/g0abada85e92a6b2031f055d1dfe9d09752cfe111b0540c6e7159c190f3e99d4a16d4df5a6a421e929a6c416315e914595140f2d7ef947e4f90ac63dbc45c7864_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/student-confused-question-cartoon-9080432/", "checked": "cartoon boy wondering, with a question mark"}
+     ]},
+     "rehook": true
+    }
+   ]
+  },
+  {
+   "title": "سفر بزرگ تریسته",
+   "layer": "story",
+   "beats": [
+    {
+     "text": "سال هزار و نهصد و شصت. یه زیردریایی عجیب به اسم تریسته وسط اقیانوس آرام آماده‌ی شیرجه‌ست.",
+     "say": "سالِ هِزار و نُهصَد و شَصت. یه زیردَریاییِ عَجیب به اسمِ تِریِسته وَسَطِ اُقیانوسِ آرام آماده‌یِ شیرجه‌ست.",
+     "visual": {"type": "image", "images": [
+      {"provider": "wikimedia", "id": "Bathyscaphe Trieste with USS Lewis (DE-535) over the Marianas Trench, 23 January 1960 (NH 96797).jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Bathyscaphe_Trieste_with_USS_Lewis_%28DE-535%29_over_the_Marianas_Trench%2C_23_January_1960_%28NH_96797%29.jpg/1280px-Bathyscaphe_Trieste_with_USS_Lewis_%28DE-535%29_over_the_Marianas_Trench%2C_23_January_1960_%28NH_96797%29.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste_with_USS_Lewis_(DE-535)_over_the_Marianas_Trench,_23_January_1960_(NH_96797).jpg", "checked": "Trieste floating low in the waves over the Mariana Trench on 23 January 1960, a navy ship behind"}
+     ]},
+     "sfx": "whoosh"
+    },
+    {
+     "text": "بیشترش یه مخزن بزرگ پر از بنزین بود، چون بنزین از آب سبک‌تره و کمکش می‌کرد شناور بمونه.",
+     "say": "بیشتَرِش یه مَخزَنِ بُزُرگِ پُر از بِنزین بود، چون بِنزین از آب سَبُک‌تَره و کُمَکِش می‌کَرد شِناوَر بِمونه.",
+     "visual": {"type": "image", "images": [
+      {"provider": "wikimedia", "id": "Trieste nh96807.svg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Trieste_nh96807.svg/1280px-Trieste_nh96807.svg.png", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Trieste_nh96807.svg", "checked": "cut-away drawing of Trieste: big gasoline tanks along the hull, entrance tunnel in the middle, round observation gondola underneath"}
+     ], "labels": [{"text": "بنزین", "x": 30, "y": 25}]}
+    },
+    {
+     "text": "دو نفر توی یه کره‌ی فلزی کوچیک زیرش نشسته بودن: ژاک پیکار و دان والش.",
+     "say": "دو نَفَر تویِ یه کُره‌یِ فِلِزّیِ کوچیک زیرِش نِشَسته بودَن: ژاک پیکار و دان والش.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Bathyscaphe Trieste sphere.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Bathyscaphe_Trieste_sphere.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste_sphere.jpg", "checked": "close-up of Trieste's round metal crew sphere with a small window, hanging under the hull", "caption": "کره‌ی فلزی"},
+      {"provider": "wikimedia", "id": "Bathyscaphe Trieste hoisted.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Bathyscaphe_Trieste_hoisted.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste_hoisted.jpg", "checked": "Trieste lifted by a floating crane, the crew ball visible under the long hull"}
+     ]}
+    },
+    {
+     "text": "تقریبا پنج ساعت طول کشید تا برن پایین؛ تو تاریکی مطلق.",
+     "say": "تَقریباً پَنج ساعَت طول کِشید تا بِرَن پایین؛ تو تاریکیِ مُطلَق.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "9757343", "url": "https://pixabay.com/get/ge091da19f1714cae2a61684dadf1808fa604ff91acf01d98ae24f0340df1534abd41fedf174d0ae677ddce65544ca2a69e2a3fd5cf5e951c52437db2caf0637a_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/manta-manta-rays-smelled-dive-9757343/", "checked": "water turning almost black toward the bottom of the frame"},
+      {"provider": "pixabay", "id": "1299982", "url": "https://pixabay.com/get/gdfa5f506119eb796e5c56b592c743cc7f454e05ceadde5f2335c342ea77b3d9e006f837669d299ebbb7fd991ebbc1283a35f9aa89ab655a3a8a34ec1e2e654d2_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/alphabet-word-images-amarillo-blue-1299982/", "checked": "cartoon submarine on a black background", "caption": "۵ ساعت"}
+     ]}
+    },
+    {
+     "text": "یهو، حدود نه هزار متری، یه صدای ترق بلند پیچید تو کره! همون صدایی که اول ویدیو گفتم.",
+     "say": "یِهو، حُدودِ نُه هِزار مِتری، یه صِدایِ تَرَقِ بُلَند پیچید تو کُره! هَمون صِدایی که اَوَّلِ ویدیو گُفتَم.",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "1497232", "url": "https://pixabay.com/get/g6e5b6d11221a753873d6e13cce9c3d49f128891dd3e82788ebd00a2860ee868987c7b0eac1e567584f2833a1ad4c0e26401fcdcda00bc866331ed3c89d555ade_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/glass-pane-glass-broken-splintered-1497232/", "checked": "glass pane with sharp cracks radiating from one point"}
+     ]},
+     "rehook": true,
+     "sfx": "impact"
+    },
+    {
+     "text": "بعدا فهمیدن یکی از شیشه‌های بیرونی ترک برداشته؛ شیشه‌ی یه تونل ورودی که پر از آب بود، نه خود کره.",
+     "say": "بَعداً فَهمیدَن یکی از شیشه‌هایِ بیرونی تَرَک بَرداشته؛ شیشه‌یِ یه تونِلِ وُرودی که پُر از آب بود، نه خودِ کُره.",
+     "visual": {"type": "image", "images": [
+      {"provider": "wikimedia", "id": "Trieste nh96807.svg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Trieste_nh96807.svg/1280px-Trieste_nh96807.svg.png", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Trieste_nh96807.svg", "checked": "drawing of Trieste showing the vertical entrance tunnel leading down to the crew gondola"}
+     ], "labels": [{"text": "تونل ورودی", "x": 48, "y": 40}]}
+    },
+    {
+     "text": "کابینشون سالم موند و تصمیم گرفتن ادامه بدن!",
+     "say": "کابینِشون سالِم موند و تَصمیم گِرِفتَن اِدامه بِدَن!",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Bathyscaphe Trieste sphere.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Bathyscaphe_Trieste_sphere.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste_sphere.jpg", "checked": "the intact round crew sphere of Trieste"},
+      {"provider": "wikimedia", "id": "Bathyscaphe Trieste thumbnail.png", "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Bathyscaphe_Trieste_thumbnail.png", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste_thumbnail.png", "checked": "the whole Trieste bathyscaphe on white"}
+     ]}
+    },
+    {
+     "text": "بالاخره تریسته آروم نشست ته چلنجر دیپ. اولین آدمایی که به عمیق‌ترین جای زمین رسیدن!",
+     "say": "بالاخَره تِریِسته آروم نِشَست تَهِ چَلِنجِر دیپ. اَوَّلین آدَمایی که به عَمیق‌تَرین جایِ زَمین رِسیدَن!",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Pseudoliparis swirei in Mariana Trench map.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Pseudoliparis_swirei_in_Mariana_Trench_map.jpg/1280px-Pseudoliparis_swirei_in_Mariana_Trench_map.jpg", "license": "CC BY 3.0", "credit": "Gerringer et al. (2017), CC BY 3.0, via Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Pseudoliparis_swirei_in_Mariana_Trench_map.jpg", "checked": "depth map with Challenger Deep marked in the deepest blue", "caption": "چلنجر دیپ"},
+      {"provider": "wikimedia", "id": "Bathyscaphe Trieste.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Bathyscaphe_Trieste.jpg/1280px-Bathyscaphe_Trieste.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste.jpg", "checked": "the Trieste bathyscaphe", "caption": "تریسته"}
+     ]},
+     "sfx": "reveal"
+    },
+    {
+     "text": "فقط بیست دقیقه اون پایین موندن و دوباره برگشتن بالا.",
+     "say": "فَقَط بیست دَقیقه اون پایین موندَن و دوباره بَرگَشتَن بالا.",
+     "visual": {"type": "image", "images": [
+      {"provider": "wikimedia", "id": "Bathyscaphe Trieste hoisted.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Bathyscaphe_Trieste_hoisted.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste_hoisted.jpg", "checked": "Trieste being lifted out of the water by a crane"}
+     ], "labels": [{"text": "۲۰ دقیقه", "x": 70, "y": 20}]}
+    },
+    {
+     "text": "پنجاه و دو سال بعد، جیمز کامرون، یه کارگردان معروف سینما، تنهایی رفت همون پایین و حدود سه ساعت گشت زد.",
+     "say": "پَنجاه و دو سال بَعد، جِیمز کامِرون، یه کارگَردانِ مَعروفِ سینِما، تَنهایی رَفت هَمون پایین و حُدودِ سه ساعَت گَشت زَد.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "2777738", "url": "https://pixabay.com/get/g1a84ad0d8632c8169f8bee1033eab3ae6b2355827e76b8139b66e2fd41118beca09934a5e2ea34babed914654a9ae862269bee0e7dd36b41a1270ed7bded1ef6_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/rescue-vehicle-srv-submarine-water-2777738/", "checked": "a modern small submersible lowered from a ship into the sea"},
+      {"provider": "pixabay", "id": "1698530", "url": "https://pixabay.com/get/gf150fea9890cab3d010807d4e2d40fbb2d847a4d0a67e39eff981095bf6e2fd1ee88c680f1f034bb6b9b1f2a1439e07fe30d9f34263ae70ef982a0922c280cc6_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/submarine-yellow-sea-ocean-nature-1698530/", "checked": "cartoon one-person yellow submarine", "caption": "تنهایی!"}
+     ]}
+    },
+    {
+     "text": "و می‌دونی اون پایین چی دیدن؟ موجودات زنده!",
+     "say": "و می‌دونی اون پایین چی دیدَن؟ موجوداتِ زِنده!",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Unidentified amphipod - journal.pone.0053590.g003-k.png", "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Unidentified_amphipod_-_journal.pone.0053590.g003-k.png", "license": "CC BY 2.5", "credit": "Bienhold C, Pop Ristova P, Wenzhöfer F, Dittmar T, Boetius A, CC BY 2.5, via Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Unidentified_amphipod_-_journal.pone.0053590.g003-k.png", "checked": "pale shrimp-like deep-sea amphipod on a black background"},
+      {"provider": "wikimedia", "id": "Pseudoliparis swirei.png", "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Pseudoliparis_swirei.png", "license": "CC BY 3.0", "credit": "Gerringer M. E., Linley T. D., Jamieson A. J., Goetze E., Drazen J. C., CC BY 3.0, via Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Pseudoliparis_swirei.png", "checked": "three panels of the pale pinkish Mariana snailfish: swimming, gathered at a bait camera, and a specimen"}
+     ]},
+     "rehook": true
+    }
+   ]
+  },
+  {
+   "title": "کی اون پایین زندگی می‌کنه؟",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "آره، با اون همه فشار و تاریکی و سرما، باز هم زندگی هست!",
+     "say": "آره، با اون هَمه فِشار و تاریکی و سَرما، باز هَم زِندِگی هَست!",
+     "visual": {"type": "image", "images": [
+      {"provider": "wikimedia", "id": "XenophyophoreNOAA.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/XenophyophoreNOAA.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:XenophyophoreNOAA.jpg", "checked": "a pale frilly lump of life sitting on dark rocky deep-sea floor (NOAA photo)"}
+     ]},
+     "sfx": "whoosh"
+    },
+    {
+     "text": "تو همین گودال، یه ماهی صورتی و نرم به اسم ماهی حلزونی ماریانا رو حدود هشت هزار متری دیدن.",
+     "say": "تو هَمین گودال، یه ماهیِ صورَتی و نَرم به اسمِ ماهیِ حَلَزونیِ ماریانا رو حُدودِ هَشت هِزار مِتری دیدَن.",
+     "visual": {"type": "image", "images": [
+      {"provider": "wikimedia", "id": "Pseudoliparis swirei.png", "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Pseudoliparis_swirei.png", "license": "CC BY 3.0", "credit": "Gerringer M. E., Linley T. D., Jamieson A. J., Goetze E., Drazen J. C., CC BY 3.0, via Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Pseudoliparis_swirei.png", "checked": "the Mariana snailfish: a soft pale pink tadpole-shaped fish, filmed in the trench and shown as a specimen"}
+     ]}
+    },
+    {
+     "text": "دانشمندا فکر می‌کنن ماهیا نمی‌تونن خیلی پایین‌تر از حدود هشت هزار و چهارصد متر زندگی کنن.",
+     "say": "دانِشمَندا فِکر می‌کُنَن ماهیا نِمی‌تونَن خِیلی پایین‌تَر از حُدودِ هَشت هِزار و چَهارصَد مِتر زِندِگی کُنَن.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Pseudoliparis swirei.png", "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Pseudoliparis_swirei.png", "license": "CC BY 3.0", "credit": "Gerringer M. E., Linley T. D., Jamieson A. J., Goetze E., Drazen J. C., CC BY 3.0, via Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Pseudoliparis_swirei.png", "checked": "snailfish swimming near the deep sea floor"},
+      {"provider": "pixabay", "id": "10393839", "url": "https://pixabay.com/get/g53f3a67d89b45f63ed88c8829832a2440ff2202d4490c85a2a3a5044c55f0544b6de956ee85ded9e2ced836f7ab99b099e370417d1e4605a245982f963a8a0ab_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/sea-ocean-fish-diving-coral-reef-10393839/", "checked": "fish above, empty dark water below", "caption": "مرز ماهی‌ها"}
+     ]}
+    },
+    {
+     "text": "پس ته ته گودال، کیا هستن؟ یه سری موجود کوچیک شبیه میگو، به اسم آمفی‌پاد.",
+     "say": "پَس تَهِ تَهِ گودال، کیا هَستَن؟ یه سِری موجودِ کوچیکِ شَبیهِ میگو، به اسمِ آمفی‌پاد.",
+     "visual": {"type": "image", "images": [
+      {"provider": "wikimedia", "id": "Unidentified amphipod - journal.pone.0053590.g003-k.png", "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Unidentified_amphipod_-_journal.pone.0053590.g003-k.png", "license": "CC BY 2.5", "credit": "Bienhold C, Pop Ristova P, Wenzhöfer F, Dittmar T, Boetius A, CC BY 2.5, via Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Unidentified_amphipod_-_journal.pone.0053590.g003-k.png", "checked": "a see-through shrimp-like amphipod with many legs and antennae"}
+     ], "labels": [{"text": "آمفی‌پاد", "x": 60, "y": 20}]}
+    },
+    {
+     "text": "تو سفرای تحقیقاتی گروه کامرون، آمفی‌پادهایی پیدا کردن که تا حدود هفده سانتی‌متر بلند بودن؛ قد یه کف دست!",
+     "say": "تو سَفَرایِ تَحقیقاتیِ گُروهِ کامِرون، آمفی‌پادهایی پِیدا کَردَن که تا حُدودِ هِفده سانتی‌مِتر بُلَند بودَن؛ قَدِ یه کَفِ دَست!",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Unidentified amphipod - journal.pone.0053590.g003-i.png", "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Unidentified_amphipod_-_journal.pone.0053590.g003-i.png", "license": "CC BY 2.5", "credit": "Bienhold C, Pop Ristova P, Wenzhöfer F, Dittmar T, Boetius A, CC BY 2.5, via Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Unidentified_amphipod_-_journal.pone.0053590.g003-i.png", "checked": "a whitish amphipod with long antennae on black"},
+      {"provider": "pixabay", "id": "9725296", "url": "https://pixabay.com/get/gf0e79c9319ef2bc490be75368ca3dcc4854ac055862b881f8e6547de699d2d64ceec88a8826744a78fe2eb6164e79cb96ccd0cbfac3c80d39e0d7d5e633c5288_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/nature-animal-animal-wing-9725296/", "checked": "a hand's fingertip for size comparison", "caption": "قد کف دست!"}
+     ]},
+     "sfx": "pop"
+    },
+    {
+     "text": "یه موجود عجیب دیگه هم هست: تک‌سلولی‌های غول‌پیکری به اسم زنوفیوفور.",
+     "say": "یه موجودِ عَجیبِ دیگه هَم هَست: تَک‌سِلّولی‌هایِ غول‌پِیکَری به اسمِ زِنوفیوفور.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Xenophyophore.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Xenophyophore.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Xenophyophore.jpg", "checked": "a white wavy, frilly xenophyophore on the dark sea floor (Galapagos Rift)"},
+      {"provider": "wikimedia", "id": "XenophyophoreNOAA.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/XenophyophoreNOAA.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:XenophyophoreNOAA.jpg", "checked": "a large pale ruffled xenophyophore on dark rock"}
+     ]}
+    },
+    {
+     "text": "فقط یه سلولن، ولی بعضی‌هاشون از ده سانتی‌متر هم بزرگ‌ترن! تو گودال ماریانا تا بیشتر از ده هزار و ششصد متری پیداشون کردن.",
+     "say": "فَقَط یه سِلّولَن، وَلی بَعضی‌هاشون از دَه سانتی‌مِتر هَم بُزُرگ‌تَرَن! تو گودالِ ماریانا تا بیشتَر از دَه هِزار و شِشصَد مِتری پِیداشون کَردَن.",
+     "visual": {"type": "image", "images": [
+      {"provider": "wikimedia", "id": "Xenophyophore.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Xenophyophore.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Xenophyophore.jpg", "checked": "close view of a frilly white xenophyophore, a giant single cell"}
+     ], "labels": [{"text": "فقط یه سلول!", "x": 65, "y": 15}]}
+    },
+    {
+     "text": "حالا نوبت توئه! ببینم حواست بوده یا نه.",
+     "say": "حالا نوبَتِ توئه! بِبینَم حَواسِت بوده یا نه.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "9080432", "url": "https://pixabay.com/get/g0abada85e92a6b2031f055d1dfe9d09752cfe111b0540c6e7159c190f3e99d4a16d4df5a6a421e929a6c416315e914595140f2d7ef947e4f90ac63dbc45c7864_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/student-confused-question-cartoon-9080432/", "checked": "cartoon boy thinking with a question mark"},
+      {"provider": "pixabay", "id": "1199431", "url": "https://pixabay.com/get/g383e32c21649eac82cf3ab6d5a5933da5fb8a0d041f49564241fad0a47ab650e36fba079e6991a4ea73c1bebab3b3625a27cac4db3afb38e852adc0fa8a5250d_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/everest-nepal-himalaya-1199431/", "checked": "snowy white Everest massif under a blue sky"}
+     ]},
+     "rehook": true,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "title": "معمای عمق",
+   "layer": "game",
+   "beats": [
+    {
+     "text": "سؤال: اگه اورست رو بذاریم ته چلنجر دیپ، بالای قله‌ش تقریبا چقدر آب هست؟",
+     "say": "سُؤال: اگه اِوِرِست رو بِذاریم تَهِ چَلِنجِر دیپ، بالایِ قُلّه‌ش تَقریباً چِقَدر آب هَست؟",
+     "visual": {"type": "list", "items": ["الف: دویست متر", "ب: دو کیلومتر", "ج: پنج کیلومتر"]}
+    },
+    {
+     "text": "چند ثانیه فکر کن...",
+     "say": "چَند ثانیه فِکر کُن...",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "413", "url": "https://pixabay.com/get/g9b5e459afe77afbbb73305ecf43f9ecf20a298d9c58c03b00a8ec8149cf2a3f3f258f528215955585cec306aceaf17fd_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/mount-everest-himalaya-nepal-413/", "checked": "Everest peak against a blue sky"},
+      {"provider": "wikimedia", "id": "Mariana trench location.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Mariana_trench_location.jpg", "license": "CC BY 2.5", "credit": "Wikimedia Commons, CC BY 2.5, via Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Mariana_trench_location.jpg", "checked": "map with the Mariana Trench marked in the western Pacific"}
+     ]},
+     "sfx": "tick"
+    },
+    {
+     "text": "جواب: ب! حدود دو کیلومتر؛ یازده کیلومتر منهای نزدیک نه کیلومتر.",
+     "say": "جَواب: بِ! حُدودِ دو کیلومِتر؛ یازده کیلومِتر مَنهایِ نَزدیکِ نُه کیلومِتر.",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "5295184", "url": "https://pixabay.com/get/g4786bb1f5122a39f84d2e716100cae8040cf3508782b6041ea63d54a610ada85d1a0ad89237c382c2f0789a5279d26b398cc2b92278dbcb08763525c70ed6c0b_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/mount-everest-nepal-mountain-5295184/", "checked": "Everest summit pyramid above snowy ridges"}
+     ], "labels": [{"text": "+۲ کیلومتر آب", "x": 50, "y": 12}]},
+     "sfx": "reveal"
+    }
+   ]
+  },
+  {
+   "title": "سه نکته از ته اقیانوس",
+   "layer": "summary",
+   "beats": [
+    {
+     "text": "خب، سه تا نکته که امروز یاد گرفتیم:",
+     "say": "خُب، سه تا نُکته که اِمروز یاد گِرِفتیم:",
+     "visual": {"type": "list", "items": ["عمیق‌ترین جای زمین", "فشار هزار برابر", "زندگی در تاریکی"]}
+    },
+    {
+     "text": "یک: گودال ماریانا تو اقیانوس آرامه و عمیق‌ترین نقطه‌ش نزدیک یازده کیلومتر عمق داره.",
+     "say": "یِک: گودالِ ماریانا تو اُقیانوسِ آرامه و عَمیق‌تَرین نُقطه‌ش نَزدیکِ یازده کیلومِتر عُمق داره.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Mariana trench location.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Mariana_trench_location.jpg", "license": "CC BY 2.5", "credit": "Wikimedia Commons, CC BY 2.5, via Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Mariana_trench_location.jpg", "checked": "map locating the Mariana Trench"},
+      {"provider": "wikimedia", "id": "Geography 057 - Globe with its center the Pacific Ocean.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Geography_057_-_Globe_with_its_center_the_Pacific_Ocean.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Geography_057_-_Globe_with_its_center_the_Pacific_Ocean.jpg", "checked": "Pacific-centred globe"}
+     ]}
+    },
+    {
+     "text": "دو: اون پایین فشار بیشتر از هزار برابر سطح زمینه؛ اونقدر که لیوان یونولیتی رو کوچیک می‌کنه.",
+     "say": "دو: اون پایین فِشار بیشتَر از هِزار بَرابَرِ سَطحِ زَمینه؛ اونقَدر که لیوانِ یونولیتی رو کوچیک می‌کُنه.",
+     "visual": {"type": "image", "images": [
+      {"provider": "wikimedia", "id": "Underwater Ice Station Zebra, 19 - Flickr - The Central Intelligence Agency.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Underwater_Ice_Station_Zebra%2C_19_-_Flickr_-_The_Central_Intelligence_Agency.jpg/1280px-Underwater_Ice_Station_Zebra%2C_19_-_Flickr_-_The_Central_Intelligence_Agency.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Underwater_Ice_Station_Zebra,_19_-_Flickr_-_The_Central_Intelligence_Agency.jpg", "checked": "normal and shrunken foam cups side by side"}
+     ]}
+    },
+    {
+     "text": "سه: با این همه فشار و تاریکی، باز هم موجوداتی مثل آمفی‌پادها و زنوفیوفورها اونجا زندگی می‌کنن.",
+     "say": "سه: با این هَمه فِشار و تاریکی، باز هَم موجوداتی مِثلِ آمفی‌پادها و زِنوفیوفورها اونجا زِندِگی می‌کُنَن.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Unidentified amphipod - journal.pone.0053590.g003-k.png", "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Unidentified_amphipod_-_journal.pone.0053590.g003-k.png", "license": "CC BY 2.5", "credit": "Bienhold C, Pop Ristova P, Wenzhöfer F, Dittmar T, Boetius A, CC BY 2.5, via Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Unidentified_amphipod_-_journal.pone.0053590.g003-k.png", "checked": "shrimp-like amphipod"},
+      {"provider": "wikimedia", "id": "XenophyophoreNOAA.jpg", "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/XenophyophoreNOAA.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:XenophyophoreNOAA.jpg", "checked": "frilly xenophyophore on the deep sea floor"}
+     ]}
+    }
+   ]
+  },
+  {
+   "title": "نوبت توئه!",
+   "layer": "cta",
+   "beats": [
+    {
+     "text": "اپ کومندی به‌زودی میاد؛ با کوروش، میا و ایمان کلی سفر عجیب دیگه هم می‌ریم.",
+     "say": "اَپ کومَندی به‌زودی میاد؛ با کوروش، میا و ایمان کُلّی سَفَرِ عَجیبِ دیگه هَم می‌ریم.",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "3171905", "url": "https://pixabay.com/get/g0f315e15104df488e2109d8eed95999536e848d2c20d5a30d5eb8f6addfea787cb26c357f140fa69a0fa84a3dcb91d0b44acae5636a10c5681ec2ff40f351963_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/kids-drawing-scribble-lines-girl-3171905/", "checked": "group of happy cartoon kids drawn like stickers"}
+     ]}
+    },
+    {
+     "text": "سابسکرایب کن و تو کامنتا بنویس: تو جرئت داشتی سوار تریسته بشی و بری ته گودال ماریانا؟",
+     "say": "سابسکرایب کُن و تو کامِنتا بِنِویس: تو جُرئَت داشتی سَوارِ تِریِسته بِشی و بِری تَهِ گودالِ ماریانا؟",
+     "visual": {"type": "collage", "images": [
+      {"provider": "wikimedia", "id": "Bathyscaphe Trieste with USS Lewis (DE-535) over the Marianas Trench, 23 January 1960 (NH 96797).jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Bathyscaphe_Trieste_with_USS_Lewis_%28DE-535%29_over_the_Marianas_Trench%2C_23_January_1960_%28NH_96797%29.jpg/1280px-Bathyscaphe_Trieste_with_USS_Lewis_%28DE-535%29_over_the_Marianas_Trench%2C_23_January_1960_%28NH_96797%29.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste_with_USS_Lewis_(DE-535)_over_the_Marianas_Trench,_23_January_1960_(NH_96797).jpg", "checked": "Trieste at sea over the Mariana Trench"},
+      {"provider": "pixabay", "id": "1698530", "url": "https://pixabay.com/get/gf150fea9890cab3d010807d4e2d40fbb2d847a4d0a67e39eff981095bf6e2fd1ee88c680f1f034bb6b9b1f2a1439e07fe30d9f34263ae70ef982a0922c280cc6_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/submarine-yellow-sea-ocean-nature-1698530/", "checked": "cartoon yellow submarine"}
+     ]},
+     "sfx": "pop"
+    }
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 8.2, "notes": [
+  "Facts re-checked: Pacific larger than all land combined and roughly a third of Earth's surface, hedged with «تقریبا» (NOAA >30%, Britannica 165 million km²); Challenger Deep ~10,900-10,935 m, Everest 8,849 m, so ~2 km of water above the peak; named after British survey ships Challenger; sunlight rarely significant below 200 m and none below 1,000 m (NOAA); sperm whales dive into the midnight zone (NOAA JetStream); pressure >1,000 atm (~1.1 t per cm²); foam cups shrink (NOAA Ocean Explorer); Trieste 23 Jan 1960, Walsh and Piccard, gasoline float, ~5 h descent, outer Plexiglas window of the flooded entrance tunnel cracked near 9,000 m with the cabin safe, 20 min on the bottom (ONR, IEEE Spectrum); Cameron 2012 solo, ~3 h on the bottom (NatGeo); Mariana snailfish seen at ~8,178 m and fish limit ~8,400 m, hedged (NHM); DEEPSEA CHALLENGE amphipods up to 17 cm, attributed to the expedition, not claimed for Challenger Deep (NatGeo); xenophyophores >10 cm, found to 10,641 m in the Mariana Trench (Scripps).",
+  "Round 1 fixes: «کشتی انگلیسی» say fixed to «اِنگِلیسی» and «شِشصَد» (validator: same words); «قد یه انگشتونه» claim for shrunken cups softened to «کلی کوچیک شدن»; 17 cm amphipods reattributed to the expedition's research trips; car pictures with brand badges replaced by a logo-free vector; 4th hashtag dropped (max 3).",
+  "Pronunciation read line by line: کِشتی vs کُشتی, کُره vs کَره, تَرَک/تَرَق vs تُرک, تُن vs تَن, عُمق, قُلّه, پُر, سَبُک, سَرِت, می‌رِه/بِره, کَرده/کَردَن, letter «بِ» in the quiz answer; names, numbers and ezafe marked; new names added to config/lexicon_fa.json.",
+  "Open loop (the loud crack on the 1960 dive) set in the first 10 s and paid off in the Trieste scene; rehooks at least every ~150 words. Tone is spoken Tehrani throughout; no bookish forms.",
+  "Soft: adventure frame (imaginary ocean elevator from a research ship -> darkness -> invisible enemy -> real Trieste dive -> life at the bottom). No photo of Cameron's sub, so a generic submersible + cartoon are used; amphipod photos are small shallow-water specimens with 1 mm scale bars (shown as 'a kind of amphipod'); xenophyophore photos are from other deep-sea sites."
+ ]}
+}

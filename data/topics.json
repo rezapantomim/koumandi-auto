@@ -73,5 +73,15 @@
   ],
   "status": "queued",
   "episode": "L-20261211-octopus-three-hearts"
+ },
+ {
+  "id": "T08",
+  "title": "گودال ماریانا: سفر به ته اقیانوس",
+  "brief": "How deep is the Mariana Trench (Challenger Deep, ~10.9 km; Everest would still have 2 km of water above it), how big is the Pacific, how crushing is the pressure (over 1,000 atmospheres, shrinking foam cups), what happened on the 1960 Trieste dive (the cracking window), and what lives at the bottom (snailfish, amphipods, xenophyophores)? Grows out of the Pacific/Mariana Short; kids love extreme records and real expeditions.",
+  "from_shorts": [
+   "TG-92"
+  ],
+  "status": "queued",
+  "episode": "L-20261212-mariana-trench"
  }
 ]
