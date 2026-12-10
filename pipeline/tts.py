@@ -360,7 +360,7 @@ def _gemini_all(says, seg, out_dir):
 
     for c, idx in enumerate(chunks):
         takes[c] = take(c, idx)
-    tol = float(gc.get('max_rate_ratio', 1.25))
+    tol = float(gc.get('max_rate_ratio', 1.18))
     for c, idx in enumerate(chunks):
         if len(chunks) < 3:
             break
