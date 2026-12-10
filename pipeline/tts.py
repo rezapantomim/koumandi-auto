@@ -294,7 +294,8 @@ def _line_cuts(g, gc, wav, ck, audio, lines, c):
                 print('line timing failed', m, str(e)[:120], file=sys.stderr)
     cuts = aligned_cuts(audio, starts, len(lines)) if starts else None
     if cuts is None:
-        print(f'chunk {c}: no usable line timing, cutting by pauses', file=sys.stderr)
+        got = f'{len(starts)} starts for {len(lines)} lines, first {starts[0]:.1f}s, last {starts[-1]:.1f}s of {len(audio) / SR:.1f}s' if starts else 'none'
+        print(f'chunk {c}: no usable line timing ({got}), cutting by pauses', file=sys.stderr)
         return guess
     if ck.exists():
         side.write_text(json.dumps(starts), encoding='utf-8')
