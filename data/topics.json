@@ -84,5 +84,15 @@
   ],
   "status": "queued",
   "episode": "L-20261212-mariana-trench"
+ },
+ {
+  "id": "T09",
+  "title": "اولین عکس دنیا: چطوری نور رو نگه داشتن؟",
+  "brief": "Who took the first photograph and how? From the camera obscura (Ibn al-Haytham) to Niépce's View from the Window at Le Gras (c. 1826-27, bitumen on pewter, hours or days of exposure), Daguerre's daguerreotype (1839, 'free to the world'), Cornelius's 1839 self-portrait, the word 'photography' (Herschel), cameras reaching Qajar Iran in 1842, and why Daguerre's busy Paris boulevard (1838) shows only one man. Grows out of the oldest-photo Short; kids take photos every day and never wonder how it started.",
+  "from_shorts": [
+   "TG-165"
+  ],
+  "status": "queued",
+  "episode": "L-20261214-first-photograph"
  }
 ]
