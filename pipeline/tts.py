@@ -305,21 +305,27 @@ def _line_cuts(g, gc, wav, ck, audio, lines, c):
 
 def _gemini_all(says, seg, out_dir):
     """Voice the episode in a few large Gemini requests (free tier: ~10 requests/day per model), let Gemini listen back to
-    each chunk, re-voice a chunk with a mispronounced word (max `retries`), still wrong -> the episode fails. Returns the
-    per-beat audio arrays (cut at pauses)."""
+    each chunk, re-voice a chunk with a mispronounced word (max `retries`), still wrong -> the episode fails. A chunk that
+    is much slower than the others (the voice read extra speech, e.g. the English directions) is voiced again. Returns the
+    per-beat audio arrays (cut at the line starts)."""
     from . import gemini_tts as g
     gc = CFG['voice']['gemini']
-    arrays = [None] * len(says); report = []
-    for c, idx in enumerate(_chunks(says, int(gc.get('chunk_words', 260)))):
+    chunks = list(_chunks(says, int(gc.get('chunk_words', 260))))
+    report, takes = [], {}
+
+    def take(c, idx, use_cache=True):
         text = '\n'.join(says[i] for i in idx)
         wav = seg / f'chunk_{c:02d}.wav'
-        best = None
         sig = '|'.join([gc.get('voice', ''), gc.get('style', ''), text])
         ck = TTS_CACHE / (hashlib.sha1(sig.encode('utf-8')).hexdigest() + '.wav')
-        cached = ck.exists()                               # a take that already passed the check: no TTS/check quota
-        if cached:
+        if not use_cache:
+            for f in (ck, ck.with_suffix('.starts.json'), wav):
+                f.unlink(missing_ok=True)
+        if ck.exists():                                    # a take that already passed the check: no TTS/check quota
             shutil.copyfile(ck, wav); print(f'chunk {c}: approved take from cache', file=sys.stderr)
-        for rnd in ([] if cached else range(int(gc.get('retries', 1)) + 1)):
+            return wav, ck, []
+        best = None
+        for rnd in range(int(gc.get('retries', 1)) + 1):
             if rnd or not wav.exists():
                 g.speak(text, wav)
             res = None
@@ -343,15 +349,40 @@ def _gemini_all(says, seg, out_dir):
                 best = (len(issues), issues); shutil.copyfile(wav, wav.with_suffix('.best.wav'))
             if not issues:
                 break
-            if rnd == int(gc.get('retries', 1)):
-                report += best[1]
-                shutil.copyfile(wav.with_suffix('.best.wav'), wav)
-        if not cached and best and best[0] == 0:
-            TTS_CACHE.mkdir(parents=True, exist_ok=True); shutil.copyfile(wav, ck)
+        if best[0]:
+            shutil.copyfile(wav.with_suffix('.best.wav'), wav)
+        return wav, ck, best[1]
+
+    def rate(c):                                           # seconds of speech per letter
+        audio, _ = _load(takes[c][0])
+        letters = sum(len(says[i].replace(' ', '')) for i in chunks[c])
+        return len(_trim(audio)) / SR / max(1, letters)
+
+    for c, idx in enumerate(chunks):
+        takes[c] = take(c, idx)
+    tol = float(gc.get('max_rate_ratio', 1.25))
+    for c, idx in enumerate(chunks):
+        if len(chunks) < 3:
+            break
+        others = [rate(k) for k in range(len(chunks)) if k != c]
+        r, med = rate(c), float(np.median(others))
+        print(f'chunk {c}: {r * 1000:.0f} ms/letter (others {med * 1000:.0f})', file=sys.stderr)
+        if r > tol * med:
+            print(f'chunk {c} is {r / med:.2f}x slower than the rest: extra speech? voicing it again', file=sys.stderr)
+            takes[c] = take(c, idx, use_cache=False)
+            if rate(c) > tol * med:
+                report.append({'word': f'chunk {c}', 'heard': 'extra speech / far too long', 'note': f'{rate(c) / med:.2f}x the normal length'})
+    arrays = [None] * len(says)
+    for c, idx in enumerate(chunks):
+        wav, ck, issues = takes[c]
+        report += issues
+        if not issues and not any(x.get('word') == f'chunk {c}' for x in report):
+            TTS_CACHE.mkdir(parents=True, exist_ok=True)
+            if not ck.exists():
+                shutil.copyfile(wav, ck)
         audio, _ = _load(wav)
         lines = [says[i] for i in idx]
-        cuts = _line_cuts(g, gc, wav, ck, audio, lines, c)
-        for i, part in zip(idx, cut_beats(audio, cuts)):
+        for i, part in zip(idx, cut_beats(audio, _line_cuts(g, gc, wav, ck, audio, lines, c))):
             arrays[i] = part
     if report:
         raise RuntimeError('pronunciation still wrong after retries: ' + json.dumps(report, ensure_ascii=False)[:600])

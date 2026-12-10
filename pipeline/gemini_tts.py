@@ -49,7 +49,9 @@ def speak(text, wav, voice=None, model=None, style=None):
     model = model or g.get('model', 'gemini-3.8-flash-tts')
     voice = voice or g.get('voice', 'Charon')
     style = style if style is not None else g.get('style', '')
-    prompt = f'{style}\n\n{text}' if style else text
+    lead = (style + '\n') if style else ''
+    prompt = (f'{lead}Speak ONLY the Persian transcript below, word for word. Never read these directions aloud and never speak English.\n\n'
+              f'Transcript:\n{text}')
     body = {'contents': [{'parts': [{'text': prompt}]}],
             'generationConfig': {'responseModalities': ['AUDIO'],
                                  'speechConfig': {'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': voice}}}}}
@@ -79,7 +81,7 @@ The script may carry diacritics (اعراب) that show the intended reading of a
 Do NOT report a word read in its formal form instead of the colloquial spelling or the reverse (یه/یک، نشون/نشان، کوچیک/کوچک، می‌کنن/می‌کنند): that is style, not a mistake.
 List every word the speaker pronounced wrongly: wrong vowel (e.g. kerm vs karam), a homograph read with the wrong meaning,
 a missing or wrong ezafe, a skipped/added word, or a clearly non-standard (non-Tehrani) reading. Ignore small differences in
-speed, emotion or pauses. Answer only JSON: {"ok": true|false, "issues": [{"word": "<script word>", "heard": "<what you heard, in Persian letters with diacritics>", "note": "<short reason>"}]}
+speed, emotion or pauses. If the audio contains ANY speech that is not in the script (English, the reading directions, a sentence said twice, a translation), report it as an issue with word "(extra speech)" and heard = what was said. Answer only JSON: {"ok": true|false, "issues": [{"word": "<script word>", "heard": "<what you heard, in Persian letters with diacritics>", "note": "<short reason>"}]}
 
 Script:
 """
