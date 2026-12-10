@@ -93,3 +93,21 @@ def check(wav, expected, model=None):
     j = _post(model, body)
     txt = j['candidates'][0]['content']['parts'][0]['text']
     return json.loads(txt)
+
+TIMES_PROMPT = """Listen to this Persian speech. It reads the numbered lines below, in order, one after another.
+For every line give the time in seconds (decimals, from the start of the audio) at which the speaker begins its FIRST word.
+Answer only JSON: {"starts": [<line 1 start>, <line 2 start>, ...]} with exactly one number per line.
+
+Lines:
+"""
+
+
+def line_starts(wav, lines, model=None):
+    """Ask the check model when each script line starts in the audio (used to cut a chunk into beats)."""
+    model = model or _cfg().get('check_model', 'gemini-3.8-flash')
+    data = base64.b64encode(pathlib.Path(wav).read_bytes()).decode()
+    numbered = '\n'.join(f'{i + 1}. {t}' for i, t in enumerate(lines))
+    body = {'contents': [{'parts': [{'inlineData': {'mimeType': 'audio/wav', 'data': data}}, {'text': TIMES_PROMPT + numbered}]}],
+            'generationConfig': {'responseMimeType': 'application/json', 'temperature': 0}}
+    j = _post(model, body)
+    return [float(x) for x in json.loads(j['candidates'][0]['content']['parts'][0]['text'])['starts']]

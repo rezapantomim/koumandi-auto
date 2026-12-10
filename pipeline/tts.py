@@ -187,12 +187,50 @@ def _trim(a):
     return a[max(0, nz[0] - int(0.04 * SR)): nz[-1] + int(0.08 * SR)] if len(nz) else a
 
 
-def split_at_pauses(audio, texts):
+def _pauses(audio):
+    """(mid seconds, length seconds) of every quiet stretch >= 0.12 s."""
+    hop = int(0.02 * SR)
+    rms = np.sqrt(np.convolve(audio ** 2, np.ones(hop) / hop, mode='same'))[::hop]
+    thr = max(0.012, np.percentile(rms, 20) * 2.5)
+    out, start = [], None
+    for k, q in enumerate(np.append(rms < thr, False)):
+        if q and start is None:
+            start = k
+        elif not q and start is not None:
+            if (k - start) * 0.02 >= 0.12:
+                out.append(((start + k) / 2 * 0.02, (k - start) * 0.02))
+            start = None
+    return out
+
+
+def aligned_cuts(audio, starts, n):
+    """Beat cuts from the model's line start times, each snapped to the nearest pause (+-0.7 s). None if implausible."""
+    total = len(audio) / SR
+    if not starts or len(starts) != n or starts[0] > 2.0 or any(b <= a for a, b in zip(starts, starts[1:])) or starts[-1] >= total:
+        return None
+    P = _pauses(audio); cuts = []
+    for s in starts[1:]:
+        near = [m for m, ln in P if abs(m - s) <= 0.7 and m < s + 0.3]
+        c = min(near, key=lambda m: abs(m - s)) if near else max(0.0, s - 0.08)
+        if cuts and c <= cuts[-1] + 0.3:
+            c = s
+        if cuts and c <= cuts[-1] + 0.3:
+            return None
+        cuts.append(c)
+    return cuts
+
+
+def cut_beats(audio, cuts):
+    bounds = [0.0] + list(cuts) + [len(audio) / SR]
+    return [_trim(audio[int(bounds[k] * SR): int(bounds[k + 1] * SR)]) for k in range(len(bounds) - 1)]
+
+
+def split_at_pauses(audio, texts, return_cuts=False):
     """Cut one chunk of speech into len(texts) beats: expected cut = character share of each beat, snapped to the best
     nearby pause (long pauses preferred). Returns a list of trimmed arrays."""
     n = len(texts)
     if n == 1:
-        return [_trim(audio)]
+        return [] if return_cuts else [_trim(audio)]
     hop = int(0.02 * SR)
     rms = np.sqrt(np.convolve(audio ** 2, np.ones(hop) / hop, mode='same'))[::hop]
     thr = max(0.012, np.percentile(rms, 20) * 2.5)
@@ -234,8 +272,35 @@ def split_at_pauses(audio, texts):
         for k in range(n - 2, 0, -1):
             idx.append(B[k][idx[-1]])
         cuts = [pos[j] for j in reversed(idx)]
-    bounds = [0.0] + list(cuts) + [total]
-    return [_trim(audio[int(bounds[k] * SR): int(bounds[k + 1] * SR)]) for k in range(n)]
+    return list(cuts) if return_cuts else cut_beats(audio, cuts)
+
+
+def _line_cuts(g, gc, wav, ck, audio, lines, c):
+    """Where to cut a chunk into beats: from the check model's line start times (cached next to the approved take),
+    falling back to the character-share/pause guess. The guess alone drifts when a chunk has uneven pauses."""
+    guess = split_at_pauses(audio, lines, return_cuts=True)
+    if len(lines) == 1:
+        return []
+    side = ck.with_suffix('.starts.json')
+    starts = None
+    if side.exists() and ck.exists() and side.stat().st_size:
+        try: starts = json.loads(side.read_text(encoding='utf-8'))
+        except Exception: starts = None
+    if starts is None:
+        for m in [gc.get('check_model')] + gc.get('check_fallback_models', []):
+            try:
+                starts = g.line_starts(wav, lines, model=m); break
+            except Exception as e:
+                print('line timing failed', m, str(e)[:120], file=sys.stderr)
+    cuts = aligned_cuts(audio, starts, len(lines)) if starts else None
+    if cuts is None:
+        print(f'chunk {c}: no usable line timing, cutting by pauses', file=sys.stderr)
+        return guess
+    if ck.exists():
+        side.write_text(json.dumps(starts), encoding='utf-8')
+    off = max(abs(a - b) for a, b in zip(cuts, guess)) if len(guess) == len(cuts) else -1
+    print(f'chunk {c}: cut by line timing; largest difference vs pause guess {off:.1f}s', file=sys.stderr)
+    return cuts
 
 
 def _gemini_all(says, seg, out_dir):
@@ -284,7 +349,9 @@ def _gemini_all(says, seg, out_dir):
         if not cached and best and best[0] == 0:
             TTS_CACHE.mkdir(parents=True, exist_ok=True); shutil.copyfile(wav, ck)
         audio, _ = _load(wav)
-        for i, part in zip(idx, split_at_pauses(audio, [says[i] for i in idx])):
+        lines = [says[i] for i in idx]
+        cuts = _line_cuts(g, gc, wav, ck, audio, lines, c)
+        for i, part in zip(idx, cut_beats(audio, cuts)):
             arrays[i] = part
     if report:
         raise RuntimeError('pronunciation still wrong after retries: ' + json.dumps(report, ensure_ascii=False)[:600])
