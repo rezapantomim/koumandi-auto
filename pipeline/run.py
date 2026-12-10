@@ -185,6 +185,12 @@ def main():
         title = ep['upload']['title'] + (' #Shorts' if ep['kind'] == 'short' and '#shorts' not in ep['upload']['title'].lower() else '')
         vid = youtube.upload(yt, final, ep, title, desc, ep['upload']['tags'])
         thumb_ok = youtube.set_thumb(yt, vid, thumb) if thumb else None
+        if ep.get('replaces'):                           # a fixed re-upload: keep the broken one private (not deleted)
+            try:
+                ok = youtube.unschedule(yt, ep['replaces'])
+                report.append(f'🔒 {ep["replaces"]} (old version) {"made private, unscheduled" if ok else "not found"}')
+            except Exception as e:
+                report.append(f'⚠️ could not unschedule old video {ep["replaces"]}: {str(e)[:200]} -> make it private in Studio!')
         try:
             youtube.add_to_playlist(yt, vid, ep.get('playlist') or ep['kind'])
         except Exception as e:

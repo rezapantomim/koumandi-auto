@@ -101,7 +101,7 @@ def check(path):
         run = run + 1 if a['visual']['type'] == b['visual']['type'] and a['visual']['type'] != 'stock' else 1
         if run > 3:
             errs.append('more than 3 identical non-stock visuals in a row'); break
-    if ep['upload']['title'].strip().lower() in known_titles(p):
+    if ep['upload']['title'].strip().lower() in known_titles(p) and not ep.get('replaces'):   # a fixed re-upload keeps its title
         errs.append('title already used')
     if not ep['critic']['passed'] or ep['critic']['score'] < 7.5:
         errs.append(f'critic did not pass (score {ep["critic"]["score"]})')

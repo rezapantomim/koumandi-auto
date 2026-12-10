@@ -242,6 +242,10 @@
   "not_before": {
    "type": "string",
    "description": "optional UTC time before which the publisher must not build/upload this episode"
+  },
+  "replaces": {
+   "type": "string",
+   "description": "optional YouTube video id of a broken earlier upload of this episode: after this upload succeeds it is made private and unscheduled"
   }
  },
  "$defs": {

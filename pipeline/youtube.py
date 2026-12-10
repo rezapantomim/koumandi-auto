@@ -63,6 +63,17 @@ def _send(req, waits=(10, 30, 60, 120, 240, 300, 300)):
     return resp
 
 
+def unschedule(yt, vid):
+    """Make an earlier (broken) upload private and drop its scheduled publish time. Nothing is deleted."""
+    items = yt.videos().list(part='status', id=vid).execute(num_retries=3).get('items') or []
+    if not items:
+        return False
+    st = {k: v for k, v in items[0]['status'].items() if k in ('selfDeclaredMadeForKids', 'containsSyntheticMedia', 'embeddable', 'license', 'publicStatsViewable')}
+    st['privacyStatus'] = 'private'
+    yt.videos().update(part='status', body={'id': vid, 'status': st}).execute(num_retries=3)
+    return True
+
+
 def set_thumb(yt, vid, jpg):
     try:
         yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(jpg), mimetype='image/jpeg')).execute(num_retries=3); return True
