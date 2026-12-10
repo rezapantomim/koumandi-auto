@@ -42,7 +42,7 @@
     "width": 1920,
     "height": 1080,
     "fps": 30,
-    "min_seconds": 300,
+    "min_seconds": 270,
     "target_seconds": 420,
     "max_seconds": 540,
     "words_min": 650,
