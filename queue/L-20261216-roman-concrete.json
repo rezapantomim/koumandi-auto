@@ -1,0 +1,970 @@
+{
+ "id": "L-20261216-roman-concrete",
+ "kind": "long",
+ "topic_id": "T10",
+ "publish_at": "2026-12-16T15:30:00Z",
+ "playlist": "long",
+ "thumb_text": "راز بتن رومی",
+ "thumb_highlight": "راز",
+ "upload": {
+  "title": "گنبدی که ۱۹۰۰ ساله سرپاست: راز بتن رومی چی بود؟",
+  "description": "چرا گنبد پانتئون تو رم، بدون حتی یه میله‌ی آهن، نزدیک ۱۹۰۰ ساله سرپاست، ولی پیاده‌روی جلوی خونه‌ی ما زود ترک می‌خوره؟ با کوروش، میا و ایمان برو سراغ رازهای بتن رومی: خاکستر آتشفشان، سنگ پا بالای گنبد، اسکله‌هایی که تو دریا محکم‌تر شدن و تیکه‌های آهکی که ترک رو خودشون پر می‌کنن.\n\n{CHAPTERS}\n\nمنابع:\nWikipedia: Pantheon, Rome: https://en.wikipedia.org/wiki/Pantheon,_Rome\nWikipedia: Roman concrete: https://en.wikipedia.org/wiki/Roman_concrete\nMIT News (2023): Riddle solved: Why was Roman concrete so durable?: https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106\nUniversity of Utah (2017): Roman concrete and seawater: https://unews.utah.edu/articles/roman-concrete/\nPBS Building Big: Pantheon: https://www.pbs.org/wgbh/buildingbig/wonder/structure/pantheon.html\n\n#کومندی #دانستنی #تاریخ",
+  "tags": [
+   "کومندی",
+   "پانتئون",
+   "بتن رومی",
+   "راز بتن رومی",
+   "روم باستان",
+   "گنبد پانتئون",
+   "خاکستر آتشفشان",
+   "پوتزولانا",
+   "بتن خودترمیم",
+   "تاریخ مهندسی",
+   "دانستنی",
+   "بازی آموزشی",
+   "کوروش میا ایمان",
+   "Pantheon",
+   "Roman concrete",
+   "self-healing concrete",
+   "ancient Rome",
+   "koumandi"
+  ],
+  "hashtags": [
+   "#کومندی",
+   "#دانستنی",
+   "#تاریخ"
+  ],
+  "pinned_comment": "جواب معما رو درست حدس زدی؟ 🏛️ حالا بگو: اگه می‌تونستی یه چیزی بسازی که دو هزار سال بمونه، چی می‌ساختی؟ 👇"
+ },
+ "sources": [
+  {
+   "title": "Wikipedia: Pantheon, Rome (rebuilt under Hadrian c. 113-125 AD on Agrippa's earlier temple, inscription kept; largest unreinforced concrete dome; height = diameter 43.3 m; oculus; floor drains; dome thins from 6.4 m to 1.2-2.3 m; lighter aggregate higher up)",
+   "url": "https://en.wikipedia.org/wiki/Pantheon,_Rome"
+  },
+  {
+   "title": "Wikipedia: Roman concrete (lime + volcanic ash / pozzolana from Pozzuoli; graded aggregate in the Pantheon dome with pumice at the top; marine structures)",
+   "url": "https://en.wikipedia.org/wiki/Roman_concrete"
+  },
+  {
+   "title": "MIT News (Jan 2023): Riddle solved: Why was Roman concrete so durable? (lime clasts, hot mixing with quicklime, cracked samples healed within two weeks, control sample did not)",
+   "url": "https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106"
+  },
+  {
+   "title": "MIT Sustainability: Riddle solved (water test: cracks healed in two weeks, sample without quicklime never healed)",
+   "url": "https://sustainability.mit.edu/article/riddle-solved-why-was-roman-concrete-so-durable"
+  },
+  {
+   "title": "University of Utah (2017), M. Jackson: seawater percolating through Roman marine concrete grows Al-tobermorite and phillipsite crystals that reinforce it; modern concrete in seawater erodes; Pliny the Elder wrote it becomes a single stone mass, stronger every day",
+   "url": "https://unews.utah.edu/articles/roman-concrete/"
+  },
+  {
+   "title": "PBS Building Big: Pantheon (unreinforced concrete dome, coffers reduce weight, lighter aggregate higher up)",
+   "url": "https://www.pbs.org/wgbh/buildingbig/wonder/structure/pantheon.html"
+  }
+ ],
+ "from_shorts": [
+  "TG-193"
+ ],
+ "pronunciation_checked": [
+  "تَرَک (crack), not تُرک: تَرَک می‌خوره، تَرَک‌هایِ ریز، تَرَک رو پُر می‌کُنه، تَرَک‌خورده، تَرَکِش، تَرَک می‌ده",
+  "پُر (full/fill), not پَر: تَرَک رو پُر می‌کُنه / می‌کُنَن",
+  "مُرده (dead), not مَرده: آگْریپا ... مُرده بود",
+  "سَر (head): سَرِ جاشه، سَرشو بالا گِرِفت; سَردَرِ ساختِمون (portal), دَردسَر",
+  "گِرد (round), not گَرد: گُنبَدِ گِرد، سوراخِ گِرده",
+  "کَم (little): یه کَم شیب، کَم‌کَم، کَم می‌کُنَن",
+  "سِفت (hard), not سَفت; سِفید",
+  "سَبُک (light) vs سَبک (style): سَبُک‌تَر، سَنگِ سَبُکی، سَنگ‌هایِ سَبُک، گُنبَد سَبُکه",
+  "کُلُفتی (thickness); نازُک‌تَر; خُشکی (land), خُشکِش زَد; مَعروف‌تَرین; زِرَنگ; یِکپارچه",
+  "روش (on it) vs رَوِش avoided by rewording: نِوِشته‌یِ سَردَر; کارایی (efficiency) avoided: چیزایی; می‌بَره (carries) not می‌بُره",
+  "زَنگ (rust) / زَنگِ آهَن; دُشمَن; مُعَمّا",
+  "آهَکِ زِنده (quicklime) — زِنده not زَنده",
+  "قَدِّ (as tall as), not قَد/قِد misread; مُرَبَّعی; مُهَندِس; عُمر (life), not عَمر",
+  "حَل می‌شه (dissolves); چِکّه; شِلَخته; بَلَد; تَرفَند",
+  "names: پِلینیِ بُزُرگ، پانتِئون، رُم (Rome, not رَم)، مارکوس آگْریپا، اِمپراتور هادْریان، پوتْسوئولی، پوتْسولانا، ناپِل، اِم‌آی‌تی، کوروش، میا، ایمان، اَپِ کومَندی",
+  "numbers: هِزار و نُهصَد، صَد، هَشت مِتر، چِهِل و سه مِتر، چَهارده طَبَقه، شیش مِتر، یِکی دو مِتر، دو هِزار سال، دو هِزار و بیست و سه، دو هَفته",
+  "ezafe kasra marked: سَقفِ بُتُنی، میله‌یِ آهَن، گُنبَدِ بُتُنیِ دُنیا، پیاده‌رویِ جِلویِ خونه‌یِ ما، زَخمِ خودِش، سَفَرِ کومَندی، ساختِمونِ عَجیب، سازَنده‌یِ قَبلی، کَفِ ساختِمون، اِرتِفاعِ گُنبَد، اَندازه‌یِ پَهنا، خاکِ مَخصوص، خاکِستَرِ آتَشفِشان، شَهرِ پوتْسوئولی، چَسبِ سَنگی، سَنگِ پا، دیواره‌یِ گُنبَد، آبِ شورِ دَریا، دانِشگاهِ اِم‌آی‌تی، بُتُنِ اِمروزی"
+ ],
+ "scenes": [
+  {
+   "title": "گنبدی که پیر نمی‌شه",
+   "layer": "hook",
+   "beats": [
+    {
+     "text": "فکرشو بکن: یه سقف بتنی، بدون حتی یه دونه میله‌ی آهن، که نزدیک هزار و نهصد ساله سر جاشه!",
+     "say": "فِکرشو بُکُن: یه سَقفِ بُتُنی، بِدونِ حَتّی یه دونه میله‌یِ آهَن، که نَزدیکِ هِزار و نُهصَد ساله سَرِ جاشه!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "3389208",
+        "url": "https://pixabay.com/get/gcb9b2cbc7df9c56f85ec78959c29847cd33b0394967a2049a4b6dc558203a414a3554790bb89d4c3427d395501e7a4c5fcad0ce8849b7b769ed8d2076081cf26_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/pantheon-rome-italy-dome-3389208/",
+        "checked": "Pantheon dome from below: coffered concrete ceiling with the round open oculus showing blue sky"
+       }
+      ]
+     },
+     "sfx": "riser"
+    },
+    {
+     "text": "اسمش پانتئونه، تو شهر رم. هنوزم بزرگ‌ترین گنبد بتنی دنیاست که توش میله‌ی آهن نیست.",
+     "say": "اِسمِش پانتِئونه، تو شَهرِ رُم. هَنوزَم بُزُرگ‌تَرین گُنبَدِ بُتُنیِ دُنیاست که توش میله‌یِ آهَن نیست.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "4392174",
+        "url": "https://pixabay.com/get/gfbb40c77bce91f9d52e6af0b2c5b036ef05080d0ae68db61d04e62cc5d2f78472a664e072bbc8cdc422f4a449add25e73ec91e560afa93701a8884558bf5db2f_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/architecture-pillars-historical-4392174/",
+        "checked": "Pantheon front: portico with columns and the M AGRIPPA inscription",
+        "caption": "پانتئون، رم"
+       },
+       {
+        "provider": "pixabay",
+        "id": "597622",
+        "url": "https://pixabay.com/get/gf978b55de910e76f64cc61079b4153dfe743ecfe98c2d316e83d820180687edc95ef122b7b54f9eb8a704b8d98e8b3e997008c0db67358357121b9b85305cadd_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/pantheon-rome-rotonda-dome-597622/",
+        "checked": "Pantheon dome interior with bright light through the oculus",
+        "caption": "گنبد از داخل"
+       }
+      ]
+     }
+    },
+    {
+     "text": "حالا اینو ببین: پیاده‌روی جلوی خونه‌ی ما، بعد از چند سال ترک می‌خوره!",
+     "say": "حالا اینو بِبین: پیاده‌رویِ جِلویِ خونه‌یِ ما، بَعد اَز چَند سال تَرَک می‌خوره!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1850417",
+        "url": "https://pixabay.com/get/g2534afe352816d1adbbb6bf1b61128a5ba902e1e748d06e232c13c38193f07ac2b8ef8848deb14fadad7636116fcbcb6640e540f68ad67fd2f985e62934ef722_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/abstract-art-backdrop-background-1850417/",
+        "checked": "close-up of a concrete surface with a long dark crack"
+       },
+       {
+        "provider": "pixabay",
+        "id": "1874580",
+        "url": "https://pixabay.com/get/g896d2910849c7f47d4da134dd56bd65bd8fd202accc5ec4b8bb1eb90f458ccdda492f4049770a193cbf4657ca03f5e1880302069f807e2a1f96582b28323b858_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/texture-grunge-fracture-cracked-1874580/",
+        "checked": "old grey concrete surface full of small cracks"
+       }
+      ]
+     }
+    },
+    {
+     "text": "پس رومی‌ها چه رازی بلد بودن که ما یادمون رفته؟ آخر ویدیو یه آزمایش نشونت می‌دم که توش بتن، زخم خودشو خودش خوب می‌کنه!",
+     "say": "پَس رومی‌ها چه رازی بَلَد بودَن که ما یادِمون رَفته؟ آخَرِ ویدیو یه آزمایش نِشونِت می‌دَم که توش بُتُن، زَخمِ خودِشو خودِش خوب می‌کُنه!",
+     "visual": {
+      "type": "title",
+      "text": "راز بتن رومی",
+      "highlight": "راز"
+     },
+     "rehook": true,
+     "sfx": "reveal"
+    }
+   ]
+  },
+  {
+   "title": "سوراخی وسط سقف",
+   "layer": "story",
+   "beats": [
+    {
+     "text": "کوروش، میا و ایمان تو سفر کومندی رسیدن جلوی یه ساختمون عجیب: ستون‌های گنده، و پشتش یه گنبد گرد.",
+     "say": "کوروش، میا و ایمان تو سَفَرِ کومَندی رِسیدَن جِلویِ یه ساختِمونِ عَجیب: سُتون‌هایِ گُنده، و پُشتِش یه گُنبَدِ گِرد.",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "137089",
+       "url": "https://cdn.pixabay.com/video/2022/10/30/137089-766326074_small.mp4",
+       "checked": "Pantheon portico with its big columns and the round drum behind, tourists in the square in front"
+      },
+      "overlay": "پانتئون، رم"
+     },
+     "sfx": "whoosh"
+    },
+    {
+     "text": "ایمان نوشته‌ی سردر ساختمون رو خوند: «مارکوس آگریپا ساخت».",
+     "say": "ایمان نِوِشته‌یِ سَردَرِ ساختِمون رو خوند: «مارکوس آگْریپا ساخت».",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "3456741",
+        "url": "https://pixabay.com/get/g7445eedaa7c19512c7e1be3f695456a6033880160134315e2c5be76d0d55e520ef9dfd61edbd16670b523ed860500295af33e34ef9af0ba0c0e097264642ba77_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/pantheon-temple-antique-3456741/",
+        "checked": "close-up of the Pantheon pediment with the Latin inscription M AGRIPPA L F COS TERTIUM FECIT"
+       }
+      ]
+     }
+    },
+    {
+     "text": "ولی کوروش خندید: آگریپا بیشتر از صد سال قبل از ساخت این گنبد مرده بود! این ساختمون تو زمان امپراتور هادریان دوباره ساخته شد، و اونا اسم سازنده‌ی قبلی رو نگه داشتن.",
+     "say": "وَلی کوروش خَندید: آگْریپا بیشتَر اَز صَد سال قَبل اَز ساختِ این گُنبَد مُرده بود! این ساختِمون تو زَمانِ اِمپراتور هادْریان دوباره ساخته شُد، و اونا اِسمِ سازَنده‌یِ قَبلی رو نِگَه داشتَن.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "Busto de Adriano - Museo Arqueológico de Sevilla.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Busto_de_Adriano_-_Museo_Arqueol%C3%B3gico_de_Sevilla.jpg/1280px-Busto_de_Adriano_-_Museo_Arqueol%C3%B3gico_de_Sevilla.jpg",
+        "license": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Busto_de_Adriano_-_Museo_Arqueol%C3%B3gico_de_Sevilla.jpg",
+        "checked": "marble bust of the Roman emperor Hadrian, bearded, in profile",
+        "caption": "هادریان"
+       },
+       {
+        "provider": "pixabay",
+        "id": "7245470",
+        "url": "https://pixabay.com/get/gef3e7038072a788289391e4597e075b753abdf16819a8b456ec5fb7bcbb1ec962189b8e2b0ea92d336998b0d2cc0adada3dd6faa27a90bd8d2e0baa825aa15f2_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/rome-pantheon-italy-church-dome-7245470/",
+        "checked": "black-and-white photo of the whole Pantheon: portico and dome"
+       }
+      ]
+     },
+     "rehook": true
+    },
+    {
+     "text": "بعد رفتن تو. میا سرشو بالا گرفت و خشکش زد: وسط سقف یه سوراخ گرده، پهنای بیشتر از هشت متر!",
+     "say": "بَعد رَفتَن تو. میا سَرشو بالا گِرِفت و خُشکِش زَد: وَسَطِ سَقف یه سوراخِ گِرده، پَهنایِ بیشتَر اَز هَشت مِتر!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "750357",
+        "url": "https://pixabay.com/get/gd6bcf00076b0e57012af2d06b881395950f4c8a7abd2f607537449e576993d742ac14c8fb6b4d9c0bbf1814b08814ff4b2c2e6d76f897d63ca2cdaca364ee4d9_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/pantheon-monument-rome-750357/",
+        "checked": "Pantheon dome from inside with the oculus and a beam of sunlight coming in"
+       }
+      ]
+     }
+    },
+    {
+     "text": "این سوراخ تنها پنجره‌ی ساختمونه. تو روزای آفتابی، یه دایره‌ی نور مثل نورافکن، آروم‌آروم رو دیوارا راه می‌ره.",
+     "say": "این سوراخ تَنها پَنجره‌یِ ساختِمونه. تو روزایِ آفتابی، یه دایره‌یِ نور مِثلِ نورافکَن، آروم‌آروم رو دیوارا راه می‌ره.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "293074",
+        "url": "https://pixabay.com/get/g7a097a9b8efe337d56bb26ca070081cf651154dc94dff92e1f5ec99ac3fe3330181719c65eedfc76f8e19f0869a6d51e3ff38db8ae7b9cc4f2af4d77223f6d04_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/pantheon-rome-italy-architecture-293074/",
+        "checked": "a bright disc of sunlight from the oculus falling on the dark inner wall of the Pantheon"
+       }
+      ]
+     }
+    },
+    {
+     "text": "ایمان پرسید: «پس وقتی بارون بیاد چی؟» جوابش ساده‌ست: بارون میاد تو!",
+     "say": "ایمان پُرسید: «پَس وَقتی بارون بیاد چی؟» جَوابِش ساده‌ست: بارون میاد تو!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "4521773",
+        "url": "https://pixabay.com/get/g6c0fd7d5b12298a2f553d96acbfb0b4b52416ea51364f465b9b1d411d3292fabc7c1d3bf0ab60be334adc22f60364d4921d8279f30164d1dd6312609318b8e11_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/rain-puddle-flood-the-water-4521773/",
+        "checked": "heavy rain drops splashing on a wet surface",
+        "caption": "بارون"
+       },
+       {
+        "provider": "pixabay",
+        "id": "5010757",
+        "url": "https://pixabay.com/get/gcccf647d43702b1d3b614043f2bc40f33fc0e3b8fe57779d5e72e6755eeb77369eaa17d9bd50f74bf8625fa3f802368f3d10839bbf9e7545a86365e3741e9738_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/pantheon-rome-italy-black-and-white-5010757/",
+        "checked": "dark Pantheon dome with the bright round oculus open to the sky"
+       }
+      ]
+     }
+    },
+    {
+     "text": "ولی کف ساختمون یه کم شیب داره و سوراخ‌های ریزی داره که آبو می‌بره.",
+     "say": "وَلی کَفِ ساختِمون یه کَم شیب داره و سوراخ‌هایِ ریزی داره که آبو می‌بَره.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "0 Intérieur de Sancta Maria ad Martyres (Panthéon) - Rome.JPG",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/0_Int%C3%A9rieur_de_Sancta_Maria_ad_Martyres_%28Panth%C3%A9on%29_-_Rome.JPG/1280px-0_Int%C3%A9rieur_de_Sancta_Maria_ad_Martyres_%28Panth%C3%A9on%29_-_Rome.JPG",
+        "license": "CC BY 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:0_Int%C3%A9rieur_de_Sancta_Maria_ad_Martyres_(Panth%C3%A9on)_-_Rome.JPG",
+        "checked": "inside the Pantheon: the patterned marble floor with visitors, coffered dome above",
+        "credit": "Jean-Pol GRANDMONT, CC BY 3.0, via Wikimedia Commons"
+       }
+      ]
+     }
+    },
+    {
+     "text": "کوروش یه چیز جالب‌تر فهمید: ارتفاع گنبد از کف تا بالا، دقیقا اندازه‌ی پهناشه؛ حدود چهل و سه متر. قد یه ساختمون چهارده طبقه!",
+     "say": "کوروش یه چیزِ جالب‌تَر فَهمید: اِرتِفاعِ گُنبَد اَز کَف تا بالا، دَقیقاً اَندازه‌یِ پَهناشه؛ حُدودِ چِهِل و سه مِتر. قَدِّ یه ساختِمونِ چَهارده طَبَقه!",
+     "visual": {
+      "type": "stat",
+      "value": "۴۳ متر",
+      "label": "ارتفاع گنبد = پهنای گنبد"
+     },
+     "sfx": "pop"
+    },
+    {
+     "text": "حالا سؤال اصلی: یه همچین سقف سنگینی چرا تا حالا نیفتاده؟",
+     "say": "حالا سُؤالِ اَصلی: یه هَمچین سَقفِ سَنگینی چِرا تا حالا نَیُفتاده؟",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "3434225",
+        "url": "https://pixabay.com/get/g3b237d9392982863509a452f5323a834ef799ffe2e153ccce0c658381e7ffd6ddca55485bb4cce7831b5666897069fcbdaf647f31728832d0397f15a68222121_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/pantheon-rome-roof-rooftop-3434225/",
+        "checked": "the Pantheon dome seen from outside: its stepped rings and grey roof"
+       }
+      ]
+     },
+     "rehook": true
+    }
+   ]
+  },
+  {
+   "title": "دستور پخت رومی",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "راز اول تو دستور ساختشه. رومی‌ها آهک رو با یه خاک مخصوص قاطی می‌کردن: خاکستر آتشفشان!",
+     "say": "رازِ اَوَّل تو دَستورِ ساختِشه. رومی‌ها آهَک رو با یه خاکِ مَخصوص قاطی می‌کَردَن: خاکِستَرِ آتَشفِشان!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "7585006",
+        "url": "https://pixabay.com/get/gfb42bb153180020e385d5502240bcf138b8e8ff467430ff5d9d8869e279ce9fa091b8e3136f1b96e3d8876fc9738802f6fc35cb83513e51a0c5d8535a0588158_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/sea-nature-mountains-boat-water-7585006/",
+        "checked": "Mount Vesuvius volcano seen across the blue Bay of Naples",
+        "caption": "آتشفشان"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "Roman concrete.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Roman_concrete.jpg/1280px-Roman_concrete.jpg",
+        "license": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Roman_concrete.jpg",
+        "checked": "a lump of ancient Roman concrete: grey-beige mortar with stones and light patches",
+        "credit": "Tiia Monto, CC BY 4.0, via Wikimedia Commons",
+        "caption": "بتن رومی"
+       }
+      ]
+     }
+    },
+    {
+     "text": "معروف‌ترینش از اطراف شهر پوتسوئولی، نزدیک ناپل، می‌اومد. واسه همین بهش می‌گن پوتسولانا.",
+     "say": "مَعروف‌تَرینِش اَز اَطرافِ شَهرِ پوتْسوئولی، نَزدیکِ ناپِل، می‌اومَد. واسه هَمین بِهِش می‌گَن پوتْسولانا.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "6702554",
+        "url": "https://pixabay.com/get/gd2ae7a33d40ac11227b020ea7c125472152be7febddf1cab73cc24472f388eb0f9a9c2a88989d157fc9aa18e6bde171beac45dd63a1f4ed5cb9323c37ba983bb_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/italy-city-mount-vesuvius-volcano-6702554/",
+        "checked": "the Bay of Naples with houses in front and Vesuvius behind",
+        "caption": "خلیج ناپل"
+       },
+       {
+        "provider": "pixabay",
+        "id": "5337054",
+        "url": "https://pixabay.com/get/gc7802e11cdc3ae016394ce446bf2d7cb2b1fa8518befb05268ac09e9c4632e0a1236b03fc61480893fee8484382bb63acd75c4d1198334930f5d3b6876b5fdfb_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/napoli-golfo-naples-vesuvius-gulf-5337054/",
+        "checked": "Naples harbour and coast with Vesuvius in the distance"
+       }
+      ]
+     }
+    },
+    {
+     "text": "این خاکستر با آهک و آب واکنش می‌ده و یه چسب سنگی خیلی محکم می‌سازه.",
+     "say": "این خاکِستَر با آهَک و آب واکُنِش می‌دَه و یه چَسبِ سَنگیِ خِیلی مُحکَم می‌سازه.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "OpusCaementiciumViaAppiaAntica.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/OpusCaementiciumViaAppiaAntica.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:OpusCaementiciumViaAppiaAntica.jpg",
+        "checked": "the rough concrete core of an ancient Roman tomb on the Via Appia, stones held in hard mortar"
+       }
+      ]
+     }
+    },
+    {
+     "text": "راز دوم: هرچی بالاتر می‌ری، سنگ‌های توی بتن سبک‌تر می‌شن.",
+     "say": "رازِ دُوُّم: هَرچی بالاتَر می‌ری، سَنگ‌هایِ تویِ بُتُن سَبُک‌تَر می‌شَن.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "2530724",
+        "url": "https://pixabay.com/get/g6fc221e1573be5a05d97a061ed03faea4aa1abe9fe2ced5007b41c4a80b8a568ee3385b55b177de86ccf73e4a26d20ff538d69690b13cd3667b517a40a54c076_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/pantheon-rome-italy-2530724/",
+        "checked": "Pantheon from the side: the round concrete drum and the portico"
+       },
+       {
+        "provider": "pixabay",
+        "id": "7244820",
+        "url": "https://pixabay.com/get/gda409a539d94735b0a78dc3df1b65cc91d6558d1b178914a8fc74f2c370e655a5ed0d77c2e124fe4b25b4419534f8e5ff0003530a889206da9e0099da22bfe70_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/rome-pantheon-italy-church-dome-7244820/",
+        "checked": "black-and-white view up into the coffered dome and the oculus"
+       }
+      ]
+     }
+    },
+    {
+     "text": "پایین گنبد سنگ‌های سنگین گذاشتن، ولی نزدیک سوراخ بالا، سنگ پا! همون سنگ سبکی که شاید تو حموم دیده باشی.",
+     "say": "پایینِ گُنبَد سَنگ‌هایِ سَنگین گُذاشتَن، وَلی نَزدیکِ سوراخِ بالا، سَنگِ پا! هَمون سَنگِ سَبُکی که شاید تو حَموم دیده باشی.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "186302",
+        "url": "https://pixabay.com/get/gbd9cd6339b4b8436243ddf3778bc97677ae95575845be8f5f194c446f644990f6748a93978ce20c3ad06aabff8b36ea68173cd7f63161608ebd05a7d315b0d58_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/pumice-stone-pumice-structure-fund-186302/",
+        "checked": "a grey pumice stone full of tiny holes, with a rope",
+        "caption": "سنگ پا"
+       },
+       {
+        "provider": "pixabay",
+        "id": "3450588",
+        "url": "https://pixabay.com/get/gde0904f617e319ec268a8c4f85ad7e1e6a8f7cd08604d6093bee2aa97329557b3037c90d7d50b0428750c597bea56692ca680fafb6b126a8431262dea2653cb8_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/nature-stones-lava-stones-pumice-3450588/",
+        "checked": "a pile of porous volcanic stones",
+        "caption": "سنگ آتشفشانی"
+       }
+      ]
+     }
+    },
+    {
+     "text": "دیواره‌ی گنبد هم پایین بیشتر از شیش متر کلفتیه، ولی بالا خیلی نازک‌تر می‌شه؛ حدود یکی دو متر.",
+     "say": "دیواره‌یِ گُنبَد هَم پایین بیشتَر اَز شیش مِتر کُلُفتیه، وَلی بالا خِیلی نازُک‌تَر می‌شه؛ حُدودِ یِکی دو مِتر.",
+     "visual": {
+      "type": "compare",
+      "left": "پایین گنبد: بیش از ۶ متر",
+      "right": "بالای گنبد: حدود ۱ تا ۲ متر",
+      "verdict": "none"
+     }
+    },
+    {
+     "text": "اون خونه‌های مربعی سقف هم فقط واسه قشنگی نیستن؛ وزن گنبد رو کم می‌کنن.",
+     "say": "اون خونه‌هایِ مُرَبَّعیِ سَقف هَم فَقَط واسه قَشَنگی نیستَن؛ وَزنِ گُنبَد رو کَم می‌کُنَن.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "3540064",
+        "url": "https://pixabay.com/get/g131a63d60e501668bd40d5d49d7027ebc966ea07c2dcbbe19e0e61008c5b419f79dda4f16a5cd7b7f33b2e4ee12474b9b06dd579e1ee214d78e65c81dd6aaa1a_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/rome-architecture-italy-tourism-3540064/",
+        "checked": "black-and-white close view of the rows of square sunken panels (coffers) in the dome"
+       }
+      ],
+      "labels": [
+       {
+        "text": "خونه‌های توخالی",
+        "x": 30,
+        "y": 35
+       }
+      ]
+     }
+    },
+    {
+     "text": "خب، فهمیدیم گنبد سبکه. ولی صبر کن… عجیب‌ترین بتن رومی اصلا رو خشکی نیست، تو دریاست!",
+     "say": "خُب، فَهمیدیم گُنبَد سَبُکه. وَلی صَبر کُن… عَجیب‌تَرین بُتُنِ رومی اَصلاً رو خُشکی نیست، تو دَریاست!",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "306154",
+       "url": "https://cdn.pixabay.com/video/2025/09/24/306154_large.mp4",
+       "checked": "sea water washing over dark rocks on a shore"
+      }
+     },
+     "rehook": true,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "title": "بتنی که تو دریا قوی‌تر می‌شه",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "رومی‌ها با همین بتن، تو آب شور دریا اسکله و موج‌شکن می‌ساختن.",
+     "say": "رومی‌ها با هَمین بُتُن، تو آبِ شورِ دَریا اِسکِله و موج‌شِکَن می‌ساختَن.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1118474",
+        "url": "https://pixabay.com/get/g7116826b638f1a1e94fbe6d73f7e9c51d1446f7645695b313ea1e18716546348875d01c49bea0e862b1042c6410727b07ceb04a4893a4562eb5a3c0f41d0bd39_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/lighthouse-crashing-waves-tower-1118474/",
+        "checked": "big waves hitting a stone pier with a lighthouse"
+       },
+       {
+        "provider": "pixabay",
+        "id": "264778",
+        "url": "https://pixabay.com/get/gfe924c156e96c3a64119b3518d71935010743e974107b172b549bb4da576ca0ddbfc6822e97378f260cd08298680e8f3b06498cf30efc22583d8c76e56c397f8_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/sky-sea-breakwaters-rocks-boulders-264778/",
+        "checked": "dark sea waves rolling onto a stone breakwater"
+       }
+      ]
+     }
+    },
+    {
+     "text": "پلینی بزرگ، یه نویسنده‌ی رومی، حدود دو هزار سال پیش نوشته بود این بتن وقتی زیر موج‌های دریا می‌ره، یه سنگ یکپارچه می‌شه و هر روز محکم‌تر می‌شه.",
+     "say": "پِلینیِ بُزُرگ، یه نِویسَنده‌یِ رومی، حُدودِ دو هِزار سال پیش نِوِشته بود این بُتُن وَقتی زیرِ موج‌هایِ دَریا می‌ره، یه سَنگِ یِکپارچه می‌شه و هَر روز مُحکَم‌تَر می‌شه.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "8006539",
+        "url": "https://pixabay.com/get/gd29d6885b585f9cff3bd91dcadee159d22150e768ea4fee9deb45cb0e2ac42e4a8e481eeac8ebc0d1685e37d0c4ac3032f4383d7b5004fa29de627cab789f91a_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/sea-waves-spray-coast-beach-8006539/",
+        "checked": "waves splashing around a row of old posts standing in the sea"
+       }
+      ]
+     }
+    },
+    {
+     "text": "بتن امروزی تو آب شور کم‌کم خراب می‌شه. ولی بعضی از این اسکله‌های رومی، بعد دو هزار سال هنوز تو آبن.",
+     "say": "بُتُنِ اِمروزی تو آبِ شور کَم‌کَم خَراب می‌شه. وَلی بَعضی اَز این اِسکِله‌هایِ رومی، بَعدِ دو هِزار سال هَنوز تو آبَن.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "7018311",
+        "url": "https://pixabay.com/get/g0efefd727deabcf8c20860f71e21b3ed83e60e912eacb9b9fdcc8e430ffb69b8960fec39cefeba8eda9bbd30adf82fe0f0769ab46666065fb57423bdb88b29c6_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/storm-ocean-waves-storm-clouds-sea-7018311/",
+        "checked": "a huge wave crashing over a harbour wall"
+       },
+       {
+        "provider": "pixabay",
+        "id": "7345735",
+        "url": "https://pixabay.com/get/g7f0d4fe5997a607d173a6e4a2f5c1b2621c2b865ec5265ba213146166fb1a7eddded38c0163004e9dde921c4e943d68c4b31570958d4feec75def11b73aa1e99_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/to-stage-surf-breakwater-beach-7345735/",
+        "checked": "rows of old posts standing in the sea with waves around them"
+       }
+      ]
+     }
+    },
+    {
+     "text": "دانشمندا تیکه‌های این بتن رو زیر میکروسکوپ نگاه کردن و یه چیز باورنکردنی دیدن.",
+     "say": "دانِشمَندا تیکه‌هایِ این بُتُن رو زیرِ میکروسکوپ نِگاه کَردَن و یه چیزِ باوَرنَکَردَنی دیدَن.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "2141259",
+        "url": "https://pixabay.com/get/g66c98c79aae3a6c72d3d2d8d661a21bb264cf0c1e69c7c0d47dab1cd7e30908858b7a4c32e600d82e4da3f0ed69ca0361e5d688b5575bcde41e1fc98643258e0_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/scientist-drugstore-microscope-2141259/",
+        "checked": "a scientist in a white coat looking into a microscope"
+       }
+      ]
+     }
+    },
+    {
+     "text": "آب دریا از ترک‌های ریز رد شده بود و توشون بلورهای تازه ساخته بود! یعنی دریا خودش بتن رو محکم‌تر کرده بود.",
+     "say": "آبِ دَریا اَز تَرَک‌هایِ ریز رَد شُده بود و توشون بُلورهایِ تازه ساخته بود! یَعنی دَریا خودِش بُتُن رو مُحکَم‌تَر کَرده بود.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "Ancient Roman concrete vault.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Ancient_Roman_concrete_vault.jpg/1280px-Ancient_Roman_concrete_vault.jpg",
+        "license": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Ancient_Roman_concrete_vault.jpg",
+        "checked": "an ancient Roman concrete vault with deep octagonal panels",
+        "credit": "Michael Wilson from York, United Kingdom, CC BY 2.0, via Wikimedia Commons"
+       },
+       {
+        "provider": "pixabay",
+        "id": "4402809",
+        "url": "https://pixabay.com/get/g790fffe3471d51011e2a8ed73f483a50909f1f07bb1327481e6587b5484ffe7fcd7617618c81c29b8a6a8a37486f74238436756009392e345eef7c85534cd062_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/analysis-analyzing-beaker-4402809/",
+        "checked": "close-up of microscope objective lenses and gloved hands"
+       }
+      ]
+     }
+    },
+    {
+     "text": "حالا نوبت دانشمندای امروزه. یادته اول ویدیو گفتم بتن می‌تونه زخمشو خودش خوب کنه؟",
+     "say": "حالا نوبَتِ دانِشمَندایِ اِمروزه. یادِته اَوَّلِ ویدیو گُفتَم بُتُن می‌تونه زَخمِشو خودِش خوب کُنه؟",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "3184432",
+        "url": "https://pixabay.com/get/g920a78315f5d710d7e1bb1bc16c53eee69e1aa1aa7658a94c97ec248b83930cc24c32a9e46366b48f4d45f1869e1cf5cb498009c803dcb2db5de0c70097f9c5c_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/microscope-investigation-scientific-3184432/",
+        "checked": "a researcher in a lab coat working at a microscope"
+       }
+      ]
+     },
+     "rehook": true
+    }
+   ]
+  },
+  {
+   "title": "تکه‌های سفید مرموز",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "تو بتن رومی، همه‌جا تیکه‌های ریز سفید آهکی هست. سال‌ها فکر می‌کردن رومی‌ها شلخته بودن و مخلوط رو خوب هم نزدن!",
+     "say": "تو بُتُنِ رومی، هَمه‌جا تیکه‌هایِ ریزِ سِفیدِ آهَکی هَست. سال‌ها فِکر می‌کَردَن رومی‌ها شِلَخته بودَن و مَخلوط رو خوب هَم نَزَدَن!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "Roman concrete.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Roman_concrete.jpg/1280px-Roman_concrete.jpg",
+        "license": "CC BY 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Roman_concrete.jpg",
+        "checked": "a lump of ancient Roman concrete with stones and light-coloured bits in the mortar",
+        "credit": "Tiia Monto, CC BY 4.0, via Wikimedia Commons"
+       }
+      ]
+     }
+    },
+    {
+     "text": "ولی سال دو هزار و بیست و سه، پژوهشگرای دانشگاه ام‌آی‌تی گفتن این تیکه‌ها اشتباه نیستن؛ یه ترفندن!",
+     "say": "وَلی سالِ دو هِزار و بیست و سه، پِژوهِشگَرایِ دانِشگاهِ اِم‌آی‌تی گُفتَن این تیکه‌ها اِشتِباه نیستَن؛ یه تَرفَندَن!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "2821207",
+        "url": "https://pixabay.com/get/g2fa6e3b84e21989b7e266f4dcabd5a38ba66475e2d715dcc4c9d3b0c5fda71fbe95b931eab5251c222b5542d0e1264d585f29b1f7b58381337fa5459d337174d_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/laboratory-care-health-medical-2821207/",
+        "checked": "a scientist looking into a microscope in a lab"
+       },
+       {
+        "provider": "pixabay",
+        "id": "4904923",
+        "url": "https://pixabay.com/get/gfea271df98c58d940a7962c278721788fa609508e78494eb55b7ee4c77d5be4320bfe3893821146d5c68904e8361f337b2c6375a6248eb46f845659571631b2b_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/hospital-healthcare-medical-4904923/",
+        "checked": "a laboratory with researchers in white coats"
+       }
+      ]
+     }
+    },
+    {
+     "text": "رومی‌ها احتمالا آهک زنده و داغ رو مستقیم قاطی می‌کردن، و همین کار، این تیکه‌های سفید رو می‌ساخت.",
+     "say": "رومی‌ها اِحتِمالاً آهَکِ زِنده و داغ رو مُستَقیم قاطی می‌کَردَن، و هَمین کار، این تیکه‌هایِ سِفید رو می‌ساخت.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "2222450",
+        "url": "https://pixabay.com/get/g60413e4d5bb2138d51010efdf7962f70cf238d1d8004cf02af6bf12cf1a183b0029d3fda185a25535669210e06f19e6c9983f5cf3460c17fc5ed6e703a449e9e_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/concrete-pump-concrete-concrete-pour-2222450/",
+        "checked": "wet concrete mix pouring out of a chute"
+       }
+      ]
+     }
+    },
+    {
+     "text": "حالا اگه یه ترک بیفته و آب بره توش، آب به این تیکه‌ها می‌رسه…",
+     "say": "حالا اَگه یه تَرَک بیُفته و آب بِره توش، آب به این تیکه‌ها می‌رِسه…",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "4328753",
+        "url": "https://pixabay.com/get/g0b83ff2a50cff3a978d7df43bcdaf34568b90f3d8bac784536869f8a2dbb7ad5629c2a0fc45918db5881b57b6ac2d44033bedb80e5d829d010960dcf612df84c_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/rain-drop-water-wet-nature-window-4328753/",
+        "checked": "water drops and a small puddle on a grey surface"
+       }
+      ]
+     }
+    },
+    {
+     "text": "…آهک تو آب حل می‌شه، دوباره سفت می‌شه و ترک رو پر می‌کنه. درست مثل زخمی که خودش خوب می‌شه!",
+     "say": "…آهَک تو آب حَل می‌شه، دوباره سِفت می‌شه و تَرَک رو پُر می‌کُنه. دُرُست مِثلِ زَخمی که خودِش خوب می‌شه!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1850417",
+        "url": "https://pixabay.com/get/g2534afe352816d1adbbb6bf1b61128a5ba902e1e748d06e232c13c38193f07ac2b8ef8848deb14fadad7636116fcbcb6640e540f68ad67fd2f985e62934ef722_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/abstract-art-backdrop-background-1850417/",
+        "checked": "a crack running across a concrete surface",
+        "caption": "ترک"
+       },
+       {
+        "provider": "pixabay",
+        "id": "5072664",
+        "url": "https://pixabay.com/get/g6724a741db80a25f11ba9f277f1aa04f863309a6c45cfe56bfb7251b403e72431a49cdf858109e9f0b5d9981f3600b288d4e3ecf78abc2488c261ab8f6443a32_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/water-drops-autumn-puddle-5072664/",
+        "checked": "a water drop making ripples in a puddle",
+        "caption": "آب"
+       }
+      ]
+     }
+    },
+    {
+     "text": "تو آزمایش، یه تیکه بتن ترک‌خورده با این روش ساختن و آب از ترکش رد کردن. دو هفته بعد، ترک بسته شد و دیگه آب رد نمی‌شد! ولی نمونه‌ای که بدون آهک زنده ساخته بودن، همین‌طور چکه می‌کرد.",
+     "say": "تو آزمایش، یه تیکه بُتُنِ تَرَک‌خورده با این روش ساختَن و آب اَز تَرَکِش رَد کَردَن. دو هَفته بَعد، تَرَک بَسته شُد و دیگه آب رَد نِمی‌شُد! وَلی نِمونه‌ای که بِدونِ آهَکِ زِنده ساخته بودَن، هَمین‌طور چِکّه می‌کَرد.",
+     "visual": {
+      "type": "stat",
+      "value": "۲ هفته",
+      "label": "ترک خودش بسته شد"
+     },
+     "sfx": "reveal"
+    }
+   ]
+  },
+  {
+   "title": "معمای آهن",
+   "layer": "game",
+   "beats": [
+    {
+     "text": "حالا یه معما: خیلی از ساختمونای امروزی تو بتنشون میله‌ی آهن دارن. چرا همین آهن گاهی دشمنشون می‌شه؟ چند ثانیه فکر کن…",
+     "say": "حالا یه مُعَمّا: خِیلی اَز ساختِمونایِ اِمروزی تو بُتُنِشون میله‌یِ آهَن دارَن. چِرا هَمین آهَن گاهی دُشمَنِشون می‌شه؟ چَند ثانیه فِکر کُن…",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "3800716",
+        "url": "https://pixabay.com/get/gb5cd631e50ffb41ce25a5ccc4899848b7eeabea78d6ff1fa4306071869190c0685c1edb60d31b7e0cd7baa4c334f4f4bcf880746c8bffbbd102fc975415c6748_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/construction-site-structural-steel-3800716/",
+        "checked": "bent rusty steel reinforcing bars"
+       }
+      ]
+     },
+     "rehook": true,
+     "sfx": "tick"
+    },
+    {
+     "text": "جواب: آهن زنگ می‌زنه! زنگ آهن جای بیشتری می‌گیره و بتن دورشو از تو ترک می‌ده.",
+     "say": "جَواب: آهَن زَنگ می‌زَنه! زَنگِ آهَن جایِ بیشتَری می‌گیره و بُتُنِ دورِشو اَز تو تَرَک می‌ده.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "2832908",
+        "url": "https://pixabay.com/get/gc14981f35929b0b6e8550ab89cef6e896764e1c3e9be239d09d782f2bc841045beb52d4c08e647b7acc037dcb7fb9372dd837b1b6d55a3d99add668cf3a926e9_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/iron-railings-grid-mat-steel-mesh-2832908/",
+        "checked": "a grid of rusty orange steel bars",
+        "caption": "زنگ آهن"
+       },
+       {
+        "provider": "pixabay",
+        "id": "1874580",
+        "url": "https://pixabay.com/get/g896d2910849c7f47d4da134dd56bd65bd8fd202accc5ec4b8bb1eb90f458ccdda492f4049770a193cbf4657ca03f5e1880302069f807e2a1f96582b28323b858_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/texture-grunge-fracture-cracked-1874580/",
+        "checked": "grey concrete covered with cracks",
+        "caption": "ترک"
+       }
+      ]
+     }
+    },
+    {
+     "text": "پانتئون آهن نداره، پس این دردسر رو هم نداره. البته بتن امروزی خیلی محکم‌تره و باهاش چیزایی می‌شه ساخت که رومی‌ها خوابشم نمی‌دیدن.",
+     "say": "پانتِئون آهَن نَداره، پَس این دَردسَر رو هَم نَداره. اَلبَته بُتُنِ اِمروزی خِیلی مُحکَم‌تَره و باهاش چیزایی می‌شه ساخت که رومی‌ها خوابِشَم نِمی‌دیدَن.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "6378558",
+        "url": "https://pixabay.com/get/g066e38f11071978af0eefc35c5620876a8aedc778aa13f30d32b8f2570f6f506c7c568249be621a8c7cd69d5b79aaa516affdd31bab95bea265b86547bcb1885_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/construction-concrete-filling-6378558/",
+        "checked": "a worker pouring fresh concrete over a steel bar grid"
+       },
+       {
+        "provider": "pixabay",
+        "id": "7226875",
+        "url": "https://pixabay.com/get/g90ad68c0e4e69e76553b2d47f1eaf933657f124c0bec986b4b2d0fe7a85e000b7295a22bee877562de71ed9013be5be6ec96941c338fbdb211ea82fe6cf750cc_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/construction-cement-pouring-7226875/",
+        "checked": "builders in helmets working on a slab between steel bar cages"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "سه راز رومی‌ها",
+   "layer": "summary",
+   "beats": [
+    {
+     "text": "کوروش گفت: «پس رومی‌ها شلخته نبودن، زرنگ بودن!» میا خندید: «و ما هنوزم داریم ازشون یاد می‌گیریم.»",
+     "say": "کوروش گُفت: «پَس رومی‌ها شِلَخته نَبودَن، زِرَنگ بودَن!» میا خَندید: «و ما هَنوزَم داریم اَزِشون یاد می‌گیریم.»",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "3693647",
+        "url": "https://pixabay.com/get/g776825356edad08b7f55f5fcf187bf3c8fce11ea15b937253c56e6debfc37dee2fcd21f21b340662bc22bb4c3ddf1c494deb42457007ebc733fa498e024dd870_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/colosseum-rome-italy-ancient-old-3693647/",
+        "checked": "watercolor-and-sketch illustration of the Colosseum in Rome"
+       }
+      ]
+     }
+    },
+    {
+     "text": "پس سه تا راز رومی‌ها: خاکستر آتشفشان، سنگ‌های سبک بالای گنبد، و تیکه‌های آهکی که ترک رو پر می‌کنن.",
+     "say": "پَس سه تا رازِ رومی‌ها: خاکِستَرِ آتَشفِشان، سَنگ‌هایِ سَبُک بالایِ گُنبَد، و تیکه‌هایِ آهَکی که تَرَک رو پُر می‌کُنَن.",
+     "visual": {
+      "type": "list",
+      "text": "سه راز بتن رومی",
+      "items": [
+       "خاکستر آتشفشان + آهک",
+       "سنگ‌های سبک بالای گنبد",
+       "تیکه‌های آهکی که ترک رو پر می‌کنن"
+      ]
+     }
+    },
+    {
+     "text": "مهندس‌های امروز دارن از همین رازها یاد می‌گیرن تا بتن‌هایی بسازن که بیشتر عمر کنن.",
+     "say": "مُهَندِس‌هایِ اِمروز دارَن اَز هَمین رازها یاد می‌گیرَن تا بُتُن‌هایی بِسازَن که بیشتَر عُمر کُنَن.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "10606315",
+        "url": "https://pixabay.com/get/g05ac3b15cae9e08a00cce0301cc1b138ddd20ffe8ed466a8b39ffa7ef415b3f2c408a1175d3e4af5a2043498bba84a13e18b906588b449d3a3d02787f2072c62_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/concrete-tools-smoothing-10606315/",
+        "checked": "fresh smooth concrete with trowels and tools on it"
+       },
+       {
+        "provider": "pixabay",
+        "id": "10273548",
+        "url": "https://pixabay.com/get/gf994023b141a5e0f61ab7d8b6e67e1a66682e74492e602bedc962b3231509c3b9fc64d88d08751b84f4445f4491117bc30b1f8aa8527eed89dfe916af9041ba2_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/vectors/pantheon-rome-sunset-10273548/",
+        "checked": "poster-style illustration of the Pantheon with an orange sun"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "نوبت تو",
+   "layer": "cta",
+   "beats": [
+    {
+     "text": "تو بگو: اگه می‌تونستی یه چیزی بسازی که دو هزار سال بمونه، چی می‌ساختی؟ تو کامنت بنویس!",
+     "say": "تو بِگو: اَگه می‌تونِستی یه چیزی بِسازی که دو هِزار سال بِمونه، چی می‌ساختی؟ تو کامِنت بِنِویس!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "3401918",
+        "url": "https://pixabay.com/get/g8dd73fdb490434341942277812b48001526055d32373dd51b5af9c81d4cf1c681ba93e0e8bf0ec7cdf1d044321a666fe802a333a74eee6a725aaf637172df502_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/street-pantheon-rome-italy-3401918/",
+        "checked": "evening street in Rome with the curved wall of the Pantheon lit on the right"
+       }
+      ]
+     }
+    },
+    {
+     "text": "اپ کومندی به‌زودی میاد تا با کوروش، میا و ایمان کلی ماجرای دیگه کشف کنی. سابسکرایب یادت نره!",
+     "say": "اَپِ کومَندی به‌زودی میاد تا با کوروش، میا و ایمان کُلّی ماجَرایِ دیگه کَشف کُنی. سابسکرایب یادِت نَره!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "9102592",
+        "url": "https://pixabay.com/get/g9ca4447ef9c06f6966e7e20d48c94ead4df99e14314e2dd9197fc2af110043bcf81ce031d28658b5bcec7dd4557d8b01d08fcec6ed4b19fcff0c3c99190b5124_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/colosseum-landmark-ancient-9102592/",
+        "checked": "the Colosseum in Rome at sunset"
+       }
+      ]
+     },
+     "sfx": "pop"
+    }
+   ]
+  }
+ ],
+ "critic": {
+  "passed": true,
+  "score": 8.5,
+  "notes": [
+   "Round 1: fixed homograph روش (reworded), ambiguous کارایی (→ چیزایی), overclaim بهترینش (→ معروف‌ترینش); dome top thickness corrected to 1-2 m (sources give 1.2-2.3 m).",
+   "Round 1: script too close to the minimum (677 words) - added oculus-light beat, Pliny quote and a story payoff (739 words, ~5:35 at 2.2 w/s).",
+   "Round 2: all facts match sources (Pantheon c.125 AD under Hadrian, Agrippa inscription, 43.3 m height = diameter, oculus >8 m, floor drains, graded aggregate with pumice on top, coffers, Pozzuoli ash, Jackson 2017 seawater crystals, MIT 2023 lime clasts + 2-week crack healing, rust expansion).",
+   "Round 2: every say line re-read; homographs تَرَک/پُر/مُرده/گِرد/سَبُک/سِفت/زِنده/عُمر/رُم marked; ezafe marked; names via lexicon.",
+   "Hooks: open loop (self-healing experiment) at 0:15 paid off in scene 5; rehooks every ~100-150 words; game scene riddle.",
+   "Visuals: no short_clip; 16 collages, 18 images, 2 checked stock clips, 5 text cards (12%). Soft: some generic lab/sea pictures, captions avoid calling them Roman."
+  ]
+ }
+}

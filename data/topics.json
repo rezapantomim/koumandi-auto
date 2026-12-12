@@ -96,5 +96,15 @@
   ],
   "status": "queued",
   "episode": "L-20261214-first-photograph"
+ },
+ {
+  "id": "T10",
+  "title": "راز بتن رومی: گنبدی که ۱۹۰۰ ساله سرپاست",
+  "brief": "How is the Pantheon's unreinforced concrete dome still standing after ~1900 years, while modern concrete cracks in decades? Lime + volcanic ash (pozzolana), lighter stones higher up the dome, the oculus, sea-water harbour concrete that grows new minerals, and MIT 2023 'lime clasts' self-healing. Grows out of the Pantheon Short; kids see cracked concrete every day.",
+  "from_shorts": [
+   "TG-193"
+  ],
+  "status": "queued",
+  "episode": "L-20261216-roman-concrete"
  }
 ]
