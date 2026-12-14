@@ -107,5 +107,15 @@
   ],
   "status": "queued",
   "episode": "L-20261216-roman-concrete"
+ },
+ {
+  "id": "T11",
+  "title": "چرا دونه‌ی برف شیش تا پر داره؟",
+  "brief": "Why do most snow crystals have six arms, why do the six arms look alike, why is snow white when ice is clear, and is it true no two snowflakes are alike? Bentley's first snowflake photo (1885), Nakaya's artificial snow on a rabbit hair (1936) and his temperature map, Nancy Knight's 'twin' hollow columns (1988). Grows out of the six-armed snowflake Short; it's winter and kids see snow.",
+  "from_shorts": [
+   "TG-198"
+  ],
+  "status": "queued",
+  "episode": "L-20261218-snowflake-six-arms"
  }
 ]
