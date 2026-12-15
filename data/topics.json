@@ -117,5 +117,15 @@
   ],
   "status": "queued",
   "episode": "L-20261218-snowflake-six-arms"
+ },
+ {
+  "id": "T12",
+  "title": "آفتاب‌پرست واقعاً برای قایم شدن رنگ عوض می‌کنه؟",
+  "brief": "Do chameleons change colour to hide? Mostly no: social signalling (anger, submission, contests) and temperature. How: guanine nanocrystal 'mirrors' in iridophores whose spacing sets the reflected colour (Geneva 2015). Payoff: in veiled-chameleon contests brighter, faster-changing heads win. Grows out of the chameleon Short; kids love colour-changing animals.",
+  "from_shorts": [
+   "TG-189"
+  ],
+  "status": "queued",
+  "episode": "L-20261219-chameleon-colors"
  }
 ]
