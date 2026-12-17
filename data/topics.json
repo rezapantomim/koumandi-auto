@@ -128,5 +128,15 @@
   ],
   "status": "queued",
   "episode": "L-20261219-chameleon-colors"
+ },
+ {
+  "id": "T13",
+  "title": "خرس آبی: جونوری که از فضا زنده برگشت",
+  "brief": "How can a half-millimetre water bear (tardigrade) survive drying, freezing and open space? The tun state (anhydrobiosis), 30 years frozen in Antarctic moss (1983-2014), FOTON-M3 space exposure (2007), the Dsup DNA-shield protein - and its weakness: about 37 °C kills half of active ones. Grows out of the tardigrade Short; kids love 'indestructible' animals.",
+  "from_shorts": [
+   "TG-214"
+  ],
+  "status": "queued",
+  "episode": "L-20261221-tardigrade-water-bear"
  }
 ]
