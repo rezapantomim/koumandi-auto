@@ -139,5 +139,15 @@
   ],
   "status": "queued",
   "episode": "L-20261221-tardigrade-water-bear"
+ },
+ {
+  "id": "T14",
+  "title": "نقطه‌ی کور چشم: سوراخی که هیچ‌وقت نمی‌بینیش",
+  "brief": "Every eye has a spot that sees nothing - why don't we notice it? Mariotte's 1668 experiment, the optic disc without photoreceptors (~1 million nerve fibres leave there), ~10 full moons wide, the other eye and the brain's filling-in, why the octopus has no blind spot, and a paper test the viewer can do at home. Grows out of the blind-spot Short.",
+  "from_shorts": [
+   "TG-206"
+  ],
+  "status": "queued",
+  "episode": "L-20261223-eye-blind-spot"
  }
 ]
