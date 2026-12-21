@@ -149,5 +149,15 @@
   ],
   "status": "queued",
   "episode": "L-20261223-eye-blind-spot"
+ },
+ {
+  "id": "T15",
+  "title": "چکش و پر روی ماه: کدوم زودتر می‌رسه؟",
+  "brief": "Do heavy things fall faster? Aristotle said yes; Stevin's Delft drop (1586), Galileo's thought experiment and the doubtful Pisa legend said no; on 2 Aug 1971 David Scott (Apollo 15) dropped a 1.32 kg hammer and a falcon feather on the airless Moon and they landed together; Brian Cox repeated it with a bowling ball in NASA's giant vacuum chamber (2014). Why: air resistance, not weight, slows the feather. Grows out of the hammer-feather Short.",
+  "from_shorts": [
+   "TG-222"
+  ],
+  "status": "queued",
+  "episode": "L-20261225-hammer-feather-moon"
  }
 ]
