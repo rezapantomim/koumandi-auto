@@ -160,5 +160,15 @@
   ],
   "status": "queued",
   "episode": "L-20261225-hammer-feather-moon"
+ },
+ {
+  "id": "T16",
+  "title": "میگوی آخوندکی: مشتی که شیشه می‌شکنه",
+  "brief": "How does a palm-sized mantis shrimp strike at ~23 m/s (~80 km/h) underwater in under 3 ms? Saddle-shaped spring + latch, cavitation bubbles as a second hit, the ~10 cm 'Tyson' that broke aquarium glass, a helicoidal club that resists cracks (inspiring 3D-printed tough materials), and eyes with 12 colour receptor types that still confuse close colours. Kids love super-powered animals. Grows out of the mantis shrimp Short.",
+  "from_shorts": [
+   "TG-230"
+  ],
+  "status": "queued",
+  "episode": "L-20261226-mantis-shrimp-punch"
  }
 ]

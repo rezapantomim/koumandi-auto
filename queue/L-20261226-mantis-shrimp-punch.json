@@ -1,0 +1,282 @@
+{
+ "id": "L-20261226-mantis-shrimp-punch",
+ "kind": "long",
+ "topic_id": "T16",
+ "publish_at": "2026-12-26T15:30:00Z",
+ "playlist": "long",
+ "thumb_text": "مشت ۸۰ کیلومتری!",
+ "thumb_highlight": "مشت",
+ "upload": {
+  "title": "میگویی که مشتش شیشه می‌شکنه! 🦐⚡ راز میگوی آخوندکی",
+  "description": "یه جونور کوچیک که زیر آب با سرعت حدود ۸۰ کیلومتر در ساعت ضربه می‌زنه! با کوروش، میا و ایمان برو سراغ میگوی آخوندکی: ببین فنر و قفل توی دستش چطوری کار می‌کنه، چرا با یه ضربه دو بار می‌زنه، چرا چکشش نمی‌شکنه و چرا چشمای عجیبش دانشمندا رو غافلگیر کرد.\n\n{CHAPTERS}\n\nمنابع:\nUC Berkeley News (2004): Mantis shrimp strike: https://newsarchive.berkeley.edu/news/media/releases/2004/04/21_shrimp.shtml\nNature (2004): Deadly strike mechanism of a mantis shrimp: https://doi.org/10.1038/428819a\nNational Geographic: The mantis shrimp has the world's fastest punch: https://www.nationalgeographic.com/science/article/the-mantis-shrimp-has-the-worlds-fastest-punch\nNational Geographic: The mantis shrimp sees like a satellite: https://www.nationalgeographic.com/science/article/the-mantis-shrimp-sees-like-a-satellite\nUC Riverside: Why mantis shrimp don't crack under pressure: https://news.ucr.edu/articles/2018/06/25/why-mantis-shrimp-dont-crack-under-pressure\nPurdue University (2016): Design feature in mantis shrimp club: https://www.purdue.edu/newsroom/releases/2016/Q2/possibly-unique-design-feature-discovered-in-mantis-shrimp.html\n\n#کومندی #دانستنی #زیست_شناسی",
+  "tags": ["کومندی", "میگوی آخوندکی", "میگوی آخوندکی طاووسی", "سریع‌ترین مشت", "سخت‌پوستان", "جانوران دریایی", "کاویتاسیون", "فنر طبیعی", "چشم میگوی آخوندکی", "دید رنگ", "زیست‌شناسی", "دانستنی", "علم برای نوجوانان", "بازی آموزشی", "کوروش میا ایمان", "mantis shrimp", "peacock mantis shrimp", "koumandi"],
+  "hashtags": ["#کومندی", "#دانستنی", "#زیست_شناسی"],
+  "pinned_comment": "جواب معما رو درست حدس زدی؟ 🦐⚡ اگه می‌تونستی یکی از قدرتای میگوی آخوندکی رو داشته باشی، مشتش رو انتخاب می‌کردی یا چشماش رو؟ 👇"
+ },
+ "sources": [
+  {"title": "UC Berkeley News (21 Apr 2004): peacock mantis shrimp (Odontodactylus scyllarus) filmed at 5,000 frames/s; club peak speed 23 m/s (~83 km/h); cavitation bubbles form at impact and the popping bubbles generate sound and perhaps light; prey crabs, clams and snails; distant relatives of shrimp and lobster; in captivity they have been known to break the glass walls of their tank", "url": "https://newsarchive.berkeley.edu/news/media/releases/2004/04/21_shrimp.shtml"},
+  {"title": "Patek, Korff & Caldwell, Nature 428:819-820 (2004): Deadly strike mechanism of a mantis shrimp: saddle-shaped exoskeletal spring stores and releases energy; cavitation bubbles next to the prey", "url": "https://doi.org/10.1038/428819a"},
+  {"title": "National Geographic (Ed Yong, 2008): The mantis shrimp has the world's fastest punch: about 50 mph (~80 km/h), strike finished in under three thousandths of a second; latch and saddle spring; bubbles collapse and give small flashes of light; cavitation can pit boat propellers; a 4-inch (~10 cm) mantis shrimp called Tyson smashed the glass of its tank in 1998; relatives of crabs and lobsters", "url": "https://www.nationalgeographic.com/science/article/the-mantis-shrimp-has-the-worlds-fastest-punch"},
+  {"title": "National Geographic (2014) on Thoen et al., Science 343:411-413: mantis shrimp have 12 photoreceptor types for colour (humans 3) but in tests discriminate close colours worse than humans; proposed fast colour recognition instead of comparison", "url": "https://www.nationalgeographic.com/science/article/the-mantis-shrimp-sees-like-a-satellite"},
+  {"title": "University of Bristol research record: A different form of color vision in mantis shrimp (Science, 2014)", "url": "https://research-information.bris.ac.uk/en/publications/a-different-form-of-color-vision-in-mantis-shrimp/"},
+  {"title": "National Geographic (2008) on Chiou et al., Current Biology: mantis shrimp eyes detect circularly polarised light; eyes on stalks", "url": "https://www.nationalgeographic.com/science/article/mantis-shrimps-have-a-unique-way-of-seeing"},
+  {"title": "UC Riverside (2018): Why mantis shrimp don't crack under pressure: helicoidal (spiral-staircase) chitin fibre layers make cracks twist instead of running straight; 3D-printed helicoidal composites; aims at tougher materials for aerospace, cars and sports", "url": "https://news.ucr.edu/articles/2018/06/25/why-mantis-shrimp-dont-crack-under-pressure"},
+  {"title": "Purdue University (2016): design feature in the mantis shrimp club could inspire body armour, helmets and car components", "url": "https://www.purdue.edu/newsroom/releases/2016/Q2/possibly-unique-design-feature-discovered-in-mantis-shrimp.html"},
+  {"title": "Wikipedia: Blinking: a single blink lasts about 100-150 ms (about a tenth of a second or more)", "url": "https://en.wikipedia.org/wiki/Blinking"}
+ ],
+ "from_shorts": ["TG-230"],
+ "pronunciation_checked": [
+  "names (lexicon): میگویِ آخوندَکی، میگویِ آخوندَکیِ طاووسی، آخوندَک، کاویتاسیون، لابِستِر، کوروش، میا، ایمان، کومَندی",
+  "homographs: تَرَک (crack, never تُرک) in تَرَک‌خورده / یه تَرَک; کِشتی (ship, never کُشتی) in پَروانه‌یِ موتورِ کِشتی; گَرم (warm, never گِرم) in گَرم و رَنگی; دُورِ (around) in دُورِ این پِله‌ها; گِرد (round, never گَرد) in چِشمِ گِرد; دَر (in) in کیلومِتر دَر ساعَت; خَم (bend); شِکار (prey); مَغز",
+  "rare/scientific: سَخت‌پوست، خَرچَنگ، زِرِه‌پوش، نِیزه، چَکُش، ماهیچه، فَنَر، قُفل، زینِ اَسب، حُباب‌ها، جَرَقه، مَحفَظه، رِشته‌ها، پِله‌یِ مارپیچ، هَدَر، مُهَندِسا، چاپگَرِ سه‌بُعدی، کُلاهِ ایمِنی، گیرَنده، قُطبیده، دِقَّت، پِلک، صَخره‌یِ مَرجانی، بِشکَن، شَتَق، تَق",
+  "numbers: هَشتاد کیلومِتر، سه هِزارُمِ ثانیه، دَه سانت، دَوازده، سه، یِک دَهُمِ ثانیه، سی بَرابَر",
+  "ezafe kasra marked where the voice could miss it: اَندازه‌یِ کَفِ دَستِت، پوسته‌یِ سِفتِ یه حَلَزون، دُنیایِ جانِوَرا، آخَرِ ویدیو، سَفَرِ کومَندی، صَخره‌یِ مَرجانیِ گَرم، صِدایِ تَق، پوسته‌یِ حَلَزون، دَستایِ جِلوییش، دَستایِ آخوندَک، سُرعَتِ یه ماشین، رازِش، زینِ اَسب، پَروانه‌یِ موتورِ کِشتی، شیشه‌یِ مَحفَظه‌ش، ساختارِ چَکُشِش، پِله‌یِ مارپیچ، قولی، رازِ چِشماش، یه جور نورِ، ضَربه‌یِ میگویِ آخوندَکی، اَپِ کومَندی"
+ ],
+ "scenes": [
+  {"title": "مشت ۸۰ کیلومتری", "layer": "hook", "beats": [
+   {"text": "فکرشو بکن: یه جونور کوچیک، اندازه‌ی کف دستت، با یه ضربه پوسته‌ی سفت یه حلزونو می‌شکنه!",
+    "say": "فِکرِشو بُکُن: یه جونِوَرِ کوچیک، اَندازه‌یِ کَفِ دَستِت، با یه ضَربه پوسته‌یِ سِفتِ یه حَلَزونو می‌شِکَنه!",
+    "visual": {"type": "collage", "images": [
+     {"provider": "pixabay", "id": "10212431", "url": "https://pixabay.com/get/g6d5ddfc60808bfa85cc3ca901282929abf8327681d56a799e353a71aa7aadea096b757d5fa0ac6b024d09401583ed267d928b8d96cc6d2ddd40b0a0021f786a7_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/mantis-shrimp-colorful-marine-10212431/", "checked": "a colourful peacock mantis shrimp looking out of its burrow on the sandy seabed", "caption": "یه جونور کوچیک"},
+     {"provider": "pixabay", "id": "2867882", "url": "https://pixabay.com/get/gea84f9e09494f92dbfadb796b69b37e698175cdfc2706cf31a8a23217d8411d0cb80e4ddeb8c6d5504636ffbf7ef7449d65faf2a09920df7802af95a4a21111c_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/snail-whelk-shell-buccinum-undatum-2867882/", "checked": "a white sea-snail (whelk) shell lying on sand", "caption": "پوسته‌ی سفت"}]},
+    "sfx": "riser"},
+   {"text": "این جونور واقعیه. اسمش میگوی آخوندکیه و ضربه‌ش یکی از سریع‌ترین حرکتای دنیای جونوراست.",
+    "say": "این جونِوَر واقِعیه. اِسمِش میگویِ آخوندَکیه و ضَربه‌ش یِکی اَز سَریع‌تَرین حَرِکَتایِ دُنیایِ جونِوَراست.",
+    "visual": {"type": "image", "images": [
+     {"provider": "pixabay", "id": "10298146", "url": "https://pixabay.com/get/g9d2c215a7dc490d17b4e2a29ff8f1b61ef1c9c1fa0dea485b2b979bca7749650466d0dd81e7202e2cd37c7f4c1eb70687edadc7c567d32e2571f63e51d148c25_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/mantis-shrimp-animal-kingdom-10298146/", "checked": "close-up of a turquoise-and-red mantis shrimp on a reef, its folded front limbs and big stalked eyes visible"}]}},
+   {"text": "ولی صبر کن؛ آخر ویدیو یه راز درباره‌ی چشماش می‌گم که حتی دانشمندا رو هم غافلگیر کرد!",
+    "say": "وَلی صَبر کُن؛ آخَرِ ویدیو یه راز دَرباره‌یِ چِشماش می‌گَم که حَتّی دانِشمَندا رو هَم غافِلگیر کَرد!",
+    "visual": {"type": "image", "images": [
+     {"provider": "wikimedia", "id": "Mantis-Shrimp-Eyes.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Mantis-Shrimp-Eyes.jpg/1280px-Mantis-Shrimp-Eyes.jpg", "license": "CC BY 4.0", "credit": "Daniel Sasse, CC BY 4.0, via Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Mantis-Shrimp-Eyes.jpg", "checked": "close-up of a peacock mantis shrimp's two big round eyes on stalks"}]},
+    "rehook": true},
+   {"text": "بزن بریم ته دریا، ببینیم این مشت کوچیک چه رازی داره!",
+    "say": "بِزَن بِریم تَهِ دَریا، بِبینیم این مُشتِ کوچیک چه رازی داره!",
+    "visual": {"type": "title", "text": "مشت ۸۰ کیلومتری!", "highlight": "مشت"},
+    "sfx": "reveal"}
+  ]},
+  {"title": "صدای تق زیر آب", "layer": "story", "beats": [
+   {"text": "کوروش، میا و ایمان تو سفر کومندی رسیدن به یه صخره‌ی مرجانی گرم و رنگی.",
+    "say": "کوروش، میا و ایمان تو سَفَرِ کومَندی رِسیدَن به یه صَخره‌یِ مَرجانیِ گَرم و رَنگی.",
+    "visual": {"type": "collage", "images": [
+     {"provider": "pixabay", "id": "9328628", "url": "https://pixabay.com/get/g437e98842f3d68656599a382f8f858c0ec689f339518c8f45744696a82f8659b7e5f8cae3b86f5f34b2382531abd94ad680cee3d86350190ce208a7b6755533a_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/diver-anemone-fish-underwater-9328628/", "checked": "a scuba diver swimming over a sandy reef next to an anemone with a clownfish", "caption": "زیر دریا"},
+     {"provider": "pixabay", "id": "813028", "url": "https://pixabay.com/get/g9b542146751fa047c85df32fed5c955c9715c1601a0d4648b39af88c00d5a80d943ed8907d78aa1f794a6e23f82e398b10a7e6b682aeb6ab8300e2259b9a33dc_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/dive-underwater-sea-hover-813028/", "checked": "several divers swimming between coral rocks in bright blue water"}]},
+    "sfx": "whoosh"},
+   {"text": "داشتن آروم شنا می‌کردن که یهو یه صدای تق بلند اومد؛ انگار یکی زیر آب بشکن زده باشه!",
+    "say": "داشتَن آروم شِنا می‌کَردَن که یِهو یه صِدایِ تَقِ بُلَند اومَد؛ اِنگار یِکی زیرِ آب بِشکَن زَده باشه!",
+    "visual": {"type": "image", "images": [
+     {"provider": "pixabay", "id": "230014", "url": "https://pixabay.com/get/g2f61872f8129a29c7940180b40e0951e3be05d6589228495d0f98894908e87b50c1baa0bcb5b13142b9affda63e34b935e4763f7b5b24b177dad4d47bd03055e_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/bubbles-water-bubbly-bubbling-230014/", "checked": "many air bubbles rising through clear blue water"}]},
+    "sfx": "pop"},
+   {"text": "میا یه چیز رنگی رو نشون داد: یه جونور سبز و قرمز و آبی، با دو تا چشم گرد که روی ساقه بودن.",
+    "say": "میا یه چیزِ رَنگی رو نِشون داد: یه جونِوَرِ سَبز و قِرمِز و آبی، با دو تا چِشمِ گِرد که رویِ ساقه بودَن.",
+    "visual": {"type": "collage", "images": [
+     {"provider": "pixabay", "id": "2064539", "url": "https://pixabay.com/get/gfdbdb87196280d96f85611d7fe1567b11a5f922afd988cf87c5d928991b0aa8dfc5a915c08a87b9e6718849fb21044b8df5055bf46b3a752e1672ecdeb70b124_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/mantis-shrimp-sea-prawn-crustacean-2064539/", "checked": "a green and red mantis shrimp under a red coral overhang", "caption": "اونجاست!"},
+     {"provider": "wikimedia", "id": "Mantis-Shrimp-Eyes.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Mantis-Shrimp-Eyes.jpg/1280px-Mantis-Shrimp-Eyes.jpg", "license": "CC BY 4.0", "credit": "Daniel Sasse, CC BY 4.0, via Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Mantis-Shrimp-Eyes.jpg", "checked": "the mantis shrimp's two round eyes on stalks, close-up"}]}},
+   {"text": "جلوش هم یه پوسته‌ی حلزون افتاده بود؛ ترک‌خورده!",
+    "say": "جِلوش هَم یه پوسته‌یِ حَلَزون اُفتاده بود؛ تَرَک‌خورده!",
+    "visual": {"type": "collage", "images": [
+     {"provider": "pixabay", "id": "10495131", "url": "https://pixabay.com/get/gfd23a1606e5061482036dda8450324e01188fab6b3f8f5d35867ca2bbba1bcacfdc91adcaf0bcd68d17cac2f5c7199bad9d14fc0245b2ba4a4adbad2cff9118d_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/mantis-shrimp-peacock-mantis-reef-10495131/", "checked": "a peacock mantis shrimp on a reef with a snail shell right in front of it"},
+     {"provider": "pixabay", "id": "7655147", "url": "https://pixabay.com/get/g00243b28490913836700d0c54d674df8ec0ab95f7f727d63834d180b6e602e63cc8e8fd382fc313dab54509b2c7bdaa0bdc25f5bee1988beff1002fb20ce589a_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/club-of-hercules-sea-snail-casing-7655147/", "checked": "two spiky sea-snail shells on a dark surface", "caption": "پوسته‌ی حلزون"}]}},
+   {"text": "ایمان گفت: «این میگوئه؟ پس چرا شبیه یه رنگین‌کمون زره‌پوشه؟»",
+    "say": "ایمان گُفت: «این میگوئه؟ پَس چِرا شَبیهِ یه رَنگین‌کَمونِ زِرِه‌پوشه؟»",
+    "visual": {"type": "image", "images": [
+     {"provider": "wikimedia", "id": "Odontodactylus sp (25319670699).jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Odontodactylus_sp_%2825319670699%29.jpg/1280px-Odontodactylus_sp_%2825319670699%29.jpg", "license": "CC BY 2.0", "credit": "Christian Gloor from Wakatobi Dive Resort, Indonesia, CC BY 2.0, via Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Odontodactylus_sp_(25319670699).jpg", "checked": "a small smashing mantis shrimp (Odontodactylus) looking out of a glass bottle, glowing orange"}]}},
+   {"text": "حدس بزن: این جونور واقعا میگوئه؟ یا آخوندک؟ جواب: هیچ‌کدوم!",
+    "say": "حَدس بِزَن: این جونِوَر واقِعاً میگوئه؟ یا آخوندَک؟ جَواب: هیچ‌کُدوم!",
+    "visual": {"type": "collage", "images": [
+     {"provider": "pixabay", "id": "1175407", "url": "https://pixabay.com/get/g4cd1d70b9191c7f180cb3807bd7d65c373a7a3a1e165d37cc465dfdb817cb2577e23ca7fb60493ec4f9172c0a895e2d19f994eb061b0b58f62352a11f57aa70a_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/underwater-scuba-diving-fauna-1175407/", "checked": "side view of a whole peacock mantis shrimp walking on sand", "caption": "میگو؟"},
+     {"provider": "pixabay", "id": "7530156", "url": "https://pixabay.com/get/g977a094206a8e7fae3cb357f99df64cf75727f75ac11d1e945230d86201efcafd02f49e1561414371d10d269856223f2a401204a232e6db1ce07049741aa30fc_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/cricket-insect-grasshopper-bug-7530156/", "checked": "a praying mantis seen from the front with its folded grabbing forelegs (page slug says cricket, but the photo clearly shows a mantis)", "caption": "آخوندک؟"}]},
+    "rehook": true, "sfx": "tick"}
+  ]},
+  {"title": "نه میگو، نه آخوندک", "layer": "fact", "beats": [
+   {"text": "میگوی آخوندکی یه سخت‌پوسته، از فامیلای خرچنگ و لابستر، ولی خودش یه گروه جدا داره.",
+    "say": "میگویِ آخوندَکی یه سَخت‌پوسته، اَز فامیلایِ خَرچَنگ و لابِستِر، وَلی خودِش یه گُروهِ جُدا داره.",
+    "visual": {"type": "collage", "images": [
+     {"provider": "pixabay", "id": "795979", "url": "https://pixabay.com/get/g03c58ad190b307c3e7a1a75218bd1dfa718e3e0556a7a4ac5a8824bb2c0fbe061559cc89af135a75a6afda384c58fe82fc446dc121ad0c8fc826ae050827c892_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/crab-ocean-life-sea-animal-marine-795979/", "checked": "a dark green crab standing on a sandy rock", "caption": "خرچنگ"},
+     {"provider": "pixabay", "id": "1175407", "url": "https://pixabay.com/get/g4cd1d70b9191c7f180cb3807bd7d65c373a7a3a1e165d37cc465dfdb817cb2577e23ca7fb60493ec4f9172c0a895e2d19f994eb061b0b58f62352a11f57aa70a_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/underwater-scuba-diving-fauna-1175407/", "checked": "a peacock mantis shrimp, whole body, on the seabed", "caption": "میگوی آخوندکی"}]}},
+   {"text": "اسمشو از آخوندک گرفتن، چون دستای جلوییش مثل دستای آخوندک خم می‌شن.",
+    "say": "اِسمِشو اَز آخوندَک گِرِفتَن، چون دَستایِ جِلوییش مِثلِ دَستایِ آخوندَک خَم می‌شَن.",
+    "visual": {"type": "image", "images": [
+     {"provider": "pixabay", "id": "7530156", "url": "https://pixabay.com/get/g977a094206a8e7fae3cb357f99df64cf75727f75ac11d1e945230d86201efcafd02f49e1561414371d10d269856223f2a401204a232e6db1ce07049741aa30fc_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/cricket-insect-grasshopper-bug-7530156/", "checked": "praying mantis with its folded front legs held up in front of its body"}]}},
+   {"text": "بعضی گونه‌هاش نیزه دارن و ماهی شکار می‌کنن. بعضیا هم چکش دارن؛ همونایی که پوسته‌ی حلزون و خرچنگو می‌شکنن.",
+    "say": "بَعضی گونه‌هاش نِیزه دارَن و ماهی شِکار می‌کُنَن. بَعضیا هَم چَکُش دارَن؛ هَمونایی که پوسته‌یِ حَلَزون و خَرچَنگو می‌شِکَنَن.",
+    "visual": {"type": "collage", "images": [
+     {"provider": "pixabay", "id": "2867882", "url": "https://pixabay.com/get/gea84f9e09494f92dbfadb796b69b37e698175cdfc2706cf31a8a23217d8411d0cb80e4ddeb8c6d5504636ffbf7ef7449d65faf2a09920df7802af95a4a21111c_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/snail-whelk-shell-buccinum-undatum-2867882/", "checked": "a hard white sea-snail shell on sand", "caption": "حلزون"},
+     {"provider": "pixabay", "id": "2463890", "url": "https://pixabay.com/get/g0cd4286a4093cff0995c968f15ceef1f23fac19949a97883f386c858b60dac1510f2b6d8d53a8980f36aedd29c6260bceb2addb6cf41a5f2ced9776dd252d5e2_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/crab-soft-coral-lembeh-to-dive-2463890/", "checked": "a red crab sitting in pink soft coral", "caption": "خرچنگ"}]}},
+   {"text": "رنگی‌ترینشون، میگوی آخوندکی طاووسی، از همین چکش‌داراست.",
+    "say": "رَنگی‌تَرینِشون، میگویِ آخوندَکیِ طاووسی، اَز هَمین چَکُش‌داراست.",
+    "visual": {"type": "image", "images": [
+     {"provider": "pixabay", "id": "10212431", "url": "https://pixabay.com/get/g6d5ddfc60808bfa85cc3ca901282929abf8327681d56a799e353a71aa7aadea096b757d5fa0ac6b024d09401583ed267d928b8d96cc6d2ddd40b0a0021f786a7_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/mantis-shrimp-colorful-marine-10212431/", "checked": "a peacock mantis shrimp, bright green-red-orange, in its burrow"}]}}
+  ]},
+  {"title": "سریع‌تر از چشم", "layer": "fact", "beats": [
+   {"text": "حالا برگردیم سراغ اون صدای تق. دانشمندا با دوربینی که هر ثانیه هزاران عکس می‌گیره، از این ضربه فیلم گرفتن.",
+    "say": "حالا بَرگَردیم سُراغِ اون صِدایِ تَق. دانِشمَندا با دوربینی که هَر ثانیه هِزاران عَکس می‌گیره، اَز این ضَربه فیلم گِرِفتَن.",
+    "visual": {"type": "image", "images": [
+     {"provider": "pixabay", "id": "3699314", "url": "https://pixabay.com/get/g75a42e2cbccc2d742febd9d0f68c16a307a86a04913bf864ca4ae2fffadd484749486818a9ab188228e427e5d42844603efd02302bc84df72c54cac96103cda2_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/stopwatch-gears-work-working-time-3699314/", "checked": "many silver stopwatches layered over gears (measuring tiny bits of time)"}]},
+    "rehook": true},
+   {"text": "چکشش تا حدود هشتاد کیلومتر در ساعت سرعت می‌گیره؛ اونم زیر آب، جایی که حرکت کردن خیلی سخت‌تره!",
+    "say": "چَکُشِش تا حُدودِ هَشتاد کیلومِتر دَر ساعَت سُرعَت می‌گیره؛ اونَم زیرِ آب، جایی که حَرِکَت کَردَن خِیلی سَخت‌تَره!",
+    "visual": {"type": "stat", "value": "۸۰", "label": "کیلومتر در ساعت، زیر آب!"},
+    "sfx": "reveal"},
+   {"text": "یعنی تقریبا هم‌اندازه‌ی سرعت یه ماشین تو جاده!",
+    "say": "یَعنی تَقریباً هَم‌اَندازه‌یِ سُرعَتِ یه ماشین تو جادّه!",
+    "visual": {"type": "image", "images": [
+     {"provider": "pixabay", "id": "4988448", "url": "https://pixabay.com/get/g1d753cb70a8b28b87d84731ee7e71cb1c6f85a70b2de5606864db2c6c3e71c1f42d795e50a9e224cd93f6344328b0d6912cff3fd86166e0656c10c9b82ef9c40_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/the-way-night-light-car-track-4988448/", "checked": "a city road at night with long light trails of fast-moving cars"}]}},
+   {"text": "کل ضربه هم کمتر از سه هزارم ثانیه طول می‌کشه. اینقدر سریعه که چشم ما اصلا نمی‌بینتش.",
+    "say": "کُلِّ ضَربه هَم کَمتَر اَز سه هِزارُمِ ثانیه طول می‌کِشه. اینقَدر سَریعه که چِشمِ ما اَصلاً نِمی‌بینِتِش.",
+    "visual": {"type": "collage", "images": [
+     {"provider": "pixabay", "id": "5248678", "url": "https://pixabay.com/get/gced51a22547de3adb4d76869e2558863a61ac7e7c4bcd1fbaa82bd103c516b2cb59d9ded277558190eea4dc39f93c084c25bcb4692e4f1d2b43785cc03a52d03_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/eye-close-up-vision-macro-5248678/", "checked": "macro of an adult human eye with a green-brown iris", "caption": "چشم ما"},
+     {"provider": "pixabay", "id": "10298146", "url": "https://pixabay.com/get/g9d2c215a7dc490d17b4e2a29ff8f1b61ef1c9c1fa0dea485b2b979bca7749650466d0dd81e7202e2cd37c7f4c1eb70687edadc7c567d32e2571f63e51d148c25_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/mantis-shrimp-animal-kingdom-10298146/", "checked": "mantis shrimp close-up with its folded striking limbs", "caption": "ضربه"}]}},
+   {"text": "ولی یه سؤال: یه جونور کوچیک با ماهیچه‌های کوچیک، چطوری اینقدر سریع می‌زنه؟",
+    "say": "وَلی یه سُؤال: یه جونِوَرِ کوچیک با ماهیچه‌هایِ کوچیک، چِطوری اینقَدر سَریع می‌زَنه؟",
+    "visual": {"type": "image", "images": [
+     {"provider": "pixabay", "id": "2064539", "url": "https://pixabay.com/get/gfdbdb87196280d96f85611d7fe1567b11a5f922afd988cf87c5d928991b0aa8dfc5a915c08a87b9e6718849fb21044b8df5055bf46b3a752e1672ecdeb70b124_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/mantis-shrimp-sea-prawn-crustacean-2064539/", "checked": "a small mantis shrimp hiding under coral"}]},
+    "rehook": true}
+  ]},
+  {"title": "فنر و قفل", "layer": "fact", "beats": [
+   {"text": "رازش یه فنر طبیعیه. یه تیکه از پوسته‌ی دستش شکل زین اسبه؛ یه کم شبیه یه چیپس موج‌دار.",
+    "say": "رازِش یه فَنَرِ طَبیعیه. یه تیکه اَز پوسته‌یِ دَستِش شِکلِ زینِ اَسبه؛ یه کَم شَبیهِ یه چیپسِ موج‌دار.",
+    "visual": {"type": "collage", "images": [
+     {"provider": "pixabay", "id": "2640743", "url": "https://pixabay.com/get/ga6bb79b39798dcb814de07fd216bc02cf8fa06db8186b39200019f61136b3fa5fc039286b30c0270ecb88b1b968f6010732007a82d3fda12ec367a98871fd8b1_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/french-fries-potato-fast-food-chips-2640743/", "checked": "curved wavy potato chips flying on a yellow background, no brand", "caption": "شبیه چیپس"},
+     {"provider": "pixabay", "id": "1962819", "url": "https://pixabay.com/get/g52dcf27595291769b8168dc1b150f079cea30971c445396797fd51ab523fb4f6c6d43f6c757ab7a74824fce62e222e12e4b9832325f33123ceee64ac22119942_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/spiral-feather-metal-technical-1962819/", "checked": "a shiny steel coil spring lying on a grey surface", "caption": "فنر"}]}},
+   {"text": "اول ماهیچه‌ها آروم آروم این فنرو فشار می‌دن، و یه قفل کوچیک نگهش می‌داره.",
+    "say": "اَوَّل ماهیچه‌ها آروم آروم این فَنَرو فِشار می‌دَن، و یه قُفلِ کوچیک نِگَهِش می‌داره.",
+    "visual": {"type": "image", "images": [
+     {"provider": "pixabay", "id": "3726705", "url": "https://pixabay.com/get/g2a407dca7de22f50345edf9f9b1877d7c822b0cfae334057574736b31b3dacf9aadd554d75cdb85f48dc59084e8f39b087b553fe67dee0e6cc0259111e00f211_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/feather-spring-stole-iron-metal-3726705/", "checked": "close-up of the coils of a metal spring"}]}},
+   {"text": "بعد یهو قفل باز می‌شه و همه‌ی انرژی با هم آزاد می‌شه. شتق!",
+    "say": "بَعد یِهو قُفل باز می‌شه و هَمه‌یِ اِنِرژی با هَم آزاد می‌شه. شَتَق!",
+    "visual": {"type": "collage", "images": [
+     {"provider": "pixabay", "id": "1962819", "url": "https://pixabay.com/get/g52dcf27595291769b8168dc1b150f079cea30971c445396797fd51ab523fb4f6c6d43f6c757ab7a74824fce62e222e12e4b9832325f33123ceee64ac22119942_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/spiral-feather-metal-technical-1962819/", "checked": "a steel spring", "caption": "فنر"},
+     {"provider": "pixabay", "id": "10495131", "url": "https://pixabay.com/get/gfd23a1606e5061482036dda8450324e01188fab6b3f8f5d35867ca2bbba1bcacfdc91adcaf0bcd68d17cac2f5c7199bad9d14fc0245b2ba4a4adbad2cff9118d_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/mantis-shrimp-peacock-mantis-reef-10495131/", "checked": "a peacock mantis shrimp in front of a snail shell, ready to strike", "caption": "شتق!"}]},
+    "sfx": "pop"},
+   {"text": "ولی عجیب‌ترش اینه که این جونور با یه ضربه، دو بار می‌زنه! چطوری؟",
+    "say": "وَلی عَجیب‌تَرِش اینه که این جونِوَر با یه ضَربه، دو بار می‌زَنه! چِطوری؟",
+    "visual": {"type": "image", "images": [
+     {"provider": "wikimedia", "id": "Odontodactylus sp (25319670699).jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Odontodactylus_sp_%2825319670699%29.jpg/1280px-Odontodactylus_sp_%2825319670699%29.jpg", "license": "CC BY 2.0", "credit": "Christian Gloor from Wakatobi Dive Resort, Indonesia, CC BY 2.0, via Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Odontodactylus_sp_(25319670699).jpg", "checked": "a smashing mantis shrimp peeking out of a bottle"}]},
+    "rehook": true}
+  ]},
+  {"title": "ضربه‌ی دوم", "layer": "fact", "beats": [
+   {"text": "چکش اینقدر تند حرکت می‌کنه که جلوش، توی آب، حباب‌های ریز درست می‌شه.",
+    "say": "چَکُش اینقَدر تُند حَرِکَت می‌کُنه که جِلوش، تویِ آب، حُباب‌هایِ ریز دُرُست می‌شه.",
+    "visual": {"type": "collage", "images": [
+     {"provider": "pixabay", "id": "230014", "url": "https://pixabay.com/get/g2f61872f8129a29c7940180b40e0951e3be05d6589228495d0f98894908e87b50c1baa0bcb5b13142b9affda63e34b935e4763f7b5b24b177dad4d47bd03055e_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/bubbles-water-bubbly-bubbling-230014/", "checked": "lots of small bubbles in blue water", "caption": "حباب"},
+     {"provider": "pixabay", "id": "10298146", "url": "https://pixabay.com/get/g9d2c215a7dc490d17b4e2a29ff8f1b61ef1c9c1fa0dea485b2b979bca7749650466d0dd81e7202e2cd37c7f4c1eb70687edadc7c567d32e2571f63e51d148c25_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/mantis-shrimp-animal-kingdom-10298146/", "checked": "a mantis shrimp with its club-like front limbs"}]}},
+   {"text": "این حباب‌ها یه لحظه بعد می‌ترکن و یه ضربه‌ی دوم به شکار می‌زنن. حتی یه جرقه‌ی نور خیلی ضعیف هم دیده شده!",
+    "say": "این حُباب‌ها یه لَحظه بَعد می‌تَرَکَن و یه ضَربه‌یِ دُوُم به شِکار می‌زَنَن. حَتّی یه جَرَقه‌یِ نورِ خِیلی ضَعیف هَم دیده شُده!",
+    "visual": {"type": "image", "images": [
+     {"provider": "pixabay", "id": "7655147", "url": "https://pixabay.com/get/g00243b28490913836700d0c54d674df8ec0ab95f7f727d63834d180b6e602e63cc8e8fd382fc313dab54509b2c7bdaa0bdc25f5bee1988beff1002fb20ce589a_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/club-of-hercules-sea-snail-casing-7655147/", "checked": "hard spiky sea-snail shells, the kind of prey that gets hit"}]}},
+   {"text": "به این ترکیدن حباب‌ها می‌گن کاویتاسیون. همین پدیده می‌تونه کم‌کم پروانه‌ی فلزی موتور کشتی رو هم خراب کنه!",
+    "say": "به این تَرَکیدَنِ حُباب‌ها می‌گَن کاویتاسیون. هَمین پَدیده می‌تونه کَم‌کَم پَروانه‌یِ فِلِزّیِ موتورِ کِشتی رو هَم خَراب کُنه!",
+    "visual": {"type": "image", "images": [
+     {"provider": "pixabay", "id": "7233215", "url": "https://pixabay.com/get/g6dd7865065e9274e0f8c4054f01497a6353f317e80d26002d01e154f3cb873935ff6e557d0e297c869b35bd5eac9c10beb3bd246512bddadb01356366eacfdf7_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/ship-screw-maintenance-rack-algae-7233215/", "checked": "a worn, pitted metal ship propeller on a boat out of the water"}]}},
+   {"text": "حالا فکرشو بکن: یه بار تو یه آکواریوم، یه میگوی آخوندکی که فقط حدود ده سانت بود، شیشه‌ی محفظه‌شو شکست!",
+    "say": "حالا فِکرِشو بُکُن: یه بار تو یه آکواریوم، یه میگویِ آخوندَکی که فَقَط حُدودِ دَه سانت بود، شیشه‌یِ مَحفَظه‌شو شِکَست!",
+    "visual": {"type": "collage", "images": [
+     {"provider": "pixabay", "id": "1759820", "url": "https://pixabay.com/get/g98368b08a8ba9ba649e9fb719955a1312420dd368869ee25e200fb094fa65792c7ada04101b99798ad4c2a355325936f806265953d0b83fa7d3aa0da9400ad6a_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/fish-tank-aqua-decorative-zoo-1759820/", "checked": "a glass aquarium tank with green plants and angelfish", "caption": "آکواریوم"},
+     {"provider": "pixabay", "id": "3748043", "url": "https://pixabay.com/get/gcde31599a64da397f481f691bdce61d3325806e238e62aa877186dc89fbadf95a01bc1e4655f0e912898a841cd9d541c175fc69371f59749e97fe2cdc915de90_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/blue-angel-fish-coral-acquarium-3748043/", "checked": "a blue fish swimming in a public aquarium tank behind glass", "caption": "شیشه"}]},
+    "rehook": true, "sfx": "pop"},
+   {"text": "واسه همین نگه داشتنش تو آکواریوم کار هر کسی نیست!",
+    "say": "واسه هَمین نِگَه داشتَنِش تو آکواریوم کارِ هَر کَسی نیست!",
+    "visual": {"type": "image", "images": [
+     {"provider": "pixabay", "id": "10495131", "url": "https://pixabay.com/get/gfd23a1606e5061482036dda8450324e01188fab6b3f8f5d35867ca2bbba1bcacfdc91adcaf0bcd68d17cac2f5c7199bad9d14fc0245b2ba4a4adbad2cff9118d_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/mantis-shrimp-peacock-mantis-reef-10495131/", "checked": "a peacock mantis shrimp inside a reef aquarium with corals and fish"}]}}
+  ]},
+  {"title": "چکشی که نمی‌شکنه", "layer": "story", "beats": [
+   {"text": "ایمان پرسید: «اگه هر روز اینقدر محکم می‌زنه، چرا چکش خودش نمی‌شکنه؟»",
+    "say": "ایمان پُرسید: «اَگه هَر روز اینقَدر مُحکَم می‌زَنه، چِرا چَکُشِ خودِش نِمی‌شِکَنه؟»",
+    "visual": {"type": "collage", "images": [
+     {"provider": "pixabay", "id": "1175407", "url": "https://pixabay.com/get/g4cd1d70b9191c7f180cb3807bd7d65c373a7a3a1e165d37cc465dfdb817cb2577e23ca7fb60493ec4f9172c0a895e2d19f994eb061b0b58f62352a11f57aa70a_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/underwater-scuba-diving-fauna-1175407/", "checked": "peacock mantis shrimp with its front club limbs visible"},
+     {"provider": "pixabay", "id": "2867882", "url": "https://pixabay.com/get/gea84f9e09494f92dbfadb796b69b37e698175cdfc2706cf31a8a23217d8411d0cb80e4ddeb8c6d5504636ffbf7ef7449d65faf2a09920df7802af95a4a21111c_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/snail-whelk-shell-buccinum-undatum-2867882/", "checked": "a hard snail shell on sand", "caption": "چرا نمی‌شکنه؟"}]},
+    "rehook": true},
+   {"text": "جوابش تو ساختار چکششه. داخلش رشته‌های خیلی ریز، لایه به لایه، مثل یه پله‌ی مارپیچ روی هم چیده شدن.",
+    "say": "جَوابِش تو ساختارِ چَکُشِشه. داخِلِش رِشته‌هایِ خِیلی ریز، لایه به لایه، مِثلِ یه پِله‌یِ مارپیچ رویِ هَم چیده شُدَن.",
+    "visual": {"type": "collage", "images": [
+     {"provider": "pixabay", "id": "3726705", "url": "https://pixabay.com/get/g2a407dca7de22f50345edf9f9b1877d7c822b0cfae334057574736b31b3dacf9aadd554d75cdb85f48dc59084e8f39b087b553fe67dee0e6cc0259111e00f211_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/feather-spring-stole-iron-metal-3726705/", "checked": "repeating spiral coils of a metal spring", "caption": "مارپیچ"},
+     {"provider": "pixabay", "id": "7655147", "url": "https://pixabay.com/get/g00243b28490913836700d0c54d674df8ec0ab95f7f727d63834d180b6e602e63cc8e8fd382fc313dab54509b2c7bdaa0bdc25f5bee1988beff1002fb20ce589a_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/club-of-hercules-sea-snail-casing-7655147/", "checked": "spiral-shaped spiky sea shells"}]}},
+   {"text": "وقتی یه ترک درست می‌شه، به جای اینکه صاف بره جلو، دور این پله‌ها می‌پیچه و انرژیش کم‌کم هدر می‌ره.",
+    "say": "وَقتی یه تَرَک دُرُست می‌شه، به جایِ اینکه صاف بِره جِلو، دُورِ این پِله‌ها می‌پیچه و اِنِرژیش کَم‌کَم هَدَر می‌ره.",
+    "visual": {"type": "image", "images": [
+     {"provider": "pixabay", "id": "1962819", "url": "https://pixabay.com/get/g52dcf27595291769b8168dc1b150f079cea30971c445396797fd51ab523fb4f6c6d43f6c757ab7a74824fce62e222e12e4b9832325f33123ceee64ac22119942_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/spiral-feather-metal-technical-1962819/", "checked": "a twisting metal coil, showing the spiral path a crack follows"}]}},
+   {"text": "مهندسا از همین ایده الهام گرفتن و با چاپگر سه‌بعدی، مواد مارپیچی ساختن که سخت‌تر ترک می‌خورن.",
+    "say": "مُهَندِسا اَز هَمین ایده اِلهام گِرِفتَن و با چاپگَرِ سه‌بُعدی، مَوادِّ مارپیچی ساختَن که سَخت‌تَر تَرَک می‌خورَن.",
+    "visual": {"type": "collage", "images": [
+     {"provider": "pixabay", "id": "2416269", "url": "https://pixabay.com/get/g55a6435c35cbf5dc24193a168b8f86b28d5db2a3a742606bfbf0c31bd11f637ac4a853c357a9cba18208b40c17e910a020db69538aa8d36d657711c58d8ff573_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/printer-3d-print-3d-printing-white-2416269/", "checked": "a 3D printer nozzle printing a white object layer by layer, no visible brand", "caption": "چاپگر سه‌بعدی"},
+     {"provider": "pixabay", "id": "3726705", "url": "https://pixabay.com/get/g2a407dca7de22f50345edf9f9b1877d7c822b0cfae334057574736b31b3dacf9aadd554d75cdb85f48dc59084e8f39b087b553fe67dee0e6cc0259111e00f211_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/feather-spring-stole-iron-metal-3726705/", "checked": "spiral metal coils", "caption": "مارپیچ"}]}},
+   {"text": "شاید یه روز کلاه ایمنی، ماشین یا هواپیما هم با همین ایده محکم‌تر بشن.",
+    "say": "شایَد یه روز کُلاهِ ایمِنی، ماشین یا هَواپِیما هَم با هَمین ایده مُحکَم‌تَر بِشَن.",
+    "visual": {"type": "image", "images": [
+     {"provider": "pixabay", "id": "95032", "url": "https://pixabay.com/get/gb95542dc19cb88814846d9bf298141033a4df74369ac2a617aedbfa2c8b6ae93441e65aa3a78aa31b6b7aff560930160_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/mountain-biking-sports-leaping-95032/", "checked": "a mountain biker wearing a helmet jumping off a rocky ledge, small in frame, no readable logo"}]}}
+  ]},
+  {"title": "راز چشماش", "layer": "fact", "beats": [
+   {"text": "و حالا قولی که اول ویدیو دادم: راز چشماش!",
+    "say": "و حالا قولی که اَوَّلِ ویدیو دادَم: رازِ چِشماش!",
+    "visual": {"type": "image", "images": [
+     {"provider": "wikimedia", "id": "Mantis-Shrimp-Eyes.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Mantis-Shrimp-Eyes.jpg/1280px-Mantis-Shrimp-Eyes.jpg", "license": "CC BY 4.0", "credit": "Daniel Sasse, CC BY 4.0, via Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Mantis-Shrimp-Eyes.jpg", "checked": "the peacock mantis shrimp's big striped eyes, close-up"}]},
+    "rehook": true, "sfx": "whoosh"},
+   {"text": "هر کدوم از چشماش روی یه ساقه‌ست و جدا از اون یکی می‌چرخه.",
+    "say": "هَر کُدوم اَز چِشماش رویِ یه ساقه‌ست و جُدا اَز اون یکی می‌چَرخه.",
+    "visual": {"type": "collage", "images": [
+     {"provider": "wikimedia", "id": "Mantis-Shrimp-Eyes.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Mantis-Shrimp-Eyes.jpg/1280px-Mantis-Shrimp-Eyes.jpg", "license": "CC BY 4.0", "credit": "Daniel Sasse, CC BY 4.0, via Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Mantis-Shrimp-Eyes.jpg", "checked": "two eyes on separate stalks", "caption": "دو تا ساقه"},
+     {"provider": "pixabay", "id": "10212431", "url": "https://pixabay.com/get/g6d5ddfc60808bfa85cc3ca901282929abf8327681d56a799e353a71aa7aadea096b757d5fa0ac6b024d09401583ed267d928b8d96cc6d2ddd40b0a0021f786a7_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/mantis-shrimp-colorful-marine-10212431/", "checked": "a mantis shrimp with its stalked eyes raised above its burrow"}]}},
+   {"text": "ما آدما برای دیدن رنگا سه نوع گیرنده داریم. میگوی آخوندکی؟ دوازده نوع!",
+    "say": "ما آدَما بَرایِ دیدَنِ رَنگا سه نُوع گیرَنده داریم. میگویِ آخوندَکی؟ دَوازده نُوع!",
+    "visual": {"type": "stat", "value": "۱۲", "label": "نوع گیرنده‌ی رنگ (ما فقط ۳ تا)"},
+    "sfx": "reveal"},
+   {"text": "تازه یه جور نور به اسم نور قطبیده رو هم تشخیص می‌ده که چشم ما معمولا متوجهش نمی‌شه.",
+    "say": "تازه یه جور نور به اِسمِ نورِ قُطبیده رو هَم تَشخیص می‌ده که چِشمِ ما مَعمولاً مُتَوَجِّهِش نِمی‌شه.",
+    "visual": {"type": "collage", "images": [
+     {"provider": "pixabay", "id": "6174502", "url": "https://pixabay.com/get/g1cb90650a351a69771116d54f81bc7b393ed51114d6d2f2ddec319b1efedb2690166ad8b852ddd57a2b283612dccafa89c7f7e105593baf5fa54339db11c9603_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/prism-light-spectrum-optics-6174502/", "checked": "a glass prism splitting a white light beam into a rainbow", "caption": "نور"},
+     {"provider": "pixabay", "id": "1657557", "url": "https://pixabay.com/get/g9c67e526ce7015024bb5100d08ee3cd93a4ef0e13b308a88a5255e91c90c1f968fcc8ec2fcace61ce742a22dfcee1cb4aa1f9ca5b8c42591f89d4ec8a840fe38_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/rainbow-color-spectrum-solar-mirror-1657557/", "checked": "a band of rainbow colours falling on a grey surface"}]}},
+   {"text": "پس حتما رنگا رو خیلی بهتر از ما می‌بینه، نه؟ دانشمندا هم همینو فکر می‌کردن…",
+    "say": "پَس حَتماً رَنگا رو خِیلی بِهتَر اَز ما می‌بینه، نه؟ دانِشمَندا هَم هَمینو فِکر می‌کَردَن…",
+    "visual": {"type": "image", "images": [
+     {"provider": "pixabay", "id": "5248678", "url": "https://pixabay.com/get/gced51a22547de3adb4d76869e2558863a61ac7e7c4bcd1fbaa82bd103c516b2cb59d9ded277558190eea4dc39f93c084c25bcb4692e4f1d2b43785cc03a52d03_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/eye-close-up-vision-macro-5248678/", "checked": "close-up of an adult human eye"}]},
+    "rehook": true, "sfx": "tick"},
+   {"text": "ولی تو یه آزمایش معلوم شد دو تا رنگ خیلی نزدیک به هم، مثلا دو تا سبز شبیه، که ما راحت از هم جدا می‌کنیم، اونا قاطی می‌کنن!",
+    "say": "وَلی تو یه آزمایش مَعلوم شُد دو تا رَنگِ خِیلی نَزدیک به هَم، مَثَلاً دو تا سَبزِ شَبیه، که ما راحَت اَز هَم جُدا می‌کُنیم، اونا قاطی می‌کُنَن!",
+    "visual": {"type": "collage", "images": [
+     {"provider": "pixabay", "id": "1657557", "url": "https://pixabay.com/get/g9c67e526ce7015024bb5100d08ee3cd93a4ef0e13b308a88a5255e91c90c1f968fcc8ec2fcace61ce742a22dfcee1cb4aa1f9ca5b8c42591f89d4ec8a840fe38_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/rainbow-color-spectrum-solar-mirror-1657557/", "checked": "a rainbow band where neighbouring colours blend into each other", "caption": "رنگای نزدیک"},
+     {"provider": "pixabay", "id": "2064539", "url": "https://pixabay.com/get/gfdbdb87196280d96f85611d7fe1567b11a5f922afd988cf87c5d928991b0aa8dfc5a915c08a87b9e6718849fb21044b8df5055bf46b3a752e1672ecdeb70b124_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/mantis-shrimp-sea-prawn-crustacean-2064539/", "checked": "a green-red mantis shrimp under coral", "caption": "قاطی!"}]},
+    "sfx": "pop"},
+   {"text": "دانشمندا فکر می‌کنن مغزش رنگا رو با هم مقایسه نمی‌کنه؛ فقط خیلی سریع می‌شناسه. برای یه شکارچی تند، سرعت مهم‌تر از دقته!",
+    "say": "دانِشمَندا فِکر می‌کُنَن مَغزِش رَنگا رو با هَم مُقایِسه نِمی‌کُنه؛ فَقَط خِیلی سَریع می‌شِناسه. بَرایِ یه شِکارچیِ تُند، سُرعَت مُهِم‌تَر اَز دِقَّته!",
+    "visual": {"type": "image", "images": [
+     {"provider": "pixabay", "id": "10298146", "url": "https://pixabay.com/get/g9d2c215a7dc490d17b4e2a29ff8f1b61ef1c9c1fa0dea485b2b979bca7749650466d0dd81e7202e2cd37c7f4c1eb70687edadc7c567d32e2571f63e51d148c25_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/mantis-shrimp-animal-kingdom-10298146/", "checked": "a colourful mantis shrimp hunter on the reef"}]}}
+  ]},
+  {"title": "معمای سرعت", "layer": "game", "beats": [
+   {"text": "حالا یه سؤال برای تو: کدوم سریع‌تره؟ ضربه‌ی میگوی آخوندکی، یا یه بار پلک زدن تو؟ فکر کن…",
+    "say": "حالا یه سُؤال بَرایِ تو: کُدوم سَریع‌تَره؟ ضَربه‌یِ میگویِ آخوندَکی، یا یه بار پِلک زَدَنِ تو؟ فِکر کُن…",
+    "visual": {"type": "keyword", "text": "مشت یا پلک؟", "highlight": "پلک"},
+    "rehook": true, "sfx": "tick"},
+   {"text": "جواب: ضربه! یه پلک زدن حدود یک دهم ثانیه طول می‌کشه؛ یعنی این ضربه بیشتر از سی برابر سریع‌تره!",
+    "say": "جَواب: ضَربه! یه پِلک زَدَن حُدودِ یِک دَهُمِ ثانیه طول می‌کِشه؛ یَعنی این ضَربه بیشتَر اَز سی بَرابَر سَریع‌تَره!",
+    "visual": {"type": "collage", "images": [
+     {"provider": "pixabay", "id": "5248678", "url": "https://pixabay.com/get/gced51a22547de3adb4d76869e2558863a61ac7e7c4bcd1fbaa82bd103c516b2cb59d9ded277558190eea4dc39f93c084c25bcb4692e4f1d2b43785cc03a52d03_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/eye-close-up-vision-macro-5248678/", "checked": "an open human eye, close-up", "caption": "پلک"},
+     {"provider": "pixabay", "id": "3699314", "url": "https://pixabay.com/get/g75a42e2cbccc2d742febd9d0f68c16a307a86a04913bf864ca4ae2fffadd484749486818a9ab188228e427e5d42844603efd02302bc84df72c54cac96103cda2_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/stopwatch-gears-work-working-time-3699314/", "checked": "stopwatches measuring time", "caption": "زمان"}]},
+    "sfx": "reveal"}
+  ]},
+  {"title": "سه نکته", "layer": "summary", "beats": [
+   {"text": "پس یادت باشه: یک، میگوی آخوندکی نه میگوئه، نه آخوندک. دو، با یه فنر و قفل، زیر آب حدود هشتاد کیلومتر در ساعت ضربه می‌زنه. سه، دوازده نوع گیرنده‌ی رنگ داره، ولی رنگای نزدیکو از ما بدتر تشخیص می‌ده!",
+    "say": "پَس یادِت باشه: یِک، میگویِ آخوندَکی نه میگوئه، نه آخوندَک. دو، با یه فَنَر و قُفل، زیرِ آب حُدودِ هَشتاد کیلومِتر دَر ساعَت ضَربه می‌زَنه. سه، دَوازده نُوع گیرَنده‌یِ رَنگ داره، وَلی رَنگایِ نَزدیکو اَز ما بَدتَر تَشخیص می‌ده!",
+    "visual": {"type": "list", "text": "سه نکته", "items": ["نه میگوئه، نه آخوندک", "فنر و قفل: ضربه‌ی ۸۰ کیلومتری زیر آب", "۱۲ نوع گیرنده‌ی رنگ، ولی رنگای نزدیکو قاطی می‌کنه"]},
+    "sfx": "pop"}
+  ]},
+  {"title": "سفر بعدی", "layer": "cta", "beats": [
+   {"text": "تو کومندی هم کوروش، میا و ایمان هر بار یه راز تازه کشف می‌کنن. اپ کومندی به‌زودی میاد!",
+    "say": "تو کومَندی هَم کوروش، میا و ایمان هَر بار یه رازِ تازه کَشف می‌کُنَن. اَپِ کومَندی بِه‌زودی میاد!",
+    "visual": {"type": "collage", "images": [
+     {"provider": "pixabay", "id": "2528477", "url": "https://pixabay.com/get/g469a92079e76a80388ee28d19147b335e3b5b8b898e0bff44539b3860cb40189136649269334662a244ab3c708cc2d9772ce8e2e2498d25245c6d502fe197b28_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/adventure-treasure-map-old-world-map-2528477/", "checked": "an old torn treasure map with a compass, gold coins and a seal on a wooden table"},
+     {"provider": "pixabay", "id": "9328628", "url": "https://pixabay.com/get/g437e98842f3d68656599a382f8f858c0ec689f339518c8f45744696a82f8659b7e5f8cae3b86f5f34b2382531abd94ad680cee3d86350190ce208a7b6755533a_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/diver-anemone-fish-underwater-9328628/", "checked": "a diver exploring a reef with a clownfish"}]}},
+   {"text": "حالا تو بگو: اگه می‌تونستی یکی از قدرتای میگوی آخوندکی رو داشته باشی، مشتشو برمی‌داشتی یا چشماشو؟ تو کامنتا بنویس، کانالو سابسکرایب کن و این ویدیو رو به یه دوست هم نشون بده!",
+    "say": "حالا تو بِگو: اَگه می‌تونِستی یِکی اَز قُدرَتایِ میگویِ آخوندَکی رو داشته باشی، مُشتِشو بَرمی‌داشتی یا چِشماشو؟ تو کامِنتا بِنِویس، کانالو سابسکرایب کُن و این ویدیو رو به یه دوست هَم نِشون بِده!",
+    "visual": {"type": "image", "images": [
+     {"provider": "pixabay", "id": "1175407", "url": "https://pixabay.com/get/g4cd1d70b9191c7f180cb3807bd7d65c373a7a3a1e165d37cc465dfdb817cb2577e23ca7fb60493ec4f9172c0a895e2d19f994eb061b0b58f62352a11f57aa70a_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/underwater-scuba-diving-fauna-1175407/", "checked": "a peacock mantis shrimp walking across the sand"}]}}
+  ]}
+ ],
+ "critic": {"passed": true, "score": 8.3, "notes": [
+  "Round 1 fixes: 'حتا' in say replaced by 'حَتّی' (say must match text letters); 'we cannot see polarised light at all' softened to 'چشم ما معمولا متوجهش نمی‌شه' (humans can faintly notice it via Haidinger's brush); hashtags cut to 3; avoided the homograph دور (far/around) by rewording 'فامیل دور'.",
+  "Pronunciation read line by line: تَرَک (crack) everywhere, کِشتی (ship), گَرم (warm), گِرد (round), دُورِ (around), دَر ساعَت, خَم, شِکار, مُشت, چَکُش, فَنَر, قُفل, حُباب, نُوع; ezafe kasra marked where the voice could miss it; new names added to config/lexicon_fa.json.",
+  "Facts checked against sources: peacock mantis shrimp smasher; club ~23 m/s (~80 km/h) underwater, strike under 3 ms, filmed at 5,000 fps (Berkeley 2004, NatGeo 2008); saddle-shaped spring (like a chip) plus latch; cavitation bubbles collapse = second hit, faint flashes of light, can pit propellers; ~10 cm 'Tyson' broke aquarium glass (NatGeo); relatives of crabs and lobsters; spearers vs smashers; helicoidal fibre layers twist cracks, 3D-printed composites, possible helmets/cars/planes hedged with 'شاید' (UCR 2018, Purdue 2016); 12 colour receptor types vs our 3 but poorer discrimination of close colours, fast-recognition idea hedged with 'فکر می‌کنن' (Thoen 2014); eyes on independent stalks; blink ~0.1 s so the strike is >30x faster.",
+  "Open loop (secret about its eyes, set at ~8 s) paid off in scene 'راز چشماش'; re-hooks at beats 3, 10, 15, 19, 23, 27, 29, 34, 38, 41 (every gap well under 200 words).",
+  "Visuals: 0 short_clip, 0 stock; 20/45 collage, 20/45 image, 5/45 text cards (11%); no 3 identical non-video types in a row; Wikimedia photos credited (CC BY 4.0, CC BY 2.0); no brand logos, no children's faces, nothing violent (prey shown only as empty shells).",
+  "Soft: the three characters appear mainly in the opening and in Iman's question about the club; several pictures reused (spring, eyes, mantis shrimp); the praying-mantis Pixabay page slug says 'cricket' although the photo clearly shows a mantis."
+ ]}
+}
