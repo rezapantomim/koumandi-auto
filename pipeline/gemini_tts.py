@@ -44,18 +44,26 @@ def _post(model, body, tries=4):
         return r.json()
 
 
-def speak(text, wav, voice=None, model=None, style=None):
+LAST_MODEL = None        # the TTS model that voiced the latest speak() call
+
+
+def speak(text, wav, voice=None, model=None, style=None, avoid=()):
+    """Voice `text` into `wav`. Models in `avoid` (they invented speech for this text) are only used when no other is left."""
+    global LAST_MODEL
     g = _cfg()
     model = model or g.get('model', 'gemini-3.8-flash-tts')
     voice = voice or g.get('voice', 'Charon')
     style = style if style is not None else g.get('style', '')
     lead = (style + '\n') if style else ''
-    prompt = (f'{lead}Speak ONLY the Persian transcript below, word for word. Never read these directions aloud and never speak English.\n\n'
+    prompt = (f'{lead}Speak ONLY the Persian transcript below, word for word. Never read these directions aloud and never speak English. '
+              'Your very first spoken word is the first word of the transcript and your last is its last word: no greeting, '
+              'no introduction, no warm-up story, no comment and no sentence of your own anywhere.\n\n'
               f'Transcript:\n{text}')
     body = {'contents': [{'parts': [{'text': prompt}]}],
             'generationConfig': {'responseModalities': ['AUDIO'],
                                  'speechConfig': {'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': voice}}}}}
     models = [model] if model != g.get('model', 'gemini-3.8-flash-tts') else [model] + g.get('fallback_models', [])
+    models = sorted(models, key=lambda m: m in avoid)      # stable: the usual order, avoided ones last
     part, why = None, []
     for k, m in enumerate(models):                     # each TTS model has its own free daily quota and its own filter
         try:
@@ -65,7 +73,7 @@ def speak(text, wav, voice=None, model=None, style=None):
         c = (j.get('candidates') or [{}])[0]
         parts = (c.get('content') or {}).get('parts') or []
         if parts and 'inlineData' in parts[0]:
-            part = parts[0]['inlineData']; break
+            part = parts[0]['inlineData']; LAST_MODEL = m; break
         why.append(f'{m}: no audio ({c.get("finishReason")})')   # e.g. SAFETY false positive -> next model
         print(why[-1], file=sys.stderr)
     if part is None:

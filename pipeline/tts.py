@@ -325,10 +325,11 @@ def _gemini_all(says, seg, out_dir):
         if ck.exists():                                    # a take that already passed the check: no TTS/check quota
             shutil.copyfile(ck, wav); print(f'chunk {c}: approved take from cache', file=sys.stderr)
             return wav, ck, []
-        best = None
+        best, avoid = None, set()                          # avoid: TTS models that added their own speech to this chunk
         for rnd in range(int(gc.get('retries', 1)) + 1):
             if rnd or not wav.exists():
-                g.speak(text, wav)
+                g.speak(text, wav, avoid=avoid)
+                print(f'chunk {c} round {rnd}: voiced by {g.LAST_MODEL}', file=sys.stderr)
             res = None
             for wait in (0, 120, 300, 600):                 # Google 503 'overloaded' can last minutes: wait and try the chain again
                 if wait:
@@ -350,6 +351,8 @@ def _gemini_all(says, seg, out_dir):
                 best = (len(issues), issues); shutil.copyfile(wav, wav.with_suffix('.best.wav'))
             if not issues:
                 break
+            if g.LAST_MODEL and any('extra speech' in str(x.get('word', '')).lower() for x in issues):
+                avoid.add(g.LAST_MODEL)
         if best[0]:
             shutil.copyfile(wav.with_suffix('.best.wav'), wav)
         return wav, ck, best[1]
