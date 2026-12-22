@@ -87,6 +87,22 @@ Script:
 """
 
 
+def _check_result(data):
+    """The check models sometimes answer with the bare issue list, or wrap the object in a list: bring every shape to
+    {"ok", "issues"}. Anything else raises, so the caller asks the next model (never a silent pass)."""
+    if isinstance(data, list):
+        if len(data) == 1 and isinstance(data[0], dict) and ('issues' in data[0] or 'ok' in data[0]):
+            data = data[0]
+        else:
+            data = {'ok': not data, 'issues': data}
+    if not isinstance(data, dict) or not ('issues' in data or 'ok' in data):
+        raise ValueError(f'unexpected check answer: {str(data)[:100]}')
+    issues = data.get('issues') or []
+    if not isinstance(issues, list) or not all(isinstance(x, dict) and 'word' in x for x in issues):
+        raise ValueError(f'unexpected check issues: {str(issues)[:100]}')
+    return {**data, 'issues': issues}
+
+
 def check(wav, expected, model=None):
     model = model or _cfg().get('check_model', 'gemini-3.8-flash')
     data = base64.b64encode(pathlib.Path(wav).read_bytes()).decode()
@@ -94,7 +110,8 @@ def check(wav, expected, model=None):
             'generationConfig': {'responseMimeType': 'application/json', 'temperature': 0}}
     j = _post(model, body)
     txt = j['candidates'][0]['content']['parts'][0]['text']
-    return json.loads(txt)
+    return _check_result(json.loads(txt))
+
 
 TIMES_PROMPT = """Listen to this Persian speech. It reads the numbered lines below, in order, one after another.
 For every line give the time in seconds (decimals, from the start of the audio) at which the speaker begins its FIRST word.
@@ -112,4 +129,7 @@ def line_starts(wav, lines, model=None):
     body = {'contents': [{'parts': [{'inlineData': {'mimeType': 'audio/wav', 'data': data}}, {'text': TIMES_PROMPT + numbered}]}],
             'generationConfig': {'responseMimeType': 'application/json', 'temperature': 0}}
     j = _post(model, body)
-    return [float(x) for x in json.loads(j['candidates'][0]['content']['parts'][0]['text'])['starts']]
+    data = json.loads(j['candidates'][0]['content']['parts'][0]['text'])
+    if isinstance(data, list) and len(data) == 1 and isinstance(data[0], dict):
+        data = data[0]
+    return [float(x) for x in (data if isinstance(data, list) else data['starts'])]
