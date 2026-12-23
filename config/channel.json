@@ -77,7 +77,7 @@
     },
     "_edge_note": "edge-tts kept only for tools/voice_sample.py tests; the owner rejected its pronunciation.",
     "gemini": {
-      "model": "gemini-3.8-flash-tts",
+      "model": "gemini-3.1-flash-tts-preview",
       "voice": "Puck",
       "style": "Friendly, energetic YouTuber; casual spoken Tehrani Persian. Pronounce diacritics exactly as written.",
       "check_model": "gemini-3.5-flash",
@@ -86,7 +86,7 @@
       "_note": "Owner picked Puck (2026-11-27). Gemini guesses homographs wrong without diacritics (read عِلم as عَلَم); with diacritics OK. Every episode is listened back by check_model; beats with wrong words are re-voiced, still wrong -> not published.",
       "chunk_words": 260,
       "fallback_models": [
-        "gemini-3.1-flash-tts-preview",
+        "gemini-3.8-flash-tts",
         "gemini-3.8-flash-lite-tts"
       ],
       "_quota_note": "Free tier: 10 requests/day PER MODEL (owner key, 2026-11-27). A long video uses ~3 TTS + ~3 check requests."
