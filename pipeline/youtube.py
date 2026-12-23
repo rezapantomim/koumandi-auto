@@ -69,8 +69,27 @@ def unschedule(yt, vid):
     if not items:
         return False
     st = {k: v for k, v in items[0]['status'].items() if k in ('selfDeclaredMadeForKids', 'containsSyntheticMedia', 'embeddable', 'license', 'publicStatsViewable')}
-    st['privacyStatus'] = 'private'
-    yt.videos().update(part='status', body={'id': vid, 'status': st}).execute(num_retries=3)
+    def put(privacy):
+        yt.videos().update(part='status', body={'id': vid, 'status': {**st, 'privacyStatus': privacy}}).execute(num_retries=3)
+
+    def state():
+        for wait in (2, 6):                              # the read can lag behind the update
+            time.sleep(wait)
+            s = yt.videos().list(part='status', id=vid).execute(num_retries=3)['items'][0]['status']
+            if s.get('privacyStatus') == 'private' and not s.get('publishAt'):
+                return True
+        print('unschedule', vid, 'still', s.get('privacyStatus'), s.get('publishAt'), file=sys.stderr)
+        return False
+
+    put('private')
+    if state():
+        return True
+    try:                                                 # YouTube kept the publish time: leaving 'private' for a moment drops it
+        put('unlisted')
+    finally:
+        put('private')
+    if not state():
+        raise RuntimeError(f'{vid} is still scheduled')
     return True
 
 
