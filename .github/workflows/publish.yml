@@ -19,6 +19,9 @@ on:
       voice_engine:
         description: 'Optional: override the voice engine for a test build (edge = free, no Gemini quota)'
         required: false
+      unschedule:
+        description: 'Optional: only make this YouTube video id private and drop its publish time (nothing is built)'
+        required: false
 
 permissions:
   contents: write
@@ -70,7 +73,9 @@ jobs:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           KOUMANDI_VOICE_ENGINE: ${{ github.event_name == 'workflow_dispatch' && inputs.voice_engine || '' }}
+          UNSCHEDULE: ${{ github.event_name == 'workflow_dispatch' && inputs.unschedule || '' }}
         run: |
+          if [ -n "$UNSCHEDULE" ]; then python -m pipeline.run --unschedule="$UNSCHEDULE"; exit $?; fi
           ARGS=""
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="--dry-run"; fi
           if [ -n "${{ inputs.id }}" ]; then ARGS="$ARGS --id ${{ inputs.id }}"; fi

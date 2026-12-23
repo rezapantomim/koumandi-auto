@@ -142,7 +142,15 @@ def main():
     ap.add_argument('--dry-run', action='store_true')
     ap.add_argument('--id')
     ap.add_argument('--file', help='build one episode file directly (implies --dry-run)')
+    ap.add_argument('--unschedule', metavar='VIDEO_ID', help='only make this video private and drop its publish time, then stop')
     a = ap.parse_args()
+    if a.unschedule:
+        from . import youtube
+        yt = youtube.client()
+        ok = youtube.unschedule(yt, a.unschedule)
+        st = (yt.videos().list(part='status', id=a.unschedule).execute(num_retries=3).get('items') or [{}])[0].get('status', {})
+        print('unschedule', a.unschedule, '->', st.get('privacyStatus'), 'publishAt', st.get('publishAt'))
+        sys.exit(0 if ok and st.get('privacyStatus') == 'private' and not st.get('publishAt') else 1)
     if a.file:
         a.dry_run = True
     if CFG['schedule'].get('paused') and not a.id:

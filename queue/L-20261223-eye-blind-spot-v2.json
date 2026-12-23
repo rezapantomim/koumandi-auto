@@ -1,0 +1,924 @@
+{
+ "id": "L-20261223-eye-blind-spot-v2",
+ "replaces": "Pv-M1e0NScA",
+ "not_before": "2026-12-23T08:03:00Z",
+ "kind": "long",
+ "topic_id": "T14",
+ "publish_at": "2026-12-23T15:30:00Z",
+ "playlist": "long",
+ "thumb_text": "یه سوراخ تو چشمت",
+ "thumb_highlight": "سوراخ",
+ "upload": {
+  "title": "یه نقطه تو چشمت هست که هیچی نمی‌بینه! 👁️ راز نقطه‌ی کور",
+  "description": "همین الان یه تیکه از دنیا جلوی چشمته که نمی‌بینیش! با کوروش، میا و ایمان برو به فرانسه‌ی نزدیک ۳۶۰ سال پیش، پیش ادم ماریوت که نقطه‌ی کور چشم رو کشف کرد. ببین چرا این نقطه هست، مغزت چطوری جاشو پر می‌کنه، چرا اختاپوس اصلا نقطه‌ی کور نداره، و با یه کاغذ و مداد نقطه‌ی کور خودتو پیدا کن.\n\n{CHAPTERS}\n\nمنابع:\nWikipedia: Blind spot (vision): https://en.wikipedia.org/wiki/Blind_spot_(vision)\nWikipedia: Optic disc: https://en.wikipedia.org/wiki/Optic_disc\nMuseo Galileo: Edme Mariotte: https://catalogue.museogalileo.it/biography/EdmeMariotte.html\nEncyclopedia.com: Mariotte, Edme: https://www.encyclopedia.com/people/science-and-technology/physics-biographies/edme-mariotte\nHanke & Kelber 2020, Frontiers in Physiology: The Eye of the Common Octopus: https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2019.01637/full\nWikipedia: Retina: https://en.wikipedia.org/wiki/Retina\n\n#کومندی #دانستنی #نقطه_کور",
+  "tags": [
+   "کومندی",
+   "نقطه کور",
+   "نقطه کور چشم",
+   "تست نقطه کور",
+   "چشم",
+   "بینایی",
+   "شبکیه",
+   "عصب بینایی",
+   "مغز",
+   "اختاپوس",
+   "بدن انسان",
+   "دانستنی",
+   "علم برای نوجوانان",
+   "بازی آموزشی",
+   "کوروش میا ایمان",
+   "blind spot",
+   "blind spot test",
+   "optic disc",
+   "octopus eye",
+   "koumandi"
+  ],
+  "hashtags": [
+   "#کومندی",
+   "#دانستنی",
+   "#نقطه_کور"
+  ],
+  "pinned_comment": "تست نقطه‌ی کور رو امتحان کردی؟ 👁️ نقطه تو چند سانتی صورتت غیب شد؟ و جاش چه رنگی دیدی؟ 👇"
+ },
+ "sources": [
+  {
+   "title": "Wikipedia: Blind spot (vision): optic disc has no photoreceptors; first documented by Edme Mariotte in France in the 1660s; about 12-15 degrees temporal, about 7.5 degrees high and 5.5 degrees wide; not noticed because of the other eye and because the brain fills in the gap from surroundings",
+   "url": "https://en.wikipedia.org/wiki/Blind_spot_(vision)"
+  },
+  {
+   "title": "Wikipedia: Optic disc: where about 1-1.2 million ganglion-cell axons leave the eye as the optic nerve; no rods or cones, hence the blind spot; disc lies toward the nose",
+   "url": "https://en.wikipedia.org/wiki/Optic_disc"
+  },
+  {
+   "title": "Museo Galileo: Edme Mariotte (discovered the blind spot in 1668)",
+   "url": "https://catalogue.museogalileo.it/biography/EdmeMariotte.html"
+  },
+  {
+   "title": "Encyclopedia.com: Mariotte, Edme: anatomists had seen the optic nerve enters off-centre, toward the nose; Mariotte made a spot disappear when its image fell on the base of the optic nerve (letter of 1668)",
+   "url": "https://www.encyclopedia.com/people/science-and-technology/physics-biographies/edme-mariotte"
+  },
+  {
+   "title": "Hanke & Kelber 2020, Frontiers in Physiology 10:1637: The eye of the common octopus: everted retina, photoreceptors face the light",
+   "url": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2019.01637/full"
+  },
+  {
+   "title": "Wikipedia: Retina: in vertebrates light passes through the neural layers before reaching the photoreceptors; in cephalopods the photoreceptors face the light with nerves behind, so they have no blind spot",
+   "url": "https://en.wikipedia.org/wiki/Retina"
+  },
+  {
+   "title": "Blind-spot mapping studies (PMC table): mean blind spot width about 5.2-5.4 degrees, height about 6.2-6.6 degrees, centre about 15-16 degrees from fixation (full moon is about 0.5 degree wide, so about ten moons fit across)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8568268"
+  }
+ ],
+ "from_shorts": [
+  "TG-206"
+ ],
+ "pronunciation_checked": [
+  "دَور (around): دَور و بَرِش، دَورِش، تیکه‌هایِ دَورِش; but دور (far) in نَزدیک و دور کُن",
+  "سَر (head), not سِرّ: سَرِشو",
+  "پُر (full / fill), not پَر: میزِش پُر بود، پُر می‌کُنه; پُررَنگ",
+  "گُل (flower), not گِل (mud): گُل‌گُلی، گُلا",
+  "بَردار (pick up), not بُردار (vector)",
+  "کِشیدن (draw): بِکِش، می‌کِشه، کِشیده بود، کِشید; سیم‌کِشی",
+  "عَصَب / عَصَبی / عَصَبِ بینایی; شَبَکیه; گیرَنده; سِلول; رِشته; مَغز; پَیام",
+  "نُقطه (point) everywhere; نُقطه‌یِ کور; کوره = kure (it is blind)",
+  "عَلامَت; دُوُمی; دُوُم; اَوَّل / اَوَّلی; مُعَمّا; سُؤال; ضَربدَر; چَپ; غِیب; یِهو; عَقَب‌تَر",
+  "دَماغه = دماغ + ه (it is the nose), same sound as the other reading",
+  "ماهِ کامِل (full moon); دَه تاش; پَهنا",
+  "names: اِدم ماریوت، فَرانسه، اُختاپوس (lexicon)، کوروش، میا، ایمان، اَپِ کومَندی",
+  "numbers: سیصَد و شَصت، یه میلیون، دَه، صَد بار، دو دَقیقه‌ای",
+  "ezafe kasra marked: جِلویِ چِشمِته، تِستِ دو دَقیقه‌ای، چِشمِ خودِت، جونِوَرِ دَریایی، سُراغِ ماجَرا، سَفَرِ کومَندی، نَزدیکِ سیصَد، دانِشمَندِ کُنجکاو، اِسمِ اِدم، عَصَبِ بینایی، تَهِ چِشم، سَمتِ دَماغه، سُؤالِ مَن، عَلامَتِ کوچیک، عَلامَتِ اَوَّلی، عَلامَتِ دُوُمی، پَرده‌یِ خِیلی نازُک، اِسمِ شَبَکیه، تَصویرِ دُنیا، مِثلِ پَرده‌یِ سینِما، سِلولِ گیرَنده‌یِ نور، پَیامِ عَصَبی، حُدودِ یه میلیون، رِشته‌یِ عَصَبی، نُقطه‌یِ کور، ماهِ کامِل، پَهنایِ نُقطه، سوراخِ سیاه، وَسَطِ دیدِمون، وارِدِ بازی، دَلیلِ اَوَّل، نُقطه‌یِ کورِ هَر چِشم، جایِ دیگه، جایِ خالی، رویِ تیکه‌هایِ دَورِش، آخَرِ عُمرِشون، تَصویرِ واقِعی، عَلامَتِ ماریوت، رَنگِ زَمینه، چِشمِ اُختاپوس، لایِ رِشته‌هایِ عَصَبی، شَبیهِ هَمَن، راهِ کامِلاً جُدا، کاغَذِ سِفید، سَمتِ چَپِش، سَمتِ راستِش، نُقطه‌یِ پُررَنگ، چِشمِ چَپِتو، چِشمِ راست، رَنگِ دَور و بَرِش، رازِ تازه، اَپِ کومَندی، سانتیِ صورَتِت"
+ ],
+ "scenes": [
+  {
+   "title": "یه سوراخ تو دیدت",
+   "layer": "hook",
+   "beats": [
+    {
+     "text": "همین الان که داری این ویدیو رو می‌بینی، یه تیکه از دنیا درست جلوی چشمته… ولی تو اصلا نمی‌بینیش!",
+     "say": "هَمین اَلان که داری این ویدیو رو می‌بینی، یه تیکه اَز دُنیا دُرُست جِلویِ چِشمِته… وَلی تو اَصلاً نِمی‌بینیش!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "5248678",
+        "url": "https://pixabay.com/get/g5c77e1f5baa3a314c9c2c50a8e32e4e32b41404e72f0423c3d143a20276f1647575f2a05f8f18dd73b6812f8a99b3cb5c5fa4d16fffff0a8d119605e025f3387_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/eye-close-up-vision-macro-5248678/",
+        "checked": "macro of a green-brown human eye with the pupil and iris clearly visible"
+       },
+       {
+        "provider": "pixabay",
+        "id": "1173863",
+        "url": "https://pixabay.com/get/ga8350804ad986c0e2fe5b5262a15104476f7e34e3566a532d037b8db7b95c8e5108f3ba35cf28a5a7b63d311991e77eb07945d83fa2755877215d0c53392ce9c_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/eye-blue-eye-iris-pupil-eyeball-1173863/",
+        "checked": "close-up of a bright blue human eye looking straight ahead"
+       }
+      ]
+     },
+     "sfx": "riser"
+    },
+    {
+     "text": "آخر ویدیو یه تست دو دقیقه‌ای بهت یاد می‌دم که با چشم خودت ببینی یه نقطه جلوی چشمت غیب می‌شه!",
+     "say": "آخَرِ ویدیو یه تِستِ دو دَقیقه‌ای بِهِت یاد می‌دَم که با چِشمِ خودِت بِبینی یه نُقطه جِلویِ چِشمِت غِیب می‌شه!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "6186141",
+        "url": "https://pixabay.com/get/g996a3e2abe2df92d4a1fab9d8f8b09ec905f650a0d38ddbf87bc4ad8aadc4f0bca91284c287b5ad54742e4d4bae415fad6b777d87e9915b40ab4fb7ef118649a_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/eye-green-eyelashes-eyebrow-eyelid-6186141/",
+        "checked": "green human eye looking to the side, close-up with eyebrow"
+       }
+      ]
+     },
+     "rehook": true
+    },
+    {
+     "text": "تازه یه جونور دریایی هم هست که اصلا این مشکلو نداره. حدس بزن کیه! ولی اول بریم سراغ ماجرا.",
+     "say": "تازه یه جونِوَرِ دَریایی هَم هَست که اَصلاً این مُشکِلو نَداره. حَدس بِزَن کیه! وَلی اَوَّل بِریم سُراغِ ماجَرا.",
+     "visual": {
+      "type": "title",
+      "text": "راز نقطه‌ی کور چشم",
+      "highlight": "کور"
+     },
+     "sfx": "reveal"
+    }
+   ]
+  },
+  {
+   "title": "آزمایش ماریوت",
+   "layer": "story",
+   "beats": [
+    {
+     "text": "کوروش، میا و ایمان تو سفر کومندی این بار رفتن به فرانسه؛ نزدیک سیصد و شصت سال پیش!",
+     "say": "کوروش، میا و ایمان تو سَفَرِ کومَندی این بار رَفتَن به فَرانسه؛ نَزدیکِ سیصَد و شَصت سال پیش!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "6881040",
+        "url": "https://pixabay.com/get/g4688ba1cc719d6283fd2d1838d6e434c2446abba381bc655872e34795a86904bfae0a6d246baaef65921c949f6b96bca1876e6c8baa761404d3fa31997b2b971_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/road-houses-city-village-old-town-6881040/",
+        "checked": "narrow old cobblestone street between weathered old houses in a French town",
+        "caption": "فرانسه"
+       },
+       {
+        "provider": "pixabay",
+        "id": "3193674",
+        "url": "https://pixabay.com/get/g920952c2a1b3207e81225c10b00546b1bb37ec6142789478676c4b0dca435316c60313ce0a2db6aa0046c00d3cc7c1ab421b4dfca88e371810838cb949b8bcb9_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/paris-montmartre-path-pavement-3193674/",
+        "checked": "old cobbled lane with stone houses and an old street lamp"
+       }
+      ]
+     },
+     "sfx": "whoosh"
+    },
+    {
+     "text": "اونجا با یه دانشمند کنجکاو آشنا شدن به اسم ادم ماریوت. میزش پر بود از کاغذ و قلم و شمع.",
+     "say": "اونجا با یه دانِشمَندِ کُنجکاو آشنا شُدَن به اِسمِ اِدم ماریوت. میزِش پُر بود اَز کاغَذ و قَلَم و شَمع.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1869579",
+        "url": "https://pixabay.com/get/g780e1d37f83fa99060bb12bc29079a1ce7fd1900a9fa6a480e026c0de21d26af5416429228e74c2c4e4eeed6cdf990cbb7ca7571ac6412d28a756b4961bc9a40_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/desk-ink-feather-quill-pen-1869579/",
+        "checked": "old wooden desk with a feather quill in an ink pot and old papers"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "Mariotte-2.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Mariotte-2.jpg/1280px-Mariotte-2.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Mariotte-2.jpg",
+        "checked": "title page of the old book 'Oeuvres de M. Mariotte' (collected works of Mariotte)",
+        "caption": "کتاب ماریوت"
+       }
+      ]
+     }
+    },
+    {
+     "text": "ماریوت گفت: «کالبدشناسا فهمیدن جایی که عصب بینایی به ته چشم وصل می‌شه، درست وسط نیست؛ یه کم به سمت دماغه.»",
+     "say": "ماریوت گُفت: «کالبَدشِناسا فَهمیدَن جایی که عَصَبِ بینایی به تَهِ چِشم وَصل می‌شه، دُرُست وَسَط نیست؛ یه کَم به سَمتِ دَماغه.»",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "39998",
+        "url": "https://pixabay.com/get/gc1a56ed73c8136e201de81db783053d9d7c37a3fb06ff069ab37711ae9a4b0ba492e91acb8073512a829449a6ada892b_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/vectors/eye-diagram-eyeball-body-pupil-39998/",
+        "checked": "cross-section diagram of the human eye: lens at the front, the yellow optic nerve leaving the back of the eye off-centre"
+       }
+      ]
+     }
+    },
+    {
+     "text": "«حالا سؤال من اینه: اگه اون نقطه هیچی نبینه چی؟»",
+     "say": "«حالا سُؤالِ مَن اینه: اَگه اون نُقطه هیچی نَبینه چی؟»",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "31145",
+        "url": "https://pixabay.com/get/g5bdd4b14dab1fec5070aaaacc2c87061c1b494b1986b195ddb7811c5c2ce4e0f6fcb290ed9963261779f01a4927ef6d7_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/vectors/eye-diagram-biology-sight-31145/",
+        "checked": "illustration of an eyeball seen from the side with the inside of the back of the eye and the round optic disc visible"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "Fundus retinopathy EDA03.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Fundus_retinopathy_EDA03.JPG",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Fundus_retinopathy_EDA03.JPG",
+        "checked": "photo of the back of a normal eye (retina) with the pale round optic disc on the left and blood vessels",
+        "caption": "ته چشم"
+       }
+      ]
+     }
+    },
+    {
+     "text": "ایمان خندید: «امکان نداره! اگه یه سوراخ تو دیدمون بود، تا حالا صد بار دیده بودیمش!»",
+     "say": "ایمان خَندید: «اِمکان نَداره! اَگه یه سوراخ تو دیدِمون بود، تا حالا صَد بار دیده بودیمِش!»",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "5248678",
+        "url": "https://pixabay.com/get/g5c77e1f5baa3a314c9c2c50a8e32e4e32b41404e72f0423c3d143a20276f1647575f2a05f8f18dd73b6812f8a99b3cb5c5fa4d16fffff0a8d119605e025f3387_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/eye-close-up-vision-macro-5248678/",
+        "checked": "macro of a wide-open green-brown human eye with lashes"
+       }
+      ]
+     }
+    },
+    {
+     "text": "ماریوت دو تا علامت کوچیک جلوشون گذاشت و گفت: «یه چشمتو ببند و فقط به علامت اولی خیره شو.»",
+     "say": "ماریوت دو تا عَلامَتِ کوچیک جِلوشون گُذاشت و گُفت: «یه چِشمِتو بِبَند و فَقَط به عَلامَتِ اَوَّلی خیره شو.»",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1209781",
+        "url": "https://pixabay.com/get/gf002afdce2aa306826d26ee69fbba5b0a36d50f59a4b1a9e78f99d8d17980e972bddb72f948648024f9cd73d7b382e994f1017af50c23d706f10076428d45dfe_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/drawing-pad-note-pad-blank-pad-1209781/",
+        "checked": "a blank white sheet of paper on a light wooden table"
+       }
+      ]
+     }
+    },
+    {
+     "text": "میا آروم آروم عقب‌تر رفت… و یهو علامت دومی غیب شد! انگار یکی پاکش کرده بود.",
+     "say": "میا آروم آروم عَقَب‌تَر رَفت… و یِهو عَلامَتِ دُوُمی غِیب شُد! اَنگار یِکی پاکِش کَرده بود.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1261138",
+        "url": "https://pixabay.com/get/g48eea2d77e32d4d8e7de08924f22cec95b2208a92941e9fda4397304536b11de658e9ebcbea67dab0c930e17b7dda0a106d4acc5bd437950a9b2c87fcbb39765_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/puzzle-share-match-put-together-1261138/",
+        "checked": "white jigsaw puzzle with one dark empty hole where a piece is missing",
+        "caption": "غیب شد!"
+       },
+       {
+        "provider": "pixabay",
+        "id": "1558811",
+        "url": "https://pixabay.com/get/gcb5913447f6f1b0f6882163d263c2a72bd9bb4793caeb3ecd1061d733110d20dead9fa9ed9382508ac02ee08e6baff8bf1590cf7ab65d56625fef7998ecd90ee_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/notepad-sketch-pad-sketchbook-empty-1558811/",
+        "checked": "blank white sketch pad with a pencil on a dark wooden table"
+       }
+      ]
+     },
+     "rehook": true,
+     "sfx": "pop"
+    },
+    {
+     "text": "میا داد زد: «کجا رفت؟!» ولی تا سرشو یه کم تکون داد، علامت دوباره پیدا شد. ماریوت فقط لبخند زد.",
+     "say": "میا داد زَد: «کُجا رَفت؟!» وَلی تا سَرِشو یه کَم تِکون داد، عَلامَت دوباره پِیدا شُد. ماریوت فَقَط لَبخَند زَد.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "3441673",
+        "url": "https://pixabay.com/get/g0b6e1201b1921e6ffd071f00a9dd6a1e86683e2bc5b79193878711759e8f2a0b71968052257b5dbac10f3f2d2e9569c637714dbfcf38eddcc548446ff9591378_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/globe-ink-rustic-still-life-map-3441673/",
+        "checked": "old-style study desk with candles, a globe, an ink pot and papers"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "سوراخی که همه داریم",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "خب، چی شده بود؟ ته چشمت یه پرده‌ی خیلی نازک هست به اسم شبکیه؛ تصویر دنیا مثل پرده‌ی سینما روش میفته.",
+     "say": "خُب، چی شُده بود؟ تَهِ چِشمِت یه پَرده‌یِ خِیلی نازُک هَست به اِسمِ شَبَکیه؛ تَصویرِ دُنیا مِثلِ پَرده‌یِ سینِما روش میفته.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "Fundus photograph-normal retina EDA06.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Fundus_photograph-normal_retina_EDA06.JPG",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Fundus_photograph-normal_retina_EDA06.JPG",
+        "checked": "photo of a normal retina: orange back of the eye with blood vessels and the pale optic disc at the left edge",
+        "caption": "شبکیه"
+       },
+       {
+        "provider": "pixabay",
+        "id": "1003315",
+        "url": "https://pixabay.com/get/g1590a93e880ab676726189035c49f0f870a46b956ef664d8d6271f153052cdb6f41eafa045c86be2e5c5e95c1c16875347bfdde9c62864d23937e64408919218_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/eye-iris-vision-human-sight-look-1003315/",
+        "checked": "illustration of a blue iris with a black pupil, front view of an eye"
+       }
+      ]
+     }
+    },
+    {
+     "text": "روی شبکیه میلیون‌ها سلول گیرنده‌ی نور هست. این سلولا نورو تبدیل می‌کنن به پیام عصبی.",
+     "say": "رویِ شَبَکیه میلیون‌ها سِلولِ گیرَنده‌یِ نور هَست. این سِلولا نورو تَبدیل می‌کُنَن به پَیامِ عَصَبی.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "2213009",
+        "url": "https://pixabay.com/get/g5f9a2616677e2ddbde38b40d7a64496227b340ed069d518711aaa2c14aa796865ed4f1add5f8c8a93ff4917459dc97db635ee0624332618c9ca7e764860043d1_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/nerve-cells-neurons-nervous-system-2213009/",
+        "checked": "illustration of glowing blue nerve cells connected by long thin fibres"
+       }
+      ]
+     }
+    },
+    {
+     "text": "این پیاما باید از چشم برن بیرون تا برسن به مغز. واسه همین حدود یه میلیون رشته‌ی عصبی یه جا جمع می‌شن و می‌شن عصب بینایی.",
+     "say": "این پَیاما بایَد اَز چِشم بِرَن بیرون تا بِرِسَن به مَغز. واسه هَمین حُدودِ یه میلیون رِشته‌یِ عَصَبی یه جا جَمع می‌شَن و می‌شَن عَصَبِ بینایی.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1560744",
+        "url": "https://pixabay.com/get/g3732921fef936d901e3e5db3c42a61550cf013552d1fe45c481a253450b9eba18795f2949d047308cc83a22b4f65adddbae15a61e4332aa55388b7a4be0f2108_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/cable-texture-yellow-black-1560744/",
+        "checked": "a thick bundle of many yellow wires running together",
+        "caption": "مثل یه دسته سیم"
+       },
+       {
+        "provider": "pixabay",
+        "id": "39998",
+        "url": "https://pixabay.com/get/gc1a56ed73c8136e201de81db783053d9d7c37a3fb06ff069ab37711ae9a4b0ba492e91acb8073512a829449a6ada892b_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/vectors/eye-diagram-eyeball-body-pupil-39998/",
+        "checked": "eye cross-section diagram with the yellow optic nerve leaving the back of the eye",
+        "caption": "عصب بینایی"
+       }
+      ]
+     }
+    },
+    {
+     "text": "ولی جایی که این رشته‌ها از چشم بیرون می‌رن، دیگه جایی برای گیرنده‌ها نمی‌مونه. هیچ گیرنده‌ای یعنی هیچ تصویری!",
+     "say": "وَلی جایی که این رِشته‌ها اَز چِشم بیرون می‌رَن، دیگه جایی بَرایِ گیرَنده‌ها نِمی‌مونه. هیچ گیرَنده‌ای یَعنی هیچ تَصویری!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "Fundus retinopathy EDA03.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Fundus_retinopathy_EDA03.JPG",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Fundus_retinopathy_EDA03.JPG",
+        "checked": "photo of the back of the eye: the pale round optic disc where the vessels and nerve leave, on the left"
+       }
+      ]
+     }
+    },
+    {
+     "text": "این همون نقطه‌ی کوره. هر دو تا چشمت یکی دارن؛ چشم من، چشم تو، چشم همه!",
+     "say": "این هَمون نُقطه‌یِ کوره. هَر دو تا چِشمِت یِکی دارَن؛ چِشمِ مَن، چِشمِ تو، چِشمِ هَمه!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "6215796",
+        "url": "https://pixabay.com/get/gd150c78ecc766e8bb05b04c2ca310909b5712a2d262d44fea4c8a95bef10ea24146bedc11081bad2f1c58fbe25c37a446cbb8c361c3d6e1870c79614573257d1_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/eyes-eyelashes-brows-close-up-iris-6215796/",
+        "checked": "close-up of a blue-green eye of an adult with freckles, dark background"
+       },
+       {
+        "provider": "pixabay",
+        "id": "2681783",
+        "url": "https://pixabay.com/get/gc3b7aa284db6d87b494d98fffe6a95473006dd6735ec6982bb7fe177aca0a59d6767afbd7341f3bc55c167167b7aa5792055a838208d1f8a01a2371490a8df3e_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/eye-iris-sight-eyebrows-detailed-2681783/",
+        "checked": "close-up of a hazel human eye on warm orange-lit skin"
+       }
+      ]
+     }
+    },
+    {
+     "text": "اندازه‌ش هم کم نیست! اگه ماه کامل رو تو آسمون ردیف کنی، حدود ده تاش تو پهنای نقطه‌ی کور جا می‌شه!",
+     "say": "اَندازه‌ش هَم کَم نیست! اَگه ماهِ کامِل رو تو آسِمون رَدیف کُنی، حُدودِ دَه تاش تو پَهنایِ نُقطه‌یِ کور جا می‌شه!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1869760",
+        "url": "https://pixabay.com/get/ga248ccdbd0fd9c84f89d560ed2ec3de2a50ccdd6276e1f398f4a5b5f43b683266ebdbb76de300ff0d0ed440ccb13c62a78f316f55e0935aae55421be129a47ca_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/full-moon-night-sky-luna-moon-1869760/",
+        "checked": "a big bright full moon with craters on a black sky"
+       },
+       {
+        "provider": "pixabay",
+        "id": "3194001",
+        "url": "https://pixabay.com/get/g520f8e0938ea4639ab2a95bc83dbec4fadf39cca9a4101ab5e3443a6d64d4f0581041d835a66d3f17cef323e03df11f272af5da56668abcad68338b9c4a945fd_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/nature-forest-landscape-at-night-3194001/",
+        "checked": "small bright full moon in a blue night sky above a dark forest"
+       }
+      ]
+     },
+     "sfx": "pop"
+    },
+    {
+     "text": "ولی صبر کن… پس چرا ما هیچ‌وقت یه سوراخ سیاه وسط دیدمون نمی‌بینیم؟ اینجاست که مغزت وارد بازی می‌شه!",
+     "say": "وَلی صَبر کُن… پَس چِرا ما هیچ‌وَقت یه سوراخِ سیاه وَسَطِ دیدِمون نِمی‌بینیم؟ اینجاست که مَغزِت وارِدِ بازی می‌شه!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "512758",
+        "url": "https://pixabay.com/get/gd776874e23f43ea98380b2d9ca308c9e556f42b0a30a0621e46027d8afdabe09f476aea88c85f0ad9195fb7235d30a55177619524b7f76bd48f4c9f237dd0599_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/brain-anatomy-human-science-health-512758/",
+        "checked": "drawing of a pink human brain seen from the side on a black background"
+       }
+      ]
+     },
+     "rehook": true
+    }
+   ]
+  },
+  {
+   "title": "مغزت نقاشه!",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "دلیل اول ساده‌ست: تو دو تا چشم داری. نقطه‌ی کور هر چشم یه جای دیگه از تصویره، پس اون یکی چشم جاشو می‌بینه.",
+     "say": "دَلیلِ اَوَّل ساده‌ست: تو دو تا چِشم داری. نُقطه‌یِ کورِ هَر چِشم یه جایِ دیگه اَز تَصویره، پَس اون یکی چِشم جاشو می‌بینه.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "3221498",
+        "url": "https://pixabay.com/get/g7fbc8a4097fa6da176965045fbb6f1f8655d483dee6ace0084c29b1bd1f23f0e55a96b3682cf21802fa10a18bc31cdc16ec54009be8fcb9d2558c4e45b572d29_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/eye-iris-pupil-vision-eyeball-3221498/",
+        "checked": "black-and-white close-up of a human eye with long lashes",
+        "caption": "چشم چپ"
+       },
+       {
+        "provider": "pixabay",
+        "id": "6186141",
+        "url": "https://pixabay.com/get/g996a3e2abe2df92d4a1fab9d8f8b09ec905f650a0d38ddbf87bc4ad8aadc4f0bca91284c287b5ad54742e4d4bae415fad6b777d87e9915b40ab4fb7ef118649a_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/eye-green-eyelashes-eyebrow-eyelid-6186141/",
+        "checked": "close-up of a green human eye",
+        "caption": "چشم راست"
+       }
+      ]
+     }
+    },
+    {
+     "text": "دلیل دوم خیلی عجیب‌تره: حتی وقتی یه چشمتو می‌بندی، باز هم سوراخ سیاهی نمی‌بینی!",
+     "say": "دَلیلِ دُوُم خِیلی عَجیب‌تَره: حَتّی وَقتی یه چِشمِتو می‌بَندی، باز هَم سوراخِ سیاهی نِمی‌بینی!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "9003168",
+        "url": "https://pixabay.com/get/g13e34b3a92da9a179c47b13ac626fc842b85f40e506805226ad299532e36f58c9f11c18b4d7a713be4ab8aa6ecbfb85f1129d24e9ebe93b6a42341709ffcdd10_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/ai-generated-eye-perception-9003168/",
+        "checked": "a single blue human eye at the left edge with a soft blue-grey empty area beside it"
+       }
+      ]
+     }
+    },
+    {
+     "text": "چون مغزت جای خالی رو با چیزایی که دور و برش هست پر می‌کنه. اگه دورش کاغذ دیواری گل‌گلی باشه، مغز همون گلا رو اونجا هم می‌کشه!",
+     "say": "چون مَغزِت جایِ خالی رو با چیزایی که دَور و بَرِش هَست پُر می‌کُنه. اَگه دَورِش کاغَذ دیواری گُل‌گُلی باشه، مَغز هَمون گُلا رو اونجا هَم می‌کِشه!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "9258412",
+        "url": "https://pixabay.com/get/g7a5b74e0563c094ed9d84fb065678baa621b42ca74a1fbb0c61fa4d851ffd770d24555af5fbacd081a58b7f80c8accf1d87641f9e6a9c8f626eee32f68252731_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/pattern-design-texture-decoration-9258412/",
+        "checked": "repeating pattern of small red flowers with green leaves, like wallpaper",
+        "caption": "گل‌گلی"
+       },
+       {
+        "provider": "pixabay",
+        "id": "5712086",
+        "url": "https://pixabay.com/get/gb2a4d76e9cb9933db443bfa7699caf7a2966a7dae8d8b93237f3c5baef8674739e2ddf77aeab2cf6a9539858c41841375a52542a58a9870c324a603d2d4ee9d1_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/brain-mind-thoughts-idea-head-5712086/",
+        "checked": "simple cartoon drawing of a pink-red brain on black"
+       }
+      ]
+     }
+    },
+    {
+     "text": "مثل وقتی که یه تیکه از پازل گم شده، ولی از روی تیکه‌های دورش حدس می‌زنی چه شکلی بوده.",
+     "say": "مِثلِ وَقتی که یه تیکه اَز پازِل گُم شُده، وَلی اَز رویِ تیکه‌هایِ دَورِش حَدس می‌زَنی چه شِکلی بوده.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "693870",
+        "url": "https://pixabay.com/get/gc693cdbf3e07eaea2680fe4df11aa02083a0a2332763d1418cc813cc8c5655db93f97d959c4e6306bf561caad4f302254f6605130945b221c237a736a7c9a939_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/puzzle-fits-match-is-missing-hole-693870/",
+        "checked": "white jigsaw puzzle with one dark hole and the missing piece lying next to it"
+       },
+       {
+        "provider": "pixabay",
+        "id": "654956",
+        "url": "https://pixabay.com/get/g830acbb736d5ded9fbdfa0eb62700cacfb6c3d86b9f57704aaee5108fd24bac1d38303d06c56a07eb348fd4a1f6ea3477534e5f1de3e252d6b2737bd4514fc89_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/puzzle-last-particle-piece-654956/",
+        "checked": "close-up of a white puzzle piece about to fill the dark gap"
+       }
+      ]
+     }
+    },
+    {
+     "text": "این کار اون‌قدر خوب انجام می‌شه که خیلیا تا آخر عمرشون نمی‌فهمن نقطه‌ی کور دارن!",
+     "say": "این کار اون‌قَدر خوب اَنجام می‌شه که خِیلیا تا آخَرِ عُمرِشون نِمی‌فَهمَن نُقطه‌یِ کور دارَن!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "2062057",
+        "url": "https://pixabay.com/get/gabe6eb628385e9790e4b6c5c3b8ca1b6d92280eb24f7aeafac317773f7eb91670f43d2aca1f6f0a478f1137d5910dc1b5d1c3d1e74fb60a22568daa2c0e71c9f_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/brain-mind-psychology-idea-drawing-2062057/",
+        "checked": "drawing of a brain seen from above: one half black-and-white line art, the other half splashed with bright colours"
+       }
+      ]
+     }
+    },
+    {
+     "text": "ولی یادت باشه: این فقط یه حدسه، نه تصویر واقعی. واسه همین بود که علامت ماریوت غیب شد؛ مغز به جاش رنگ زمینه رو کشیده بود!",
+     "say": "وَلی یادِت باشه: این فَقَط یه حَدسه، نه تَصویرِ واقِعی. واسه هَمین بود که عَلامَتِ ماریوت غِیب شُد؛ مَغز به جاش رَنگِ زَمینه رو کِشیده بود!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1209781",
+        "url": "https://pixabay.com/get/gf002afdce2aa306826d26ee69fbba5b0a36d50f59a4b1a9e78f99d8d17980e972bddb72f948648024f9cd73d7b382e994f1017af50c23d706f10076428d45dfe_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/drawing-pad-note-pad-blank-pad-1209781/",
+        "checked": "a plain blank white sheet of paper on a wooden table",
+        "caption": "فقط زمینه"
+       },
+       {
+        "provider": "pixabay",
+        "id": "1261138",
+        "url": "https://pixabay.com/get/g48eea2d77e32d4d8e7de08924f22cec95b2208a92941e9fda4397304536b11de658e9ebcbea67dab0c930e17b7dda0a106d4acc5bd437950a9b2c87fcbb39765_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/puzzle-share-match-put-together-1261138/",
+        "checked": "white puzzle with one missing piece leaving a dark hole"
+       }
+      ]
+     },
+     "rehook": true
+    }
+   ]
+  },
+  {
+   "title": "جونوری بدون نقطه‌ی کور",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "حالا وقتشه! اون جونور دریایی که نقطه‌ی کور نداره… اختاپوسه!",
+     "say": "حالا وَقتِشه! اون جونِوَرِ دَریایی که نُقطه‌یِ کور نَداره… اُختاپوسه!",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "345470",
+       "url": "https://cdn.pixabay.com/video/2026/04/09/345470_small.mp4",
+       "checked": "close-up of an orange octopus on a reef, its large eye clearly visible"
+      }
+     },
+     "rehook": true,
+     "sfx": "reveal"
+    },
+    {
+     "text": "تو چشم ما، سیم‌کشی جلوی گیرنده‌هاست. یعنی نور اول از لای رشته‌های عصبی رد می‌شه، بعد به گیرنده‌ها می‌رسه.",
+     "say": "تو چِشمِ ما، سیم‌کِشی جِلویِ گیرَنده‌هاست. یَعنی نور اَوَّل اَز لایِ رِشته‌هایِ عَصَبی رَد می‌شه، بَعد به گیرَنده‌ها می‌رِسه.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "31145",
+        "url": "https://pixabay.com/get/g5bdd4b14dab1fec5070aaaacc2c87061c1b494b1986b195ddb7811c5c2ce4e0f6fcb290ed9963261779f01a4927ef6d7_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/vectors/eye-diagram-biology-sight-31145/",
+        "checked": "side-view illustration of a human eyeball showing the inside of the back of the eye"
+       },
+       {
+        "provider": "pixabay",
+        "id": "2681887",
+        "url": "https://pixabay.com/get/g34f17ab6590b603a21813d0098335b218546880ef479fc484fee1184554247bf62de5f8676360fcb8eaf0bb2c736b543c3941c0043b617b99ee167c955f3f214_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/wire-copper-electric-stop-closeup-2681887/",
+        "checked": "many thin copper-coloured wires lying side by side",
+        "caption": "سیم‌کشی"
+       }
+      ]
+     }
+    },
+    {
+     "text": "واسه همین این رشته‌ها باید یه جا شبکیه رو سوراخ کنن تا از چشم برن بیرون. همون‌جا می‌شه نقطه‌ی کور.",
+     "say": "واسه هَمین این رِشته‌ها بایَد یه جا شَبَکیه رو سوراخ کُنَن تا اَز چِشم بِرَن بیرون. هَمون‌جا می‌شه نُقطه‌یِ کور.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "Fundus photograph-normal retina EDA06.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Fundus_photograph-normal_retina_EDA06.JPG",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Fundus_photograph-normal_retina_EDA06.JPG",
+        "checked": "photo of a normal retina with the pale optic disc at the left where the vessels gather"
+       }
+      ]
+     }
+    },
+    {
+     "text": "ولی تو چشم اختاپوس برعکسه: گیرنده‌ها رو به نورن و رشته‌های عصبی پشتشون. پس سوراخی لازم نیست و نقطه‌ی کوری هم در کار نیست!",
+     "say": "وَلی تو چِشمِ اُختاپوس بَرعَکسه: گیرَنده‌ها رو به نورَن و رِشته‌هایِ عَصَبی پُشتِشون. پَس سوراخی لازِم نیست و نُقطه‌یِ کوری هَم دَر کار نیست!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "3262715",
+        "url": "https://pixabay.com/get/g934cd80215c8a339d4d042b84da6e24abbcec4653c8d7f5259050236e4278cd4eac9e18b26e2b0aa2e2fe846f0cecf6f06e7e583ce49d13bff19ef5a9dbeff6f_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/nature-fauna-animal-tropical-3262715/",
+        "checked": "brown octopus on a rock with its eye visible and tentacles with suckers"
+       },
+       {
+        "provider": "pixabay",
+        "id": "428745",
+        "url": "https://pixabay.com/get/g5ea4fe8b8f8693e5a28f0a8b9d44c07a682b4f9383685061e6da4a85f08d7af7f89e5ac9f0902d6985597815825457cc7505d89f62e3a3f2e382a62d02aeab1a_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/octopus-kraken-octopus-vulgaris-428745/",
+        "checked": "grey-green octopus standing on rocks on the sea floor"
+       }
+      ]
+     }
+    },
+    {
+     "text": "جالبه، نه؟ چشم ما و چشم اختاپوس از بیرون شبیه همن، ولی از دو راه کاملا جدا ساخته شدن.",
+     "say": "جالِبه، نه؟ چِشمِ ما و چِشمِ اُختاپوس اَز بیرون شَبیهِ هَمَن، وَلی اَز دو راهِ کامِلاً جُدا ساخته شُدَن.",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "345469",
+       "url": "https://cdn.pixabay.com/video/2026/04/09/345469_small.mp4",
+       "checked": "an orange octopus resting among reef rocks, its eye visible"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "title": "تست نقطه‌ی کور",
+   "layer": "game",
+   "beats": [
+    {
+     "text": "خب، قولمو یادت هست؟ یه کاغذ سفید بردار. سمت چپش یه ضربدر بکش، یه کم اون‌ورتر، سمت راستش یه نقطه‌ی پررنگ.",
+     "say": "خُب، قولَمو یادِت هَست؟ یه کاغَذِ سِفید بَردار. سَمتِ چَپِش یه ضَربدَر بِکِش، یه کَم اون‌وَرتَر، سَمتِ راستِش یه نُقطه‌یِ پُررَنگ.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1558811",
+        "url": "https://pixabay.com/get/gcb5913447f6f1b0f6882163d263c2a72bd9bb4793caeb3ecd1061d733110d20dead9fa9ed9382508ac02ee08e6baff8bf1590cf7ab65d56625fef7998ecd90ee_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/notepad-sketch-pad-sketchbook-empty-1558811/",
+        "checked": "blank white sketch pad with a pencil on a dark wooden table",
+        "caption": "کاغذ سفید"
+       },
+       {
+        "provider": "pixabay",
+        "id": "2465910",
+        "url": "https://pixabay.com/get/g0b1d93a5e67518a50ea2e4b1bd3dbf34cb2c838dbae7fc01b5083e239f34732b7cd2585bb33f476e6d94e5e423c7c8d6325506d6b7c20c6284850a19c3e7d4f9_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/notebook-pencils-notes-write-2465910/",
+        "checked": "white spiral notepad with three pencils next to it"
+       }
+      ]
+     },
+     "rehook": true,
+     "sfx": "whoosh"
+    },
+    {
+     "text": "حالا چشم چپتو ببند. با چشم راست فقط به ضربدر نگاه کن و کاغذو آروم به صورتت نزدیک و دور کن.",
+     "say": "حالا چِشمِ چَپِتو بِبَند. با چِشمِ راست فَقَط به ضَربدَر نِگاه کُن و کاغَذو آروم به صورَتِت نَزدیک و دور کُن.",
+     "visual": {
+      "type": "keyword",
+      "text": "چشم چپ بسته، نگاه به ضربدر",
+      "highlight": "ضربدر"
+     }
+    },
+    {
+     "text": "یه جایی… نقطه یهو غیب می‌شه! تبریک، الان نقطه‌ی کور خودتو پیدا کردی.",
+     "say": "یه جایی… نُقطه یِهو غِیب می‌شه! تَبریک، اَلان نُقطه‌یِ کورِ خودِتو پِیدا کَردی.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1209781",
+        "url": "https://pixabay.com/get/gf002afdce2aa306826d26ee69fbba5b0a36d50f59a4b1a9e78f99d8d17980e972bddb72f948648024f9cd73d7b382e994f1017af50c23d706f10076428d45dfe_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/drawing-pad-note-pad-blank-pad-1209781/",
+        "checked": "a plain blank white sheet of paper on a wooden table"
+       }
+      ]
+     },
+     "sfx": "pop"
+    },
+    {
+     "text": "حالا معما: وقتی نقطه غیب می‌شه، جاش سیاه می‌بینی یا سفید؟ فکر کن…",
+     "say": "حالا مُعَمّا: وَقتی نُقطه غِیب می‌شه، جاش سیاه می‌بینی یا سِفید؟ فِکر کُن…",
+     "visual": {
+      "type": "keyword",
+      "text": "سیاه یا سفید؟",
+      "highlight": "سفید"
+     },
+     "rehook": true,
+     "sfx": "tick"
+    },
+    {
+     "text": "جواب: سفید! یا هر رنگی که کاغذت داره. چون مغزت جای خالی رو با رنگ دور و برش پر می‌کنه.",
+     "say": "جَواب: سِفید! یا هَر رَنگی که کاغَذِت داره. چون مَغزِت جایِ خالی رو با رَنگِ دَور و بَرِش پُر می‌کُنه.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1209781",
+        "url": "https://pixabay.com/get/gf002afdce2aa306826d26ee69fbba5b0a36d50f59a4b1a9e78f99d8d17980e972bddb72f948648024f9cd73d7b382e994f1017af50c23d706f10076428d45dfe_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/drawing-pad-note-pad-blank-pad-1209781/",
+        "checked": "blank white sheet of paper",
+        "caption": "سفید"
+       },
+       {
+        "provider": "pixabay",
+        "id": "2062057",
+        "url": "https://pixabay.com/get/gabe6eb628385e9790e4b6c5c3b8ca1b6d92280eb24f7aeafac317773f7eb91670f43d2aca1f6f0a478f1137d5910dc1b5d1c3d1e74fb60a22568daa2c0e71c9f_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/brain-mind-psychology-idea-drawing-2062057/",
+        "checked": "brain drawing, half line art and half bright colour splashes"
+       }
+      ]
+     },
+     "sfx": "reveal"
+    }
+   ]
+  },
+  {
+   "title": "سه نکته",
+   "layer": "summary",
+   "beats": [
+    {
+     "text": "پس یادت باشه: یک، جایی که عصب بینایی از چشم بیرون می‌ره گیرنده‌ی نور نداره. دو، مغزت جای خالی رو با حدس پر می‌کنه. سه، اختاپوس اصلا نقطه‌ی کور نداره!",
+     "say": "پَس یادِت باشه: یِک، جایی که عَصَبِ بینایی اَز چِشم بیرون می‌ره گیرَنده‌یِ نور نَداره. دو، مَغزِت جایِ خالی رو با حَدس پُر می‌کُنه. سه، اُختاپوس اَصلاً نُقطه‌یِ کور نَداره!",
+     "visual": {
+      "type": "list",
+      "text": "سه نکته",
+      "items": [
+       "جای عصب بینایی: بدون گیرنده‌ی نور",
+       "مغز جای خالی رو با حدس پر می‌کنه",
+       "اختاپوس نقطه‌ی کور نداره"
+      ]
+     },
+     "sfx": "pop"
+    }
+   ]
+  },
+  {
+   "title": "سفر بعدی",
+   "layer": "cta",
+   "beats": [
+    {
+     "text": "تو کومندی هم کوروش، میا و ایمان هر بار یه راز تازه کشف می‌کنن. اپ کومندی به‌زودی میاد!",
+     "say": "تو کومَندی هَم کوروش، میا و ایمان هَر بار یه رازِ تازه کَشف می‌کُنَن. اَپِ کومَندی بِه‌زودی میاد!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "6583691",
+        "url": "https://pixabay.com/get/gc6b21b6edccb225f9afd9591ec96833fbedfedd0d3bb9d3756011347806225cfc65a2b780f496aed3c2496dacc59a1d99ba09b4f2b37ce633b0250074a8821a0_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/map-compass-journey-treasure-map-6583691/",
+        "checked": "hand-drawn treasure map with a compass rose, islands, a ship and a dotted path"
+       },
+       {
+        "provider": "pixabay",
+        "id": "4896141",
+        "url": "https://pixabay.com/get/g540f069c34fbb0cd8b05457d9ac20933664e3d6076f9d13044d24ae5c16a03144a0bc3adaff67c33d0c8dcf78a46afc7c2fa7a35b16b4a8351c176eaf0a46922_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/vintage-map-compass-atlas-coins-4896141/",
+        "checked": "old compass, a key and a coin lying on an old map"
+       }
+      ]
+     }
+    },
+    {
+     "text": "حالا تو بگو: تستو امتحان کردی؟ نقطه تو چند سانتی صورتت غیب شد؟ تو کامنتا بنویس، کانالو سابسکرایب کن و این ویدیو رو به یه دوست هم نشون بده!",
+     "say": "حالا تو بِگو: تِستو اِمتِحان کَردی؟ نُقطه تو چَند سانتیِ صورَتِت غِیب شُد؟ تو کامِنتا بِنِویس، کانالو سابسکرایب کُن و این ویدیو رو به یه دوست هَم نِشون بِده!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1173863",
+        "url": "https://pixabay.com/get/ga8350804ad986c0e2fe5b5262a15104476f7e34e3566a532d037b8db7b95c8e5108f3ba35cf28a5a7b63d311991e77eb07945d83fa2755877215d0c53392ce9c_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/eye-blue-eye-iris-pupil-eyeball-1173863/",
+        "checked": "close-up of a bright blue human eye"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "critic": {
+  "passed": true,
+  "score": 8.3,
+  "notes": [
+   "Round 1: missed homograph دور (around) in three beats -> marked دَور; 'far' reading kept unmarked in نزدیک و دور کن. Hashtags cut to 3 (validator).",
+   "Facts checked against sources: optic disc has no photoreceptors; ~1-1.2 million optic-nerve fibres; disc lies toward the nose (anatomists' observation that prompted Mariotte); Mariotte, France, 1668 (~360 years ago); blind spot ~5.2-5.5 deg wide vs 0.5 deg full moon -> ~10 moons across; other eye covers each blind spot; brain fills in from surroundings; octopus retina everted, photoreceptors face the light -> no blind spot.",
+   "Story detail (two marks placed in front of them, Mia steps back) is a light dramatisation of Mariotte's documented two-spot experiment; no invented numbers.",
+   "Open loops: home test (set at ~5 s, paid off in the game scene) and the sea animal without a blind spot (paid off with the octopus). Re-hooks at beats 2, 10, 18, 24, 25, 30, 33 (gaps under 200 words).",
+   "Visuals: 0 short_clip, 2 checked stock clips (octopus with visible eye), 18/37 collages, 4/37 text cards; no 3 identical non-video types in a row; eye photos are close-ups only, no faces.",
+   "Test instructions are correct: cross on the left, dot on the right, left eye closed, right eye fixes the cross -> dot falls in the right eye's temporal blind spot.",
+   "Soft: some pictures reused across scenes (paper, fundus, eye close-ups); characters fade out after the story scene."
+  ]
+ }
+}

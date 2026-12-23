@@ -283,7 +283,7 @@ def _line_cuts(g, gc, wav, ck, audio, lines, c):
         return []
     side = ck.with_suffix('.starts.json')
     starts = None
-    if side.exists() and ck.exists() and side.stat().st_size:
+    if side.exists() and side.stat().st_size:               # written by _verify_starts for this take
         try: starts = json.loads(side.read_text(encoding='utf-8'))
         except Exception: starts = None
     if starts is None:
@@ -304,6 +304,47 @@ def _line_cuts(g, gc, wav, ck, audio, lines, c):
     return cuts
 
 
+def extra_seconds(starts, lines, total, slack=10.0):
+    """Independent of the pronunciation verdict: seconds of speech that is not in the script, judged from the line start
+    times. 0.0 = clean, None = the times are unusable. Catches a late first line and a line that lasts far too long
+    (Dec 2026: ~35 s of English directions were approved by the check model and published)."""
+    if not starts or len(starts) != len(lines) or starts[0] < 0 or starts[-1] >= total or any(b <= a for a, b in zip(starts, starts[1:])):
+        return None
+    if starts[0] > 3.0:
+        return starts[0]
+    durs = np.diff(list(starts) + [total])
+    letters = np.array([max(1, len(t.replace(' ', ''))) for t in lines], dtype=float)
+    over = float(np.max(durs - letters * np.median(durs / letters)))
+    return over if over > slack else 0.0
+
+
+def _verify_starts(g, gc, wav, ck, lines, c):
+    """Time the lines and return an issue when the audio holds unscripted speech or cannot be verified, else None.
+    The accepted times are stored next to the cached take, so cutting needs no second request."""
+    side = ck.with_suffix('.starts.json')
+    total = len(_load(wav)[0]) / SR
+    if side.exists() and ck.exists():
+        try:
+            if extra_seconds(json.loads(side.read_text(encoding='utf-8')), lines, total) == 0.0:
+                return None
+        except Exception:
+            pass
+    side.unlink(missing_ok=True)
+    for m in [gc.get('check_model')] + gc.get('check_fallback_models', []):
+        try:
+            starts = g.line_starts(wav, lines, model=m)
+        except Exception as e:
+            print('line timing failed', m, str(e)[:120], file=sys.stderr); continue
+        extra = extra_seconds(starts, lines, total)
+        if extra is None:
+            print(f'chunk {c}: unusable line timing from {m}', file=sys.stderr); continue
+        if extra:
+            return {'word': '(extra speech)', 'heard': f'about {extra:.0f}s that is not in the script', 'note': f'line timing by {m}'}
+        side.parent.mkdir(parents=True, exist_ok=True); side.write_text(json.dumps(starts), encoding='utf-8')
+        return None
+    return {'word': '(unverified)', 'heard': 'no usable line timing', 'note': 'extra speech cannot be ruled out'}
+
+
 def _gemini_all(says, seg, out_dir):
     """Voice the episode in a few large Gemini requests (free tier: ~10 requests/day per model), let Gemini listen back to
     each chunk, re-voice a chunk with a mispronounced word (max `retries`), still wrong -> the episode fails. A chunk that
@@ -322,9 +363,18 @@ def _gemini_all(says, seg, out_dir):
         if not use_cache:
             for f in (ck, ck.with_suffix('.starts.json'), wav):
                 f.unlink(missing_ok=True)
+        lines = [says[i] for i in idx]
         if ck.exists():                                    # a take that already passed the check: no TTS/check quota
-            shutil.copyfile(ck, wav); print(f'chunk {c}: approved take from cache', file=sys.stderr)
-            return wav, ck, []
+            shutil.copyfile(ck, wav)
+            bad = _verify_starts(g, gc, wav, ck, lines, c)
+            if bad is None:
+                print(f'chunk {c}: approved take from cache', file=sys.stderr)
+                return wav, ck, []
+            print(f'chunk {c}: cached take rejected: {bad}', file=sys.stderr)
+            if bad['word'] == '(unverified)':              # models busy or out of quota: keep the take for the next run
+                return wav, ck, [bad]
+            for f in (ck, wav):
+                f.unlink(missing_ok=True)
         best, avoid = None, set()                          # avoid: TTS models that added their own speech to this chunk
         for rnd in range(int(gc.get('retries', 1)) + 1):
             if rnd or not wav.exists():
@@ -346,6 +396,9 @@ def _gemini_all(says, seg, out_dir):
             if res is None:
                 raise RuntimeError('pronunciation check unavailable (all check models failed)')
             issues = [x for x in (res.get('issues') or []) if not _register_only(x)]
+            if not issues:                                 # the check model alone has approved takes with extra speech
+                bad = _verify_starts(g, gc, wav, ck, lines, c)
+                issues = [bad] if bad else []
             print(f'chunk {c} round {rnd}: {len(idx)} beats, issues {issues}', file=sys.stderr)
             if best is None or len(issues) < best[0]:      # keep the cleanest take of this chunk
                 best = (len(issues), issues); shutil.copyfile(wav, wav.with_suffix('.best.wav'))
