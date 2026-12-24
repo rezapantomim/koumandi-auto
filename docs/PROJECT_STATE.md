@@ -62,3 +62,6 @@
 - 2026-12-04: Antikythera failed three times. Run 1: Antikythera mispronounced. Run 2: colloquial/formal swaps. Run 3: the daily TTS quota ran out, because every run re-voices every chunk. It moves to Sat 5 Dec; Venus stays Sun 6 Dec. Builds start after the 08:00Z quota reset. The checker now ignores register swaps and keeps the best take of each chunk.
 
 - 2026-12-08: The owner decided to keep 4 longs a week (Sat/Mon/Wed/Fri) plus 1 Short a day. No daily long.
+
+- 2026-12-24 OWNER RULE: no day without a video. Any build/upload problem or upload limit -> alert the owner at once (Telegram) with title, caption, tags and file; the owner uploads by hand. After a manual upload remove the item from queue/ (else it is uploaded twice). Code: pipeline/notify.py, pipeline/guard.py, workflow Guard (twice a day).
+- 2026-12-23: TTS model order is now 3.1-flash-tts-preview first (3.8-flash-tts adds unscripted speech); line timing must confirm every voice chunk, otherwise no upload.

@@ -191,7 +191,18 @@ def main():
             report.append(f'🧪 TEST (not uploaded): {ep["id"]} built OK, {secs // 60:.0f}:{secs % 60:02.0f} - video in the run artifacts'); continue
         from . import youtube
         title = ep['upload']['title'] + (' #Shorts' if ep['kind'] == 'short' and '#shorts' not in ep['upload']['title'].lower() else '')
-        vid = youtube.upload(yt, final, ep, title, desc, ep['upload']['tags'])
+        try:
+            vid = youtube.upload(yt, final, ep, title, desc, ep['upload']['tags'])
+        except Exception as e:                           # owner rule: tell the owner at once, with the finished file
+            traceback.print_exc()
+            keep = WORK / 'manual' / ep['id']; keep.mkdir(parents=True, exist_ok=True)
+            for x in (final, thumb, out / 'upload.json'):
+                if x and pathlib.Path(x).exists():
+                    shutil.copy(x, keep)
+            link = f'https://github.com/{os.environ.get("GITHUB_REPOSITORY", "")}/actions/runs/{os.environ.get("GITHUB_RUN_ID", "")}'
+            notify.manual(ep['id'], notify.reason(e), title, desc, ep['upload']['tags'], ep['publish_at'] + ' (UTC)',
+                          f'{link} ← بخش Artifacts ← manual-upload (چند دقیقه بعد آماده می‌شود)')
+            report.append(f'❌ {ep["id"]}: آپلود نشد: {notify.reason(e)}'); continue
         thumb_ok = youtube.set_thumb(yt, vid, thumb) if thumb else None
         if ep.get('replaces'):                           # a fixed re-upload: keep the broken one private (not deleted)
             try:
@@ -230,7 +241,9 @@ def main():
     if q < 3 and not a.dry_run:
         report.append(f'⚠️ queue has only {q} episodes left - the weekly writer must run')
     if report:
-        msg = 'KOUMANDI\n' +'\n'.join(report); print(msg); notify.send(msg)
+        msg = 'KOUMANDI\n' + '\n'.join(report); print(msg)
+        if any(r.startswith(('❌', '⚠️', '⏸')) for r in report):       # only problems: no message on a normal day
+            notify.send(msg)
     else:
         print('nothing due')
     if any(r.startswith('❌') for r in report):
@@ -238,4 +251,8 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    try:
+        main()
+    except Exception as e:                               # e.g. dead YouTube token: never fail silently
+        notify.send(f'❌ KOUMANDI: اجرای Publish متوقف شد: {type(e).__name__}: {notify.reason(e)}')
+        raise

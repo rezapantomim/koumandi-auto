@@ -12,6 +12,7 @@ Caption format (all optional):
 A caption line "#نه_یوتیوب" (or #no_youtube) skips that post.
 """
 import datetime as dt, os, pathlib, re, requests
+from . import notify
 from .common import CFG, ROOT, load, save, sh, duration
 
 INBOX = 'data/shorts_inbox.json'
@@ -105,7 +106,7 @@ def poll():
         if p.get('photo'):
             parts['cover'] = p['photo'][-1]['file_id']
         txt = _unlabel(p.get('caption') or p.get('text') or '')
-        if _has_words(txt) and not txt.startswith('/'):
+        if _has_words(txt) and not txt.startswith(('/', '🔔')):     # 🔔 = our own alerts (notify.MARK)
             parts['caption'] = txt
         if not parts:
             continue
@@ -215,7 +216,12 @@ def publish_due(yt, hist, left, dry=False):
                 out.append(f'🧪 {sid}: {title} ({secs:.0f}s) - not uploaded'); continue
             slot_day, slot_at = slots[0]
             ep = {'id': sid, 'kind': 'short', 'publish_at': slot_at.strftime('%Y-%m-%dT%H:%M:%SZ')}
-            vid = youtube.upload(yt, mp4, ep, title + ' #Shorts', desc, tags)
+            try:
+                vid = youtube.upload(yt, mp4, ep, title + ' #Shorts', desc, tags)
+            except Exception as e:
+                notify.manual(sid, notify.reason(e), title + ' #Shorts', desc, tags,
+                              f'{slot_day} ساعت {CFG["schedule"]["short_time_local"]} تهران', 'همان ویدیو در کانال تلگرام')
+                out.append(f'❌ {sid}: آپلود نشد: {notify.reason(e)}'); break
             thumb = youtube.set_thumb(yt, vid, cover) if cover else None
             try:
                 youtube.add_to_playlist(yt, vid, 'short')

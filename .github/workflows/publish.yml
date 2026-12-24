@@ -91,6 +91,15 @@ jobs:
           path: work/tts-cache
           key: tts-${{ github.run_id }}
 
+      - name: Finished video for a manual upload (when YouTube refused it)
+        if: failure()
+        uses: actions/upload-artifact@v5
+        with:
+          name: manual-upload
+          path: work/manual/
+          if-no-files-found: ignore
+          retention-days: 5
+
       - name: Preview files (dry runs)
         if: always() && github.event_name == 'workflow_dispatch' && inputs.dry_run
         uses: actions/upload-artifact@v5

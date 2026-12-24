@@ -1,0 +1,31 @@
+name: Guard
+
+on:
+  schedule:
+    - cron: '7 9 * * *'      # ~12:37 Tehran
+    - cron: '22 12 * * *'    # ~15:52 Tehran: still time to upload by hand before 17:00 / 19:00
+  workflow_dispatch:
+    inputs:
+      message:
+        description: 'Optional: send only this text to the owner in Telegram'
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  guard:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.12' }
+      - run: pip install -q requests
+      - name: Check today and tomorrow
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_SOURCE_CHAT: ${{ secrets.TELEGRAM_SOURCE_CHAT }}
+          MESSAGE: ${{ inputs.message }}
+        run: python -m pipeline.guard "$MESSAGE"
