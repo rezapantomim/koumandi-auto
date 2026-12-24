@@ -20,7 +20,7 @@ def problems(now, hist, queue, inbox, sc):
     out, due = [], []
     for d, name in ((0, 'امروز'), (1, 'فردا')):
         day = now.astimezone(tz).date() + dt.timedelta(days=d)
-        up = [e for e in hist if e.get('video_id') not in requeued and day_of(e['publish_at']) == day]
+        up = [e for e in hist if e.get('video_id') not in requeued and (e.get('publish_at') or e.get('uploaded_at')) and day_of(e.get('publish_at') or e['uploaded_at']) == day]
         longs, shorts = [e for e in up if e['kind'] == 'long'], [e for e in up if e['kind'] == 'short']
         q = [e for e in queue if day_of(e['publish_at']) == day]
         if q and d == 0:
