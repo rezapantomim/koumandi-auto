@@ -40,7 +40,15 @@ def main():
     if len(sys.argv) > 1 and sys.argv[1].strip():
         sys.exit(0 if notify.send(sys.argv[1]) else 1)
     queue = [load(f) for f in sorted((ROOT / 'queue').glob('*.json'))]
-    lines, due = problems(dt.datetime.now(dt.timezone.utc), load('data/history.json', {'episodes': []})['episodes'], queue,
+    hist = load('data/history.json', {'episodes': []})['episodes']
+    try:                                                 # the channel itself knows the owner's manual uploads too
+        from . import youtube
+        hist = youtube.on_channel(youtube.client())
+        for v in sorted(hist, key=lambda v: v['publish_at'])[-16:]:
+            print(v['publish_at'], v['kind'], 'scheduled' if v['scheduled'] else 'public', v['video_id'], v['title'][:60])
+    except (Exception, SystemExit) as e:
+        print('guard: channel not readable, using data/history.json:', type(e).__name__, str(e)[:150])
+    lines, due = problems(dt.datetime.now(dt.timezone.utc), hist, queue,
                           load('data/shorts_inbox.json', {'items': []})['items'], CFG['schedule'])
     if not lines:
         print('guard: today and tomorrow are covered'); return

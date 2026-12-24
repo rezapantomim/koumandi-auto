@@ -172,14 +172,14 @@ def package(item):
     return title, desc, list(dict.fromkeys(tags))[:20]
 
 
-def short_slots(hist, now=None):
+def short_slots(hist, now=None, busy=()):
     """Free daily Short slots (schedule.short_time_local, Tehran) from today up to short_days_ahead days, oldest first.
-    A slot counts as taken when history has a Short with that `slot`. Today's slot only if it is still > 20 min away."""
+    A slot counts as taken when history has a Short with that `slot` or the day is in `busy` (Shorts uploaded by hand). Today's slot only if it is still > 20 min away."""
     from zoneinfo import ZoneInfo
     sc = CFG['schedule']; tz = ZoneInfo(sc['timezone'])
     now = now or dt.datetime.now(dt.timezone.utc)
     h, m = map(int, sc['short_time_local'].split(':'))
-    taken = {e.get('slot') for e in hist['episodes'] if e.get('kind') == 'short'}
+    taken = {e.get('slot') for e in hist['episodes'] if e.get('kind') == 'short'} | set(busy)
     out = []
     for d in range(int(sc.get('short_days_ahead', 2))):          # today .. today + short_days_ahead - 1, never further
         day = (now.astimezone(tz) + dt.timedelta(days=d)).date()
@@ -194,7 +194,16 @@ def publish_due(yt, hist, left, dry=False):
     = the slot time (exactly 17:00 Tehran), so GitHub's cron delays never matter. Returns report lines."""
     from . import youtube
     inbox = load(INBOX, {'items': []}); out = []
-    slots = short_slots(hist)
+    busy = set()
+    if yt is not None:
+        try:
+            from zoneinfo import ZoneInfo
+            tz = ZoneInfo(CFG['schedule']['timezone'])
+            busy = {dt.datetime.fromisoformat(v['publish_at'].replace('Z', '+00:00')).astimezone(tz).date().isoformat()
+                    for v in youtube.on_channel(yt) if v['kind'] == 'short'}
+        except Exception as e:
+            print('channel schedule not readable:', str(e)[:150])
+    slots = short_slots(hist, busy=busy)
     now_ts = dt.datetime.now(dt.timezone.utc).timestamp()
     ready = lambda x: x['status'] == 'new' or (x['status'] == 'wait' and now_ts - x.get('got', x['date']) > WAIT_HOURS * 3600)
     for i in sorted((x for x in inbox['items'] if ready(x)), key=lambda x: x['date']):

@@ -3,7 +3,7 @@
 Credentials: env YT_TOKEN_JSON = {"client_id","client_secret","refresh_token","token_uri"} made once by tools/yt_auth.py.
 The Google Cloud OAuth app must be in "In production" mode, otherwise the refresh token dies after 7 days.
 """
-import datetime as dt, json, os, socket, ssl, sys, time
+import datetime as dt, json, os, re, socket, ssl, sys, time
 from google.oauth2.credentials import Credentials
 from google.auth.transport.requests import Request
 from googleapiclient.discovery import build
@@ -61,6 +61,26 @@ def _send(req, waits=(10, 30, 60, 120, 240, 300, 300)):
             print(f'upload interrupted ({type(e).__name__}: {str(e)[:120]}), resuming in {waits[fails]}s', file=sys.stderr)
             time.sleep(waits[fails]); fails += 1
     return resp
+
+
+def on_channel(yt):
+    """The newest 50 uploads that are public or scheduled, as history-like entries - also what the owner uploaded by hand.
+    Private videos without a publish time are left out. Costs 3 quota units."""
+    up = yt.channels().list(part='contentDetails', mine=True).execute(num_retries=3)['items'][0]['contentDetails']['relatedPlaylists']['uploads']
+    ids = [i['contentDetails']['videoId'] for i in
+           yt.playlistItems().list(part='contentDetails', playlistId=up, maxResults=50).execute(num_retries=3)['items']]
+    out = []
+    for v in yt.videos().list(part='status,snippet,contentDetails', id=','.join(ids)).execute(num_retries=3)['items'] if ids else []:
+        st = v['status']
+        at = st.get('publishAt') or (v['snippet']['publishedAt'] if st['privacyStatus'] == 'public' else None)
+        if not at:
+            continue
+        m = re.fullmatch(r'P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?', v['contentDetails'].get('duration', 'PT0S'))
+        d, h, mi, s = (int(x or 0) for x in m.groups()) if m else (0, 0, 0, 0)
+        secs = ((d * 24 + h) * 60 + mi) * 60 + s
+        out.append({'video_id': v['id'], 'title': v['snippet']['title'], 'publish_at': at, 'seconds': secs,
+                    'kind': 'short' if secs <= 180 else 'long', 'scheduled': bool(st.get('publishAt'))})
+    return out
 
 
 def unschedule(yt, vid):
