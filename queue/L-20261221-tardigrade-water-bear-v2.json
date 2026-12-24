@@ -1,0 +1,923 @@
+{
+ "id": "L-20261221-tardigrade-water-bear-v2",
+ "replaces": "N_Cj-6-O7-U",
+ "kind": "long",
+ "topic_id": "T13",
+ "publish_at": "2026-12-27T15:30:00Z",
+ "playlist": "long",
+ "thumb_text": "خرس نابودنشدنی؟",
+ "thumb_highlight": "نابودنشدنی",
+ "upload": {
+  "title": "خرس آبی: جونوری که از فضا زنده برگشت! 🐻🔬",
+  "description": "یه جونور نیم‌میلی‌متری که خشک می‌شه، سی سال تو فریزر می‌مونه، حتی ده روز تو فضای باز دووم میاره و باز زنده می‌شه! با کوروش، میا و ایمان یه قطره آب خزه رو زیر میکروسکوپ ببین، با خرس آبی (تاردیگرید) آشنا شو و بفهم نقطه‌ضعف عجیبش چیه.\n\n{CHAPTERS}\n\nمنابع:\nESA: Tiny animals survive exposure to space (FOTON-M3, 2007): https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Research/Tiny_animals_survive_exposure_to_space\nNational Geographic: Tardigrades become first animals to survive vacuum of space: https://www.nationalgeographic.com/science/article/tardigrades-become-first-animals-to-survive-vacuum-of-space\nTsujimoto, Imura & Kanda 2016, Cryobiology (ScienceDaily): tardigrades revived after more than 30 years frozen: https://www.sciencedaily.com/releases/2016/02/160216104552.htm\nNature News 2016: Tardigrade protein helps human DNA withstand radiation: https://www.nature.com/news/tardigrade-protein-helps-human-dna-withstand-radiation-1.20648\nNeves et al. 2020, Scientific Reports: thermotolerance of tardigrades: https://pmc.ncbi.nlm.nih.gov/articles/PMC6952461/\n\n#کومندی #دانستنی #خرس_آبی",
+  "tags": [
+   "کومندی",
+   "خرس آبی",
+   "تاردیگرید",
+   "تاردیگرادا",
+   "جونور نابودنشدنی",
+   "حیوانات عجیب",
+   "زیر میکروسکوپ",
+   "دانستنی",
+   "علم برای نوجوانان",
+   "زیست شناسی",
+   "فضا",
+   "بازی آموزشی",
+   "کوروش میا ایمان",
+   "tardigrade",
+   "water bear",
+   "tardigrades in space",
+   "moss piglet",
+   "koumandi"
+  ],
+  "hashtags": [
+   "#کومندی",
+   "#دانستنی",
+   "#خرس_آبی"
+  ],
+  "pinned_comment": "جواب معما رو درست گفتی؟ 🐻 حالا بگو: اگه می‌تونستی یکی از قدرتای خرس آبی رو داشته باشی، کدومو انتخاب می‌کردی؟ خشک شدن و دوباره زنده شدن، تحمل سرما، یا سفر به فضا؟ 👇"
+ },
+ "sources": [
+  {
+   "title": "ESA: Tiny animals survive exposure to space: dried tardigrades flew on FOTON-M3 (September 2007) and were exposed to open space in low Earth orbit; vacuum alone did little harm, most UV-exposed ones died but a few survived, survivors reproduced",
+   "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Research/Tiny_animals_survive_exposure_to_space"
+  },
+  {
+   "title": "National Geographic (2008): Tardigrades become first animals to survive vacuum of space (Jönsson et al., Current Biology 2008; about 10 days of exposure; UV-unshielded animals mostly died)",
+   "url": "https://www.nationalgeographic.com/science/article/tardigrades-become-first-animals-to-survive-vacuum-of-space"
+  },
+  {
+   "title": "ScienceDaily / NIPR (2016): Tsujimoto, Imura & Kanda, Cryobiology: moss collected in Antarctica in November 1983, stored at -20 °C, thawed in 2014; two tardigrades and one egg revived, one animal reproduced repeatedly",
+   "url": "https://www.sciencedaily.com/releases/2016/02/160216104552.htm"
+  },
+  {
+   "title": "Nature News (2016): Tardigrade protein helps human DNA withstand radiation: Dsup (Hashimoto et al., University of Tokyo, Nature Communications) cut X-ray damage in cultured human cells by about 40%",
+   "url": "https://www.nature.com/news/tardigrade-protein-helps-human-dna-withstand-radiation-1.20648"
+  },
+  {
+   "title": "Neves et al. 2020, Scientific Reports (University of Copenhagen): Ramazzottius varieornatus: 50% mortality temperature of active animals about 37.1 °C (37.6 °C acclimated); desiccated tuns: 82.7 °C after 1 h, 63.1 °C after 24 h",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6952461/"
+  },
+  {
+   "title": "Wikipedia: Tardigrade: eight legs, usually about 0.5 mm long when adult; first described by J. A. E. Goeze in 1773 as 'little water bear'; over 1,300 species; found from mountain tops to the deep sea and Antarctica; tun state (anhydrobiosis), revive on rehydration",
+   "url": "https://en.wikipedia.org/wiki/Tardigrade"
+  }
+ ],
+ "from_shorts": [
+  "TG-214"
+ ],
+ "pronunciation_checked": [
+  "خِرس (bear) everywhere: خِرسِ آبی، خِرسا، خِرس آبی‌هایِ سَرحال",
+  "خَزه (moss); خُشک (dry); گُلوله (ball); چُروک; تَر/خیس",
+  "عِلمی (scientific), not عَلَم: اِسمِ عِلمیش",
+  "تُخم (egg); بَچّه‌دار; مُردَن (to die), not مَرد",
+  "سَرحال; سَر و پا (head), not سِرّ; سَرِ وَقتِش",
+  "تان (tun) – said as one word, written in quotes on first use",
+  "مَکث (pause); دُکمه; سِپَر; تابِش; خَلَأ; فَرابَنَفش; اَشِعّه‌یِ ایکس; پِروتِئین; سِلول",
+  "گَرما / گَرم (heat), not گِرم; دَما; دَرَجه; مَنفی",
+  "قَدِّ (size) with tashdid; کُلُفتی; مَغزِ اُتود",
+  "باد می‌کُنه (swells) – same spelling as wind, context makes it clear",
+  "names: تاردیگِرید، دی‌ساپ، دی‌اِن‌اِی، کُپِنهاگ، دانمارک، ژاپُنی، اُروپایی، آلمانی، جُنوبگان، کوروش، میا، ایمان، اَپِ کومَندی",
+  "numbers: نیم میلی‌مِتر، دویست و پَنجاه، هِزار و سیصَد، هِزار و نُهصَد و هَشتاد و سه، مَنفیِ بیست، سی سال، دو هِزار و چَهارده، دو هِزار و هَفت، دَه روز، چِهِل دَرصَد، سی و هَفت، شَصت و سه",
+  "ezafe kasra marked: خِرسِ آبی، سَفَرِ کومَندی، جَنگَلِ پُر اَز خَزه، خَزه‌یِ خیس، دُنیایِ کامِل، آبِ خَزه، شیشه‌یِ میکروسکوپ، پُشتِ میکروسکوپ، خِرسِ کوچولو، اِسمِ عِلمیش، کُلُفتیِ مَغزِ اُتود، طَبیعَت‌شِناسِ آلمانی، بالایِ کوه‌ها، تَهِ اُقیانوس، قِسمَتِ عَجیبِ ماجَرا، هَمه‌یِ آبِ بَدَنِش، گُلوله‌یِ کوچیک، دُکمه‌یِ مَکث، گُروهِ ژاپُنی، دَمایِ مَنفیِ بیست، فَضایِ باز، خَلَأِ فَضا، نورِ فَرابَنَفشِ خورشید، رازِ این هَمه مُقاوِمَت، پِروتِئینِ مَخصوص، کِتابِ دَستورِ ساختِ بَدَن، آسیبِ تابِش، سِلول‌هایِ آدَم، اَشِعّه‌یِ ایکس، حالَتِ تان، دانِشگاهِ کُپِنهاگ، دَمایِ بَدَنِ خودِ تو، گَرمایِ شَصت و سه دَرَجه"
+ ],
+ "scenes": [
+  {
+   "title": "جونوری که از همه‌چی جون سالم به در می‌بره",
+   "layer": "hook",
+   "beats": [
+    {
+     "text": "فکر می‌کنی کدوم جونور می‌تونه خشک بشه، یخ بزنه، بره فضا… و باز زنده بمونه؟ یه خرس! ولی نه از اون خرسا که تو فکرته!",
+     "say": "فِکر می‌کُنی کُدوم جونوَر می‌تونه خُشک بِشه، یَخ بِزَنه، بِره فَضا… و باز زِنده بِمونه؟ یه خِرس! وَلی نه اَز اون خِرسا که تو فِکرِته!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "8702461",
+        "url": "https://pixabay.com/get/gd1edc3da0bfea7b56a35b605727fe2053041de9653a24c333660be3ee5fc9f1690fab55ffc21b0690a054f3ba8d8934d00c36f416ee20a973c084e679523d656_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/ai-generated-tardigrade-moss-piglet-8702461/",
+        "checked": "illustration of a green-brown tardigrade with stubby clawed legs walking on moss"
+       },
+       {
+        "provider": "pixabay",
+        "id": "8911643",
+        "url": "https://pixabay.com/get/gda82c2b12ceee1183ec51623a960a068c97d8f4223baa100b8ed512c59645a250f39a712d9baee2ba2828322c8332fa39f6bf2742e3ec1fb70e69383af193277_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/tardigrade-creature-cosmos-universe-8911643/",
+        "checked": "illustration of an orange tardigrade floating among stars and planets in space"
+       }
+      ]
+     },
+     "sfx": "riser"
+    },
+    {
+     "text": "آخر ویدیو می‌گم این قهرمان کوچولو چه نقطه‌ضعف عجیبی داره؛ یه چیزی که همین الان تو بدن خود تو هم هست!",
+     "say": "آخَرِ ویدیو می‌گَم این قَهرَمانِ کوچولو چه نُقطه‌ضَعفِ عَجیبی داره؛ یه چیزی که هَمین اَلان تو بَدَنِ خودِ تو هَم هَست!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "8085648",
+        "url": "https://pixabay.com/get/g6b4a23f6deef83c3d5824f9b8c4f9ff1d445f75d4bad4d05e92503164913016ba02803a551e1ecfcc2e43881901ef0c899489f4316edd9b35f2dd765748b2745_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/ai-generated-bug-virus-bacteria-8085648/",
+        "checked": "illustration of a pale blue-grey wrinkled tardigrade seen from the side, dark blue background"
+       }
+      ]
+     },
+     "rehook": true
+    },
+    {
+     "text": "اسمش خرس آبیه. بریم ببینیم چرا بهش می‌گن قهرمان نابودنشدنی!",
+     "say": "اِسمِش خِرسِ آبیه. بِریم بِبینیم چِرا بِهِش می‌گَن قَهرَمانِ نابودنَشُدَنی!",
+     "visual": {
+      "type": "title",
+      "text": "خرس آبی نابودنشدنی؟",
+      "highlight": "نابودنشدنی"
+     },
+     "sfx": "reveal"
+    }
+   ]
+  },
+  {
+   "title": "یه دنیا تو یه تیکه خزه",
+   "layer": "story",
+   "beats": [
+    {
+     "text": "کوروش، میا و ایمان تو سفر کومندی، یه روز بارونی رسیدن به یه جنگل پر از خزه.",
+     "say": "کوروش، میا و ایمان تو سَفَرِ کومَندی، یه روزِ بارونی رِسیدَن به یه جَنگَلِ پُر اَز خَزه.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1258845",
+        "url": "https://pixabay.com/get/g98010cc27344915f1b6a5e42c8d8b95dc52f4a6f9123b3f4336fca5fd98957cfd2ea5926a407edbf2c9f06abcc789d664aba4776f3bbd9570add1f19a9633192_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/forest-trees-fog-moss-forest-floor-1258845/",
+        "checked": "dark misty forest with tall trunks and a green moss-covered floor"
+       },
+       {
+        "provider": "pixabay",
+        "id": "4556170",
+        "url": "https://pixabay.com/get/geb671c8ce0b43f212952c110867523d9885c0d60038182eb3ade33578073ee5cc615bf2244b9a684f79371167b249d7a0f99c7335db87ecfb5aa98cfe99e357b_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/glass-ball-forest-nature-reflection-4556170/",
+        "checked": "a glass ball hanging under a mossy branch, reflecting the forest upside down"
+       }
+      ]
+     },
+     "sfx": "whoosh"
+    },
+    {
+     "text": "کوروش یه تیکه خزه‌ی خیس برداشت و گفت: «باورتون نمی‌شه، تو همین خزه یه دنیای کامل زندگی می‌کنه!»",
+     "say": "کوروش یه تیکه خَزه‌یِ خیس بَرداشت و گُفت: «باوَرِتون نِمی‌شه، تو هَمین خَزه یه دُنیایِ کامِل زِندِگی می‌کُنه!»",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "4574684",
+        "url": "https://pixabay.com/get/g2fda7b74617b5c7fb2028acc3c7b20b9ac90a8230fe4c54cf1166181ade9a2bd807971b230469cf22ed97a464220cdd6e36a2b4e75e2bc67b247a2b0c70d71fb_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/moss-drops-water-nature-wet-macro-4574684/",
+        "checked": "macro of wet moss with thin stems and a big water drop in golden light"
+       }
+      ]
+     }
+    },
+    {
+     "text": "ایمان چند قطره از آب خزه رو چکوند روی شیشه‌ی میکروسکوپ.",
+     "say": "ایمان چَند قَطره اَز آبِ خَزه رو چِکوند رویِ شیشه‌یِ میکروسکوپ.",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "262187",
+       "url": "https://cdn.pixabay.com/video/2025/03/03/262187_small.mp4",
+       "checked": "gloved hands placing a glass slide under the lenses of a microscope"
+      }
+     }
+    },
+    {
+     "text": "میا چشمشو گذاشت پشت میکروسکوپ و داد زد: «وای! یه خرس کوچولو با هشت تا پا!»",
+     "say": "میا چِشمِشو گُذاشت پُشتِ میکروسکوپ و داد زَد: «وای! یه خِرسِ کوچولو با هَشت تا پا!»",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "8702462",
+        "url": "https://pixabay.com/get/gd130f220323864d69cbe965220a8430b48f9ff5853b8b85426c30f2014e7993890e0e4e1586d99ab34ee904461c2a8ad5c64ac8ee55861c25a82d86c42be63c3_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/ai-generated-tardigrade-moss-piglet-8702462/",
+        "checked": "illustration of a plump green-orange tardigrade with clawed legs on moss, front view"
+       },
+       {
+        "provider": "pixabay",
+        "id": "8702470",
+        "url": "https://pixabay.com/get/gcb0cf454aadd8e3b2d1fabc0bd9935c368acd6c7044b2c72ce138d7cf28ada772e1d203d602c2eae6f908c3e47bd8b18f5e07666084da6a75ea3480e5d765878_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/ai-generated-tardigrade-moss-piglet-8702470/",
+        "checked": "illustration of a green tardigrade walking on reddish moss among tiny plants"
+       }
+      ]
+     },
+     "sfx": "pop"
+    },
+    {
+     "text": "اسم علمیش تاردیگریده. بیشتر خرسای آبی وقتی بزرگ می‌شن حدود نیم میلی‌مترن؛ قد کلفتی مغز اتود!",
+     "say": "اِسمِ عِلمیش تاردیگِریده. بیشتَرِ خِرسایِ آبی وَقتی بُزُرگ می‌شَن حُدودِ نیم میلی‌مِتَرَن؛ قَدِّ کُلُفتیِ مَغزِ اُتود!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "8090177",
+        "url": "https://pixabay.com/get/g1f094c89ef89368f3eea6cbb9b2cd3c2363a23ec0ab4b4af6e3e10aa7c88cd21be4fb46b08474e8d6b28c3a5a069d5669f1ea0f87a4aaf9d8c37df09e65b0639_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/ai-generated-monster-creature-8090177/",
+        "checked": "illustration of a round blue-grey tardigrade facing the camera, clawed feet visible"
+       }
+      ]
+     }
+    },
+    {
+     "text": "اولین بار حدود دویست و پنجاه سال پیش یه طبیعت‌شناس آلمانی دیدشون و اسمشونو گذاشت «خرس آبی کوچولو».",
+     "say": "اَوَّلین بار حُدودِ دویست و پَنجاه سالِ پیش یه طَبیعَت‌شِناسِ آلمانی دیدِشون و اِسمِشونو گُذاشت «خِرسِ آبیِ کوچولو».",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "385364",
+        "url": "https://pixabay.com/get/g3ab64f4e6207e1897d6c4949b3e9095f84f1abe7497525f26112a0e770f6b5676ec7d228412ac0cb34e03beca86e477da869c86a619c182abd5906185935a425_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/microscope-research-lab-laboratory-385364/",
+        "checked": "microscope objectives over a glass slide with a small green sample on it"
+       }
+      ]
+     }
+    },
+    {
+     "text": "تا حالا بیشتر از هزار و سیصد گونه‌شون پیدا شده؛ از بالای کوه‌ها تا ته اقیانوس، حتی تو جنوبگان!",
+     "say": "تا حالا بیشتَر اَز هِزار و سیصَد گونه‌شون پِیدا شُده؛ اَز بالایِ کوه‌ها تا تَهِ اُقیانوس، حَتّی تو جُنوبگان!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "3705346",
+        "url": "https://pixabay.com/get/g64e72a9dc22e6969c7e51ba53934b48882b0bb70a4eb367c4a4cedb91bc07d0b7a55017b444a085aaa75dce55398fae97145876841f4dfcd4d53d03661b9ecc6_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/hut-antarctic-observation-glacier-3705346/",
+        "checked": "a small red hut on dark rocks by the water in front of a huge Antarctic glacier",
+        "caption": "جنوبگان"
+       },
+       {
+        "provider": "pixabay",
+        "id": "8521240",
+        "url": "https://pixabay.com/get/g27cad244bcda7b31f7f055662a6f57e3cf02bebe8e12e613e596a56cba3557228d3d1536b6b511caf7460a102a9774617051e5084afed81a29cecac44831185c_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/polytrichum-moss-droplets-nature-8521240/",
+        "checked": "spiky green moss shoots covered in water droplets",
+        "caption": "خزه"
+       }
+      ]
+     }
+    },
+    {
+     "text": "ولی صبر کن… قسمت عجیب ماجرا تازه وقتی شروع می‌شه که آب خزه خشک بشه!",
+     "say": "وَلی صَبر کُن… قِسمَتِ عَجیبِ ماجَرا تازه وَقتی شُروع می‌شه که آبِ خَزه خُشک بِشه!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "5342049",
+        "url": "https://pixabay.com/get/g614c5067978b632230eac709e6ba28f6d9b7a2ca1aac089023e651650e5ec704014cf53acde7f757ea13390d1e39b182bfe7bdcce6c4797f3b875b34c7a6c927_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/soil-cracks-clay-earth-dry-desert-5342049/",
+        "checked": "beige dry clay ground covered in a fine network of cracks"
+       }
+      ]
+     },
+     "rehook": true
+    }
+   ]
+  },
+  {
+   "title": "دکمه‌ی مکث",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "ایمان پرسید: «اگه آب نباشه، این کوچولو که می‌میره، نه؟» کوروش گفت: «نه! نگاه کن چیکار می‌کنه.»",
+     "say": "ایمان پُرسید: «اَگه آب نَباشه، این کوچولو که می‌میره، نه؟» کوروش گُفت: «نه! نِگاه کُن چیکار می‌کُنه.»",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "9613656",
+        "url": "https://pixabay.com/get/g7106b4b91eec8cf5c67522881c9f2a2d666013041902f266b089fecd569c4068bf342b9d3ab364d7dc6f3f7532220de42bc91d4e18f7a68175a329e69f6951f9_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/ai-generated-bug-creature-nature-9613656/",
+        "checked": "illustration of a grey-green tardigrade crawling over brown-green moss, side view"
+       }
+      ]
+     }
+    },
+    {
+     "text": "وقتی جاش خشک می‌شه، سر و پاهاشو جمع می‌کنه، تقریبا همه‌ی آب بدنشو از دست می‌ده و می‌شه یه گلوله‌ی کوچیک و چروک.",
+     "say": "وَقتی جاش خُشک می‌شه، سَر و پاهاشو جَمع می‌کُنه، تَقریباً هَمه‌یِ آبِ بَدَنِشو اَز دَست می‌ده و می‌شه یه گُلوله‌یِ کوچیک و چُروک.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1395982",
+        "url": "https://pixabay.com/get/g0ff107d296abf9091c92e0bca80db6e02d7532aad2270086013f96c6b3bf7ea80875e3da67cd6e480993ae7d7b060110d2da7abb2e0c60d1b8df63c5e702137f_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/texture-cracks-structure-background-1395982/",
+        "checked": "pale whitish dried mud cracked into many plates",
+        "caption": "خشکی"
+       },
+       {
+        "provider": "pixabay",
+        "id": "8085646",
+        "url": "https://pixabay.com/get/gf627ef2a3f893dc8b03a3ad0ab9021f2fcca7c71c40c7a086cdf98aac21f547f7cd64de71a767fdc3e56debc3b8f5c597dedba37803b4362d94594d83f05bbd7_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/bug-creature-ai-generated-cells-8085646/",
+        "checked": "illustration of a pale white, very wrinkled tardigrade crouched low on the ground",
+        "caption": "چروک و جمع"
+       }
+      ]
+     }
+    },
+    {
+     "text": "به این گلوله می‌گن «تان». تو این حالت بدنش تقریبا خاموش می‌شه؛ نه غذا می‌خوره، نه تکون می‌خوره.",
+     "say": "به این گُلوله می‌گَن «تان». تو این حالَت بَدَنِش تَقریباً خاموش می‌شه؛ نه غَذا می‌خوره، نه تِکون می‌خوره.",
+     "visual": {
+      "type": "keyword",
+      "text": "حالت «تان»",
+      "highlight": "تان"
+     },
+     "sfx": "reveal"
+    },
+    {
+     "text": "انگار دکمه‌ی «مکث» زندگیشو زده باشه! می‌تونه سال‌ها همین‌جوری بمونه.",
+     "say": "اَنگار دُکمه‌یِ «مَکث» زِندِگیشو زَده باشه! می‌تونه سال‌ها هَمین‌جوری بِمونه.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "8085649",
+        "url": "https://pixabay.com/get/gc496c8034b42d2059c49c0a67ac905b4927136ce262999c23a9ebb1c2d8f8dba10d2b3330c5dfcaafef3df41fe177357441e0280a70dce1f5f3b578ac87d63c6_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/ai-generated-scifi-microbiology-8085649/",
+        "checked": "illustration of a still, bumpy blue-grey tardigrade resting on dark ground"
+       },
+       {
+        "provider": "pixabay",
+        "id": "1675729",
+        "url": "https://pixabay.com/get/ge17c2824565cd73cab8da68a3aee5833130b843ac8c8809561f988bd08773617a8f5364250591232df489fab2f03bf630cdf992211a86454cf038a0b78175a41_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/drought-dehydrated-clay-floor-earth-1675729/",
+        "checked": "a wide cracked dry plain with a few green bushes under a sunset sky"
+       }
+      ]
+     }
+    },
+    {
+     "text": "حالا اگه بارون بیاد و آب بهش برسه، چند ساعت بعد باد می‌کنه و دوباره راه می‌افته!",
+     "say": "حالا اَگه بارون بیاد و آب بِهِش بِرِسه، چَند ساعَت بَعد باد می‌کُنه و دوباره راه می‌اُفته!",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "152801",
+       "url": "https://cdn.pixabay.com/video/2023/03/01/152801-803733122_large.mp4",
+       "checked": "heavy rain drops splashing on wet ground"
+      }
+     },
+     "sfx": "pop"
+    },
+    {
+     "text": "میا خندید: «مثل نودل خشکه که با آب جون می‌گیره!»",
+     "say": "میا خَندید: «مِثلِ نودِلِ خُشکه که با آب جون می‌گیره!»",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "8185864",
+        "url": "https://pixabay.com/get/g6fbf0a4449ee90959dd63d8510db92621ab19e703f09d0d4f1658fa1df0e8f0761751f26cc28ef519b71f9b9ee12c0d8a1a2e36144618d54cfe38671d40ae647_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/ai-generated-insect-creature-beetle-8185864/",
+        "checked": "illustration of a plump blue tardigrade with big black eyes standing on its clawed legs"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "رکوردهای باورنکردنی",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "خب، این تازه گرم کردن بود. حالا بریم سراغ رکوردهاش!",
+     "say": "خُب، این تازه گَرم کَردَن بود. حالا بِریم سُراغِ رِکوردهاش!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "8706643",
+        "url": "https://pixabay.com/get/gec733b7701f622b8a88483fb479d6378dd3b0ebc2580de3462b5d4f2c65e33c74f7e9e9f3cf1b7520eda4f91d0d2c9a4637516089bb72f7ac62a868686df37c2_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/ai-generated-tardigrade-phylum-8706643/",
+        "checked": "illustration of a green tardigrade with orange head and legs walking on moss, close-up"
+       }
+      ]
+     },
+     "rehook": true
+    },
+    {
+     "text": "سال هزار و نهصد و هشتاد و سه، یه گروه ژاپنی یه کم خزه از جنوبگان جمع کردن و گذاشتن تو فریزر، با دمای منفی بیست درجه.",
+     "say": "سالِ هِزار و نُهصَد و هَشتاد و سه، یه گُروهِ ژاپُنی یه کَم خَزه اَز جُنوبگان جَمع کَردَن و گُذاشتَن تو فِریزِر، با دَمایِ مَنفیِ بیست دَرَجه.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "4052326",
+        "url": "https://pixabay.com/get/gbd48e51c7e04654d08cbb5af334a261bce54fd5817e02b55be2117a1168921d80c2436f56c1b633a02182bda5af1e14991b95d96f2c058e605033b70ba65eb6e_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/antarctic-continent-pol-hurtigruten-4052326/",
+        "checked": "small research huts on a snowy Antarctic shore below an ice cliff, ice floes in the water",
+        "caption": "جنوبگان"
+       },
+       {
+        "provider": "pixabay",
+        "id": "4636152",
+        "url": "https://pixabay.com/get/gbe25db53250853136eb593e17b0ac40cd2070e35af77fa7f24fc1bbb29b32ba159aabbbfb07001dd3f075bee1be978e49734cb492e7850e3beec2119070e62d2_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/moss-waterdrop-dew-nature-macro-4636152/",
+        "checked": "macro of moss stalks with red capsules and water drops",
+        "caption": "یه کم خزه"
+       }
+      ]
+     }
+    },
+    {
+     "text": "سی سال بعد، سال دو هزار و چهارده، یخشو باز کردن. باورت می‌شه؟ دو تا خرس آبی دوباره راه افتادن و یه تخم هم باز شد!",
+     "say": "سی سال بَعد، سالِ دو هِزار و چَهارده، یَخِشو باز کَردَن. باوَرِت می‌شه؟ دو تا خِرسِ آبی دوباره راه اُفتادَن و یه تُخم هَم باز شُد!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "2141259",
+        "url": "https://pixabay.com/get/g6d2494784148aa471d9fc1025a2a54e55620f56496fa3bf277013b4a031bf1131def011660a61ca4e67823f8723a8f658c8cb3982544fe1cf15b3461849dbe0c_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/scientist-drugstore-microscope-2141259/",
+        "checked": "a scientist in a white coat and hair cap looking into a microscope in a lab"
+       }
+      ]
+     },
+     "sfx": "pop"
+    },
+    {
+     "text": "یکیشون حتی بعدش تخم گذاشت و بچه‌دار شد!",
+     "say": "یِکیشون حَتّی بَعدِش تُخم گُذاشت و بَچّه‌دار شُد!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "8085648",
+        "url": "https://pixabay.com/get/g6b4a23f6deef83c3d5824f9b8c4f9ff1d445f75d4bad4d05e92503164913016ba02803a551e1ecfcc2e43881901ef0c899489f4316edd9b35f2dd765748b2745_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/ai-generated-bug-virus-bacteria-8085648/",
+        "checked": "illustration of a pale blue-grey wrinkled tardigrade, a second one blurred behind it"
+       }
+      ]
+     }
+    },
+    {
+     "text": "سی سال تو فریزر، و باز هم زنده! ولی یه امتحان سخت‌تر هم هنوز مونده…",
+     "say": "سی سال تو فِریزِر، و باز هَم زِنده! وَلی یه اِمتِحانِ سَخت‌تَر هَم هَنوز مونده…",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "3705346",
+        "url": "https://pixabay.com/get/g64e72a9dc22e6969c7e51ba53934b48882b0bb70a4eb367c4a4cedb91bc07d0b7a55017b444a085aaa75dce55398fae97145876841f4dfcd4d53d03661b9ecc6_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/hut-antarctic-observation-glacier-3705346/",
+        "checked": "a small red hut in front of a huge Antarctic glacier",
+        "caption": "۳۰ سال یخ"
+       },
+       {
+        "provider": "pixabay",
+        "id": "8702470",
+        "url": "https://pixabay.com/get/gcb0cf454aadd8e3b2d1fabc0bd9935c368acd6c7044b2c72ce138d7cf28ada772e1d203d602c2eae6f908c3e47bd8b18f5e07666084da6a75ea3480e5d765878_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/ai-generated-tardigrade-moss-piglet-8702470/",
+        "checked": "illustration of a green tardigrade walking on moss",
+        "caption": "باز هم زنده!"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "سفر به فضا",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "سخت‌ترین امتحانش کجا بود؟ فضا!",
+     "say": "سَخت‌تَرین اِمتِحانِش کُجا بود؟ فَضا!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1365995",
+        "url": "https://pixabay.com/get/g30e51aa12bb9342d376dd0866619f84411c6aeb7bd6cfbf288235679dd822af06e72af6e619cd9d34633d42b1b416c92aa5a6529683ad14de345842ddd15d9bb_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/earth-moon-space-planet-world-1365995/",
+        "checked": "Earth showing Africa on the right of a black sky, the small Moon far on the left"
+       },
+       {
+        "provider": "pixabay",
+        "id": "8911643",
+        "url": "https://pixabay.com/get/gda82c2b12ceee1183ec51623a960a068c97d8f4223baa100b8ed512c59645a250f39a712d9baee2ba2828322c8332fa39f6bf2742e3ec1fb70e69383af193277_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/tardigrade-creature-cosmos-universe-8911643/",
+        "checked": "illustration of an orange tardigrade floating among stars and planets"
+       }
+      ]
+     },
+     "rehook": true,
+     "sfx": "whoosh"
+    },
+    {
+     "text": "سال دو هزار و هفت، دانشمندای اروپایی کلی خرس آبی خشک رو با یه کپسول فرستادن دور زمین.",
+     "say": "سالِ دو هِزار و هَفت، دانِشمَندایِ اُروپایی کُلّی خِرسِ آبیِ خُشک رو با یه کَپسول فِرِستادَن دورِ زَمین.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1348079",
+        "url": "https://pixabay.com/get/g5449dcffa6a159befa0722a649cbcb0ef5cfac271967141d10de11c2d351dbe4be7eb3935002ecf1ed373bca8d9fe8684507426c502fc85de55c4d4fe815b355_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/planet-earth-globe-space-world-1348079/",
+        "checked": "the curve of the Earth seen from space with the Sun flaring at its edge, stars around"
+       }
+      ]
+     }
+    },
+    {
+     "text": "اونجا حدود ده روز تو فضای باز موندن؛ جایی که نه هوا هست، نه فشار، و تابش‌های خطرناک از همه طرف میاد.",
+     "say": "اونجا حُدودِ دَه روز تو فَضایِ باز موندَن؛ جایی که نه هَوا هَست، نه فِشار، و تابِش‌هایِ خَطَرناک اَز هَمه طَرَف میاد.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "11009",
+        "url": "https://pixabay.com/get/g562d28f31e651a110b159ed87083b33982ced2ab6ee1e2561261526051376c7bf00dcbedfbc350d56e1b932cb80cfe5e_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/earth-planet-space-world-universe-11009/",
+        "checked": "the whole Earth with the Americas and white clouds on a black background"
+       }
+      ]
+     }
+    },
+    {
+     "text": "وقتی برگشتن و بهشون آب زدن، خیلیاشون زنده شدن و حتی تخم گذاشتن! این اولین بار بود که یه جونور خلأ فضا رو تحمل می‌کرد.",
+     "say": "وَقتی بَرگَشتَن و بِهِشون آب زَدَن، خِیلیاشون زِنده شُدَن و حَتّی تُخم گُذاشتَن! این اَوَّلین بار بود که یه جونوَر خَلَأِ فَضا رو تَحَمُّل می‌کَرد.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "9613656",
+        "url": "https://pixabay.com/get/g7106b4b91eec8cf5c67522881c9f2a2d666013041902f266b089fecd569c4068bf342b9d3ab364d7dc6f3f7532220de42bc91d4e18f7a68175a329e69f6951f9_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/ai-generated-bug-creature-nature-9613656/",
+        "checked": "illustration of a grey-green tardigrade crawling over moss",
+        "caption": "برگشت!"
+       },
+       {
+        "provider": "pixabay",
+        "id": "1365995",
+        "url": "https://pixabay.com/get/g30e51aa12bb9342d376dd0866619f84411c6aeb7bd6cfbf288235679dd822af06e72af6e619cd9d34633d42b1b416c92aa5a6529683ad14de345842ddd15d9bb_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/earth-moon-space-planet-world-1365995/",
+        "checked": "Earth and the small Moon in black space",
+        "caption": "فضا"
+       }
+      ]
+     },
+     "sfx": "reveal"
+    },
+    {
+     "text": "البته اونایی که جلوی نور فرابنفش خورشید بی‌محافظ بودن، بیشترشون مردن و فقط چند تاشون زنده موندن.",
+     "say": "اَلبَته اونایی که جِلویِ نورِ فَرابَنَفشِ خورشید بی‌مُحافِظ بودَن، بیشتَرِشون مُردَن و فَقَط چَند تاشون زِنده موندَن.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1388003",
+        "url": "https://pixabay.com/get/ge788549e14aa1c9e45c11449016e657e731440be9f0f4db895acc5b71c3c0484b7a65845663ae1eeb4ffc0e7a07f4c8079a6785516c6b3ba73129ce6c1e531e1_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/earth-moon-ache-sunrise-space-1388003/",
+        "checked": "night side of the Earth with city lights, bright sunlight glowing at its edge and the Moon"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "سپری برای دی‌ان‌ای",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "راز این همه مقاومت چیه؟ دانشمندا یکی از رازاشو پیدا کردن: یه پروتئین مخصوص به اسم دی‌ساپ.",
+     "say": "رازِ این هَمه مُقاوِمَت چیه؟ دانِشمَندا یِکی اَز رازاشو پِیدا کَردَن: یه پِروتِئینِ مَخصوص به اِسمِ دی‌ساپ.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1811955",
+        "url": "https://pixabay.com/get/gfafcebb9d010279deafbf22f25d5b96ddba8a4ed09197add0d474a429e1897a6417df007d7a08f41f687f8a13c685249920ab9086502ce3c0d50645a9fc8f69f_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/dna-helix-string-biology-3d-1811955/",
+        "checked": "3D illustration of several glowing blue DNA double helices on dark blue"
+       },
+       {
+        "provider": "pixabay",
+        "id": "8090177",
+        "url": "https://pixabay.com/get/g1f094c89ef89368f3eea6cbb9b2cd3c2363a23ec0ab4b4af6e3e10aa7c88cd21be4fb46b08474e8d6b28c3a5a069d5669f1ea0f87a4aaf9d8c37df09e65b0639_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/ai-generated-monster-creature-8090177/",
+        "checked": "illustration of a round blue-grey tardigrade facing the camera"
+       }
+      ]
+     }
+    },
+    {
+     "text": "دی‌ساپ می‌چسبه به دی‌ان‌ای، یعنی همون کتاب دستور ساخت بدن، و مثل یه سپر جلوی آسیب تابش رو می‌گیره.",
+     "say": "دی‌ساپ می‌چَسبه به دی‌اِن‌اِی، یَعنی هَمون کِتابِ دَستورِ ساختِ بَدَن، و مِثلِ یه سِپَر جِلویِ آسیبِ تابِش رو می‌گیره.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "163466",
+        "url": "https://pixabay.com/get/gac5832a7d1613c98ea0e498d0dc8b0719924c8de7278a07e830bff3a05cab8a3d12248fa441e4d91e00d1b80113f23781b9e57b374bce756b1241ba89fd9ba0b_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/dna-biology-medicine-gene-163466/",
+        "checked": "close-up illustration of a blue DNA double helix on a black background"
+       }
+      ]
+     }
+    },
+    {
+     "text": "دانشمندای ژاپنی این پروتئینو گذاشتن تو سلول‌های آدم. نتیجه؟ آسیب اشعه‌ی ایکس به اون سلولا حدود چهل درصد کمتر شد!",
+     "say": "دانِشمَندایِ ژاپُنی این پِروتِئینو گُذاشتَن تو سِلول‌هایِ آدَم. نَتیجه؟ آسیبِ اَشِعّه‌یِ ایکس به اون سِلولا حُدودِ چِهِل دَرصَد کَمتَر شُد!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "2030261",
+        "url": "https://pixabay.com/get/gb664978671a585affc0a2df3d3e98b0d4266a67cf2b806233de4fc6eb149b7399ac114d580a0f607ec55893f8ba805c8b07d992c8baf3081e89a6028d3b5b516_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/analysis-biochemistry-biologist-2030261/",
+        "checked": "close-up of microscope objective lenses above a glass slide on the stage"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "معمای خرس آبی",
+   "layer": "game",
+   "beats": [
+    {
+     "text": "حالا نوبت توئه! به نظرت خرس آبی کی آسیب‌پذیرتره: وقتی خشک و گلوله شده، یا وقتی خیس و سرحاله؟ فکر کن…",
+     "say": "حالا نوبَتِ توئه! به نَظَرِت خِرسِ آبی کِی آسیب‌پَذیرتَره: وَقتی خُشک و گُلوله شُده، یا وَقتی خیس و سَرحاله؟ فِکر کُن…",
+     "visual": {
+      "type": "keyword",
+      "text": "خشک یا خیس؟",
+      "highlight": "خیس"
+     },
+     "rehook": true,
+     "sfx": "tick"
+    },
+    {
+     "text": "جواب: وقتی خیس و سرحاله! حالت تان خیلی مقاوم‌تره. و این ما رو می‌رسونه به قولی که اول ویدیو دادم…",
+     "say": "جَواب: وَقتی خیس و سَرحاله! حالَتِ تان خِیلی مُقاوِم‌تَره. و این ما رو می‌رِسونه به قولی که اَوَّلِ ویدیو دادَم…",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "8702462",
+        "url": "https://pixabay.com/get/gd130f220323864d69cbe965220a8430b48f9ff5853b8b85426c30f2014e7993890e0e4e1586d99ab34ee904461c2a8ad5c64ac8ee55861c25a82d86c42be63c3_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/ai-generated-tardigrade-moss-piglet-8702462/",
+        "checked": "illustration of a lively green-orange tardigrade on moss",
+        "caption": "سرحال: آسیب‌پذیر"
+       },
+       {
+        "provider": "pixabay",
+        "id": "8085646",
+        "url": "https://pixabay.com/get/gf627ef2a3f893dc8b03a3ad0ab9021f2fcca7c71c40c7a086cdf98aac21f547f7cd64de71a767fdc3e56debc3b8f5c597dedba37803b4362d94594d83f05bbd7_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/bug-creature-ai-generated-cells-8085646/",
+        "checked": "illustration of a pale, wrinkled, crouched tardigrade",
+        "caption": "تان: مقاوم"
+       }
+      ]
+     },
+     "sfx": "reveal"
+    }
+   ]
+  },
+  {
+   "title": "نقطه‌ضعف قهرمان",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "دانشمندای دانشگاه کپنهاگ تو دانمارک، خرس آبی‌های سرحال رو تو دماهای مختلف نگه داشتن.",
+     "say": "دانِشمَندایِ دانِشگاهِ کُپِنهاگ تو دانمارک، خِرس آبی‌هایِ سَرحال رو تو دَماهایِ مُختَلِف نِگه داشتَن.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "4294021",
+        "url": "https://pixabay.com/get/gf1f946afab574c136da2b25c1e64e3bf892c84fff00c5e28f861619410545606f307a0f547acbd10524839b38200b0cbb64ad051daf8ff688d7a53986be6356b_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/thermometer-summer-hot-heat-sun-4294021/",
+        "checked": "close-up of a wooden thermometer with a red line above 30 degrees, sandy blurred background"
+       }
+      ]
+     },
+     "rehook": true
+    },
+    {
+     "text": "فقط حدود سی و هفت درجه کافی بود تا نصفشون بمیرن! سی و هفت درجه، یعنی تقریبا دمای بدن خود تو!",
+     "say": "فَقَط حُدودِ سی و هَفت دَرَجه کافی بود تا نِصفِشون بِمیرَن! سی و هَفت دَرَجه، یَعنی تَقریباً دَمایِ بَدَنِ خودِ تو!",
+     "visual": {
+      "type": "stat",
+      "value": "۳۷ درجه",
+      "label": "تقریبا دمای بدن تو!"
+     },
+     "sfx": "impact"
+    },
+    {
+     "text": "ولی همون خرسای آبی وقتی خشک و گلوله باشن، نصفشون حتی بعد از یه روز کامل تو گرمای شصت و سه درجه زنده می‌مونن!",
+     "say": "وَلی هَمون خِرسایِ آبی وَقتی خُشک و گُلوله باشَن، نِصفِشون حَتّی بَعد اَز یه روزِ کامِل تو گَرمایِ شَصت و سه دَرَجه زِنده می‌مونَن!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "5342049",
+        "url": "https://pixabay.com/get/g614c5067978b632230eac709e6ba28f6d9b7a2ca1aac089023e651650e5ec704014cf53acde7f757ea13390d1e39b182bfe7bdcce6c4797f3b875b34c7a6c927_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/soil-cracks-clay-earth-dry-desert-5342049/",
+        "checked": "beige dry cracked clay ground",
+        "caption": "خشک"
+       },
+       {
+        "provider": "pixabay",
+        "id": "8085649",
+        "url": "https://pixabay.com/get/gc496c8034b42d2059c49c0a67ac905b4927136ce262999c23a9ebb1c2d8f8dba10d2b3330c5dfcaafef3df41fe177357441e0280a70dce1f5f3b578ac87d63c6_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/ai-generated-scifi-microbiology-8085649/",
+        "checked": "illustration of a still, bumpy blue-grey tardigrade",
+        "caption": "۶۳ درجه"
+       }
+      ]
+     }
+    },
+    {
+     "text": "پس خرس آبی نابودنشدنی نیست؛ فقط بلده درست سر وقتش دکمه‌ی مکث رو بزنه!",
+     "say": "پَس خِرسِ آبی نابودنَشُدَنی نیست؛ فَقَط بَلَده دُرُست سَرِ وَقتِش دُکمه‌یِ مَکث رو بِزَنه!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "8702461",
+        "url": "https://pixabay.com/get/gd1edc3da0bfea7b56a35b605727fe2053041de9653a24c333660be3ee5fc9f1690fab55ffc21b0690a054f3ba8d8934d00c36f416ee20a973c084e679523d656_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/ai-generated-tardigrade-moss-piglet-8702461/",
+        "checked": "illustration of a green-brown tardigrade walking on moss"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "سه نکته",
+   "layer": "summary",
+   "beats": [
+    {
+     "text": "پس یادت باشه: یک، خرس آبی وقتی خشکی میاد گلوله می‌شه و زندگیشو مکث می‌کنه. دو، تو فریزر و حتی تو فضای باز هم زنده مونده. سه، ولی وقتی سرحاله، حدود سی و هفت درجه هم براش خطرناکه!",
+     "say": "پَس یادِت باشه: یِک، خِرسِ آبی وَقتی خُشکی میاد گُلوله می‌شه و زِندِگیشو مَکث می‌کُنه. دو، تو فِریزِر و حَتّی تو فَضایِ باز هَم زِنده مونده. سه، وَلی وَقتی سَرحاله، حُدودِ سی و هَفت دَرَجه هَم بَراش خَطَرناکه!",
+     "visual": {
+      "type": "list",
+      "text": "سه نکته",
+      "items": [
+       "خشکی: گلوله می‌شه و مکث می‌کنه",
+       "فریزر و فضا: باز هم زنده",
+       "سرحال: ۳۷ درجه براش خطرناکه"
+      ]
+     },
+     "sfx": "pop"
+    }
+   ]
+  },
+  {
+   "title": "سفر بعدی",
+   "layer": "cta",
+   "beats": [
+    {
+     "text": "کوروش، میا و ایمان خزه رو آروم برگردوندن سر جاش. تو کومندی هم هر بار یه راز تازه کشف می‌کنن؛ اپ کومندی به‌زودی میاد!",
+     "say": "کوروش، میا و ایمان خَزه رو آروم بَرگَردوندَن سَرِ جاش. تو کومَندی هَم هَر بار یه رازِ تازه کَشف می‌کُنَن؛ اَپِ کومَندی بِه‌زودی میاد!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "4556170",
+        "url": "https://pixabay.com/get/geb671c8ce0b43f212952c110867523d9885c0d60038182eb3ade33578073ee5cc615bf2244b9a684f79371167b249d7a0f99c7335db87ecfb5aa98cfe99e357b_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/glass-ball-forest-nature-reflection-4556170/",
+        "checked": "a glass ball under a mossy branch reflecting the forest"
+       },
+       {
+        "provider": "pixabay",
+        "id": "8521240",
+        "url": "https://pixabay.com/get/g27cad244bcda7b31f7f055662a6f57e3cf02bebe8e12e613e596a56cba3557228d3d1536b6b511caf7460a102a9774617051e5084afed81a29cecac44831185c_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/polytrichum-moss-droplets-nature-8521240/",
+        "checked": "spiky green moss with water droplets"
+       }
+      ]
+     }
+    },
+    {
+     "text": "حالا تو بگو: اگه می‌تونستی یکی از قدرتای خرس آبی رو داشته باشی، کدومو انتخاب می‌کردی؟ تو کامنتا بنویس، کانالو سابسکرایب کن و این ویدیو رو به یه دوست هم نشون بده!",
+     "say": "حالا تو بِگو: اَگه می‌تونِستی یِکی اَز قُدرَتایِ خِرسِ آبی رو داشته باشی، کُدومو اِنتِخاب می‌کَردی؟ تو کامِنتا بِنِویس، کانالو سابسکرایب کُن و این ویدیو رو به یه دوست هَم نِشون بِده!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "8702470",
+        "url": "https://pixabay.com/get/gcb0cf454aadd8e3b2d1fabc0bd9935c368acd6c7044b2c72ce138d7cf28ada772e1d203d602c2eae6f908c3e47bd8b18f5e07666084da6a75ea3480e5d765878_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/ai-generated-tardigrade-moss-piglet-8702470/",
+        "checked": "illustration of a green tardigrade walking on moss among tiny plants"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "critic": {
+  "passed": true,
+  "score": 8.1,
+  "notes": [
+   "Round 1: heat-weakness line first gave an exposure time ('one day'); sources disagree (1 h / 24 h / 48 h) -> duration removed, kept only 'about 37 °C killed half of active ones' (Neves et al. 2020) and the solid 24 h / 63 °C figure for dried tuns.",
+   "Round 1: size claim narrowed to 'most adults about 0.5 mm'; 'first described ~250 years ago by a German naturalist' (Goeze 1773) instead of a name the voice could mangle; space count left vague ('کلی') because the exact number was not verified.",
+   "Facts checked against sources: tun (head/legs drawn in, almost all water lost, body nearly shut down, revives within hours of water); >1,300 species; Antarctic moss frozen 1983 at -20 °C, thawed 2014, two animals + one egg revived, one reproduced; FOTON-M3 2007, ~10 days open space, first animals to survive vacuum, UV-unshielded mostly died; Dsup (Univ. Tokyo) ~40% less X-ray damage in human cells; Copenhagen heat study.",
+   "Pronunciation read line by line: بِره (not بَره)، کِی (not کی)، مُردَن، تُخم، سَر/سَرِ وَقتِش، قَدِّ، دَه، کُلّی، دورِ زَمین، نِصف، بَلَده، عِلمی، اَشِعّه، خَلَأ marked; ezafe marked; names via lexicon (تاردیگرید، دی‌ساپ، کپنهاگ added).",
+   "Open loop (the hero's weakness is 'something inside your own body') at ~5 s, paid off with 37 °C = body temperature; re-hooks at beats 2, 11, 18, 23, 31, 33.",
+   "Visuals: 0 short_clip, 2 checked stock clips, 14/39 collages, 32/39 image+collage, 5/39 text cards.",
+   "Soft minus: Pixabay has no real tardigrade photos, so the animal is shown with AI illustrations (some with oversized eyes); several pictures reused; the characters drop out after the moss scene."
+  ]
+ }
+}
