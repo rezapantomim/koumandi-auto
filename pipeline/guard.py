@@ -31,8 +31,11 @@ def problems(now, hist, queue, inbox, sc):
             out.append(f'❌ برای {name} ({day}) هیچ شورتی آپلود نشده است.')
         if not up and not q and d == 1:
             out.append(f'⚠️ برای {name} ({day}) هنوز هیچ ویدیویی آماده نیست.')
-    if not any(i['status'] in ('new', 'wait') and i.get('size', 0) <= 20 * 1024 * 1024 for i in inbox):
-        out.append('⚠️ شورت آماده‌ای در کانال تلگرام نمانده؛ لطفاً ویدیوی جدید (زیر ۲۰ مگابایت) بفرست.')
+    stock = any(i['status'] in ('new', 'wait') and i.get('size', 0) <= 20 * 1024 * 1024 for i in inbox)
+    covered = {day_of(e['publish_at']) for e in hist if e['kind'] == 'short' and e.get('publish_at')}
+    empty = [d for d in (now.astimezone(tz).date() + dt.timedelta(days=k) for k in (1, 2)) if d not in covered]
+    if empty and not stock:
+        out.append(f'⚠️ برای {empty[0]} شورتی زمان‌بندی نشده و چیزی هم در کانال تلگرام نمانده؛ ویدیوی جدید بفرست یا خودت آپلود کن.')
     return out, due
 
 
