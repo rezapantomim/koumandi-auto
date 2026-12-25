@@ -3,7 +3,7 @@
 python tools/voice_lab.py brand            # cut the brand sentence out of approved takes -> work/lab/brand_*.wav
 python tools/voice_lab.py whisper <model>  # does Whisper (offline) find unscripted Persian speech? clean vs. spoiled audio
 """
-import difflib, hashlib, json, pathlib, re, sys, time
+import difflib, hashlib, json, pathlib, re, subprocess, sys, time
 import numpy as np, soundfile as sf
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
@@ -56,11 +56,17 @@ def score(heard, lines):
     return found, extra
 
 
+def pcm16k(f):
+    """Decoded with ffmpeg: faster-whisper's own file reader breaks with the newest PyAV."""
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(f), '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], capture_output=True, check=True).stdout
+    return np.frombuffer(raw, dtype=np.float32).copy()
+
+
 def whisper(model):
     from faster_whisper import WhisperModel
     w = WhisperModel(model, device='cpu', compute_type='int8', cpu_threads=4)
     got = list(chunks())
-    hear = lambda f: norm(' '.join(s.text for s in w.transcribe(str(f), language='fa', beam_size=1, condition_on_previous_text=False)[0]))
+    hear = lambda f: norm(' '.join(s.text for s in w.transcribe(pcm16k(f), language='fa', beam_size=1, condition_on_previous_text=False)[0]))
     for k, (ep_id, c, lines, f) in enumerate(got[:3]):
         a, _ = tts._load(f)
         other, _ = tts._load(got[(k + 3) % len(got)][3])
