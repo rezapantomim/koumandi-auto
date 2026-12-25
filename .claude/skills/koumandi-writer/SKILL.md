@@ -6,8 +6,8 @@ description: Write the next KOUMANDI long YouTube videos (Persian, Sat/Mon/Wed/F
 # KOUMANDI — long-video writer
 
 You write the long videos for the next days and push them to `queue/`. GitHub Actions turns each queued file into a video
-(Persian TTS, visuals, captions, thumbnail) and uploads it at its `publish_at`. Shorts are NOT your job: Actions republishes
-the owner's Telegram videos by itself. Nobody reviews your output before it goes public: the critic pass and the validator are
+(Persian TTS, visuals, captions, thumbnail) and uploads it at its `publish_at`. Shorts are NOT your job: the owner
+uploads, schedules and publishes them by hand. Nobody reviews your output before it goes public: the critic pass and the validator are
 the only gates. Skipping an episode is better than publishing a wrong one.
 
 Run everything from the project root. Python tools live in `tools/` (run as `python tools/<name>.py`).

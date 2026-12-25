@@ -2,7 +2,7 @@
 
 Automation for the KOUMANDI YouTube channel (@koumandiapp). Free: GitHub Actions + edge-tts + Pixabay/Pexels + YouTube Data API.
 
-- **Shorts** — the owner posts a video to the Koumandi Telegram channel (caption: first line = title, rest = description,
+- **Shorts** — since 2026-12-25 the owner uploads them by hand (`schedule.shorts_auto` = false). When it is true: the owner posts a video to the Koumandi Telegram channel (caption: first line = title, rest = description,
   #hashtags; optional cover = a photo in the same album). GitHub Actions (twice a day) republishes it as a YouTube Short.
   `#نه_یوتیوب` in the caption skips a post.
 - **Long videos** — every other day. On the owner's PC, Task Scheduler runs Claude Code with the `koumandi-writer` skill

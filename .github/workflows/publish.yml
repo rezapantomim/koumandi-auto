@@ -2,8 +2,8 @@ name: Publish
 
 on:
   schedule:
-    - cron: '17 4 * * *'     # ~07:47 Tehran: long videos due in the next 40 h + new Telegram Shorts (off the full hour on purpose)
-    - cron: '43 12 * * *'    # ~16:13 Tehran: second pass (Telegram keeps channel posts for the bot only 24 h)
+    - cron: '17 4 * * *'     # ~07:47 Tehran: long videos due soon (off the full hour on purpose); Shorts only if schedule.shorts_auto
+    - cron: '43 12 * * *'    # ~16:13 Tehran: second pass
   workflow_dispatch:
     inputs:
       dry_run:

@@ -238,7 +238,7 @@ def main():
             save(bank, items)
         left -= 1
         report.append(f'✅ {ep["id"]} -> https://youtu.be/{vid} (انتشار {ep["publish_at"]})')
-    if not a.file and not a.id:                          # Telegram -> Shorts (after long videos: they get the quota first)
+    if not a.file and not a.id and CFG['schedule'].get('shorts_auto', True):   # Telegram -> Shorts (off: the owner uploads them by hand)
         try:
             n = shorts.poll()
             if n:

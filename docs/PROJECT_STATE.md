@@ -79,3 +79,6 @@
   in the episode file). Meisam from the flamingo video (28 Dec) on, for every new video.
 - First Meisam video: mantis (Wp28xBLi3Qc), 7 takes = 4,531 credits; the API charges ~0.44 credits/character, a clean episode ~2,000.
   The free Gemini check quota is the bottleneck now (3 paid takes were repeated only because the timing check was out of quota; fixed).
+- 2026-12-25: the owner uploads, schedules and publishes ALL Shorts by hand. `schedule.shorts_auto` = false: Publish no longer reads
+  the Telegram inbox or uploads Shorts, Guard checks long videos only. `pipeline/shorts.py` stays, unused (true turns it on again).
+- 2026-12-25: new thumbnail style (docs/THUMBNAILS.md) set on all 13 long videos; old pictures in `work/thumbs-backup-2026-12-25` (owner's PC).

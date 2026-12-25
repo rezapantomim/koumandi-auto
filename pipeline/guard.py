@@ -1,4 +1,5 @@
-"""Daily guard (own workflow, independent of Publish): is there a video for today and tomorrow? If not, tell the owner in
+"""Daily guard (own workflow, independent of Publish): is there a video for today and tomorrow (long videos only while
+schedule.shorts_auto is false)? If not, tell the owner in
 Telegram so they can upload by hand (owner rule 2026-12-24: no day without a video).
 
 python -m pipeline.guard              # check, message only when something is missing
@@ -18,6 +19,7 @@ def problems(now, hist, queue, inbox, sc):
     day_of = lambda s: dt.datetime.fromisoformat(s.replace('Z', '+00:00')).astimezone(tz).date()
     requeued = {e.get('replaces') for e in queue} - {None}       # a broken upload waiting for its new version does not count
     out, due = [], []
+    auto = sc.get('shorts_auto', True)                           # False: Shorts are the owner's own job, only long videos are checked
     for d, name in ((0, 'امروز'), (1, 'فردا')):
         day = now.astimezone(tz).date() + dt.timedelta(days=d)
         up = [e for e in hist if e.get('video_id') not in requeued and (e.get('publish_at') or e.get('uploaded_at')) and day_of(e.get('publish_at') or e['uploaded_at']) == day]
@@ -27,10 +29,12 @@ def problems(now, hist, queue, inbox, sc):
             due += q; out += [f'❌ ویدیوی بلند امروز هنوز آپلود نشده: {e["upload"]["title"]}' for e in q]
         if not longs and not q and DAYS[day.weekday()] in sc['long_days']:
             out.append(f'❌ برای {name} ({day}) ویدیوی بلند نوشته یا آپلود نشده است.')
-        if not shorts and d == 0:
+        if auto and not shorts and d == 0:
             out.append(f'❌ برای {name} ({day}) هیچ شورتی آپلود نشده است.')
-        if not up and not q and d == 1:
+        if auto and not up and not q and d == 1:
             out.append(f'⚠️ برای {name} ({day}) هنوز هیچ ویدیویی آماده نیست.')
+    if not auto:
+        return out, due
     stock = any(i['status'] in ('new', 'wait') and i.get('size', 0) <= 20 * 1024 * 1024 for i in inbox)
     covered = {day_of(e['publish_at']) for e in hist if e['kind'] == 'short' and e.get('publish_at')}
     empty = [d for d in (now.astimezone(tz).date() + dt.timedelta(days=k) for k in (1, 2)) if d not in covered]

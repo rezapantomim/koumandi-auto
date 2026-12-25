@@ -24,6 +24,8 @@
     "long_time_local": "19:00",
     "short_time_local": "17:00",
     "short_max_per_day": 1,
+    "shorts_auto": false,
+    "_shorts_note": "Owner 2026-12-25: the owner uploads, schedules and publishes ALL Shorts by hand. false = no Telegram inbox, no Short uploads, no Short alerts.",
     "plan_days_ahead": 4,
     "build_ahead_hours": 72,
     "max_uploads_per_day": 5,
