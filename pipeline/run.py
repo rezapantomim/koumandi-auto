@@ -179,7 +179,7 @@ def main():
             report.append(f'❌ {ep["id"]}: invalid\n{v.stdout[-800:]}'); continue
         out = WORK / ep['id']
         early = dt.datetime.fromisoformat(ep['publish_at'].replace('Z', '+00:00')) - now() > dt.timedelta(hours=QUOTA_ALERT_H)
-        if not a.id and not a.file and early and CFG['voice']['engine'] == 'elevenlabs' and not tts.has_eleven():
+        if not a.id and not a.file and early and (ep.get('voice') or {}).get('engine', CFG['voice']['engine']) == 'elevenlabs' and not tts.has_eleven():
             report.append(f'⏳ {ep["id"]}: waits for the secret ELEVENLABS_API_KEY'); continue
         try:
             final, thumb, timeline, track, secs = build(ep, out)

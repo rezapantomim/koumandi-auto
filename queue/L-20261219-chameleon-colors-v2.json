@@ -856,5 +856,8 @@
    "Visuals: 0 short_clip, 2 checked stock clips, collages >= 1/3, text cards 5/36. Some pictures reused in different scenes (soft minus).",
    "Soft: story adventure is light after the forest scene (characters drop out in the fact part)."
   ]
+ },
+ "voice": {
+  "engine": "gemini"
  }
 }

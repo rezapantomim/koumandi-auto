@@ -936,5 +936,8 @@
    "Visuals: 0 short_clip, 2 checked stock clips, 14/39 collages, 32/39 image+collage, 5/39 text cards.",
    "Soft minus: Pixabay has no real tardigrade photos, so the animal is shown with AI illustrations (some with oversized eyes); several pictures reused; the characters drop out after the moss scene."
   ]
+ },
+ "voice": {
+  "engine": "gemini"
  }
 }

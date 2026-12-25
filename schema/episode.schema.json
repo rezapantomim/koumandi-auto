@@ -55,7 +55,7 @@
   },
   "voice": {
    "type": "object",
-   "properties": {
+   "properties": { "engine": {"enum": ["gemini", "elevenlabs"], "description": "only on the owner's request; default = voice.engine in config/channel.json"},
     "voice": {
      "type": "string"
     },

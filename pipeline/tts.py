@@ -480,7 +480,7 @@ def _gemini_voice(says, seg, out_dir, engine='gemini'):
 def voice(ep, out_dir):
     out_dir = pathlib.Path(out_dir); seg = out_dir / 'tts'; seg.mkdir(parents=True, exist_ok=True)
     vc = {**CFG['voice']['edge'], **(ep.get('voice') or {})}
-    engine = os.environ.get('KOUMANDI_VOICE_ENGINE') or CFG['voice']['engine']   # local previews: KOUMANDI_VOICE_ENGINE=edge
+    engine = os.environ.get('KOUMANDI_VOICE_ENGINE') or (ep.get('voice') or {}).get('engine') or CFG['voice']['engine']   # local previews: KOUMANDI_VOICE_ENGINE=edge
     if engine == 'elevenlabs' and not has_eleven():
         print('ELEVENLABS_API_KEY is not set: this episode is voiced by Gemini', file=sys.stderr); engine = 'gemini'
     if engine == 'elevenlabs':
