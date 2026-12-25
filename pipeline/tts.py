@@ -113,7 +113,7 @@ EL_API = 'https://api.elevenlabs.io/v1'
 
 
 def _el_key():
-    key = os.environ.get('ELEVENLABS_API_KEY')
+    key = (os.environ.get('ELEVENLABS_API_KEY') or '').strip()
     if not key:
         raise RuntimeError('ELEVENLABS_API_KEY is not set')
     return key
@@ -123,7 +123,10 @@ def el_remaining():
     """Characters left in the ElevenLabs plan this month."""
     import requests
     r = requests.get(f'{EL_API}/user/subscription', headers={'xi-api-key': _el_key()}, timeout=30)
-    r.raise_for_status(); s = r.json()
+    if r.status_code >= 400:
+        d = (r.json() if 'json' in r.headers.get('content-type', '') else {}).get('detail') or {}
+        raise RuntimeError(f'ElevenLabs key check {r.status_code}: {d.get("status")} - {d.get("message")}' if isinstance(d, dict) else f'ElevenLabs key check {r.status_code}: {str(d)[:200]}')
+    s = r.json()
     return s['character_limit'] - s['character_count']
 
 
