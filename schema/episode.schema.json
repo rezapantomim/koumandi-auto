@@ -44,6 +44,18 @@
     "short"
    ]
   },
+  "thumb": {
+   "type": "object",
+   "description": "long videos: the picture(s) of the thumbnail, see docs/THUMBNAILS.md",
+   "required": ["heroes"],
+   "additionalProperties": false,
+   "properties": {
+    "heroes": {"type": "array", "minItems": 1, "maxItems": 2, "items": {"type": "object", "required": ["id"], "additionalProperties": false, "properties": {
+     "id": {"type": ["string", "integer"]}, "x": {"type": "number"}, "y": {"type": "number"}, "zoom": {"type": "number", "minimum": 1, "maximum": 4}, "flip": {"type": "boolean"}}}},
+    "arrow": {"type": ["object", "null"], "required": ["x", "y"], "additionalProperties": false, "properties": {"x": {"type": "number"}, "y": {"type": "number"}, "from": {"enum": ["left", "right"]}}},
+    "text": {"enum": ["top", "bottom"]}
+   }
+  },
   "thumb_text": {
    "type": "string",
    "maxLength": 40,

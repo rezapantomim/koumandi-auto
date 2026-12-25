@@ -92,6 +92,9 @@ def build(ep, out):
     clips = media.fetch_clips(ep, timeline)
     imgs = media.fetch_images(ep)
     p = props(ep, timeline, clips, total, imgs)
+    if ep['kind'] == 'long':
+        from . import thumb as thumbs
+        p['thumb'] = thumbs.prepare(ep)
     save(out / 'props.json', p)
     comp = 'Long' if ep['kind'] == 'long' else 'Short'
     silent = out / 'silent.mp4'

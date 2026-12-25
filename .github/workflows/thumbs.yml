@@ -1,0 +1,36 @@
+name: Thumbnails
+# By hand: build the thumbnails of some episodes (artifact), or set them on the uploaded videos.
+on:
+  workflow_dispatch:
+    inputs:
+      ids: { description: 'Episode ids, separated by spaces', required: true }
+      mode: { description: 'sheet = pictures of the episode, build = thumbnails, apply = also set them on YouTube', type: choice, options: [build, sheet, apply], default: build }
+
+permissions:
+  contents: read
+
+jobs:
+  thumbs:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.12' }
+      - run: pip install -q numpy soundfile requests Pillow google-api-python-client google-auth google-auth-oauthlib tzdata
+      - if: inputs.mode != 'sheet'
+        uses: actions/setup-node@v5
+        with: { node-version: '22', cache: 'npm', cache-dependency-path: render/package-lock.json }
+      - if: inputs.mode != 'sheet'
+        working-directory: render
+        run: npm ci && npx remotion browser ensure
+      - env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          YT_TOKEN_JSON: ${{ secrets.YT_TOKEN_JSON }}
+          IDS: ${{ inputs.ids }}
+          MODE: ${{ inputs.mode }}
+        run: |
+          case "$MODE" in sheet) F=--sheet;; apply) F=--apply;; *) F="";; esac
+          python -m pipeline.thumb $F $IDS
+      - uses: actions/upload-artifact@v5
+        with: { name: thumbs, path: 'work/thumbs/*.jpg', retention-days: 7 }
