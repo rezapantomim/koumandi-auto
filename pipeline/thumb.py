@@ -5,7 +5,8 @@ python -m pipeline.thumb <episode id> [...]            # only build the thumbnai
 python -m pipeline.thumb --sheet <episode id> [...]    # contact sheet of the episode's pictures (to choose the subject)
 python -m pipeline.thumb --apply <episode id> [...]    # build and set on the uploaded YouTube video
 """
-import io, sys
+import io, sys, urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from PIL import Image, ImageDraw
 from .common import CFG, PUBLIC, ROOT, WORK, load, save
 
@@ -46,17 +47,23 @@ def build(ep):
 def sheet(ep):
     from .media import _picture
     pics = list(pictures(ep).values()); W = Image.new('RGB', (5 * 300, ((len(pics) + 4) // 5) * 222)); d = ImageDraw.Draw(W)
-    for k, p in enumerate(pics):
-        x, y = (k % 5) * 300, (k // 5) * 222; d.text((x + 4, y + 204), str(p['id'])[:44], fill='white')
+    def small(p):
         try:
-            im = Image.open(io.BytesIO(_picture(p))).convert('RGB'); im.thumbnail((296, 200)); W.paste(im, (x, y))
+            im = Image.open(io.BytesIO(_picture(p))).convert('RGB'); im.thumbnail((296, 200)); return im
         except Exception as e:
             print('no picture', p['id'], str(e)[:80])
+    with ThreadPoolExecutor(5) as pool:
+        ims = list(pool.map(small, pics))
+    for k, p in enumerate(pics):
+        x, y = (k % 5) * 300, (k // 5) * 222; d.text((x + 4, y + 204), str(p['id'])[:44], fill='white')
+        if ims[k]:
+            W.paste(ims[k], (x, y))
     out = WORK / 'thumbs'; out.mkdir(parents=True, exist_ok=True); W.save(out / f'{ep["id"]}.sheet.jpg', quality=80)
 
 
 def main(a):
     flags, ids = {x for x in a if x.startswith('--')}, [x for x in a if not x.startswith('--')]
+    bad = 0
     for i in ids:
         ep = find(i)
         if '--sheet' in flags:
@@ -65,7 +72,16 @@ def main(a):
         if '--apply' in flags:
             from . import youtube
             vid = next(e['video_id'] for e in reversed(load('data/history.json', {'episodes': []})['episodes']) if e['id'] == i)
-            print('set on', vid, youtube.set_thumb(youtube.client(), vid, jpg))
+            yt = youtube.client()
+            sn = (yt.videos().list(part='snippet', id=vid).execute(num_retries=3).get('items') or [{}])[0].get('snippet', {})
+            old = max(sn.get('thumbnails', {}).values(), key=lambda t: t.get('width', 0), default=None)
+            try:                                         # keep the replaced picture (the owner's own ones too)
+                (jpg.parent / f'{i}.old.jpg').write_bytes(urllib.request.urlopen(old['url'], timeout=30).read())
+            except Exception as e:
+                print('old thumbnail not saved:', i, str(e)[:100])
+            ok = youtube.set_thumb(yt, vid, jpg); print('set on', vid, i, ok)
+            bad += not ok
+    sys.exit(1 if bad else 0)
 
 
 if __name__ == '__main__':
