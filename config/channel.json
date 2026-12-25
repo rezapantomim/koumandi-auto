@@ -25,7 +25,7 @@
     "short_time_local": "17:00",
     "short_max_per_day": 1,
     "plan_days_ahead": 4,
-    "build_ahead_hours": 40,
+    "build_ahead_hours": 72,
     "max_uploads_per_day": 5,
     "paused": false,
     "long_days": [
@@ -68,6 +68,11 @@
     ],
     "lexicon": "config/lexicon_fa.json",
     "words_per_second_target": 2.2,
+    "fixed_line": {
+      "say": "تو کومَندی هَم کوروش، میا و ایمان هَر بار یه رازِ تازه کَشف می‌کُنَن. اَپِ کومَندی بِه‌زودی میاد!",
+      "wav": "assets/voice/brand_line.wav",
+      "_note": "The one brand sentence of every long video. Its recording (approved by the owner) is reused; no file -> voiced like any other beat."
+    },
     "elevenlabs": {
       "voice_id": null,
       "voice_name": null,
@@ -85,10 +90,8 @@
       "retries": 2,
       "_note": "Owner picked Puck (2026-11-27). Gemini guesses homographs wrong without diacritics (read عِلم as عَلَم); with diacritics OK. Every episode is listened back by check_model; beats with wrong words are re-voiced, still wrong -> not published.",
       "chunk_words": 260,
-      "fallback_models": [
-        "gemini-3.8-flash-tts",
-        "gemini-3.8-flash-lite-tts"
-      ],
+      "fallback_models": [],
+      "_fallback_note": "Owner OK 2026-12-25: only 3.1 voices long videos (3.8-flash-tts: 0 of 10 takes clean, half with invented speech). Quota used up -> the build waits for the next day, approved chunks are kept.",
       "_quota_note": "Free tier: 10 requests/day PER MODEL (owner key, 2026-11-27). A long video uses ~3 TTS + ~3 check requests."
     }
   },

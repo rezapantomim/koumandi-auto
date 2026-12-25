@@ -65,3 +65,10 @@
 
 - 2026-12-24 OWNER RULE: no day without a video. Any build/upload problem or upload limit -> alert the owner at once (Telegram) with title, caption, tags and file; the owner uploads by hand. After a manual upload remove the item from queue/ (else it is uploaded twice). Code: pipeline/notify.py, pipeline/guard.py, workflow Guard (twice a day).
 - 2026-12-23: TTS model order is now 3.1-flash-tts-preview first (3.8-flash-tts adds unscripted speech); line timing must confirm every voice chunk, otherwise no upload.
+
+## Voice of the long videos (owner OK, 2026-12-25)
+- Only `gemini-3.1-flash-tts-preview` (10 requests/day). SAFETY refusal -> same model again, max 3. Quota used up -> build waits
+  (⏳, no alert) and alerts the owner only when < 30 h are left. Approved chunks are cached at once. Builds start 72 h ahead.
+- «کومندی» only in `voice.fixed_line` (config/channel.json), one beat of its own; validator enforces it. Its recording goes to
+  `assets/voice/brand_line.wav` after the owner has listened to it; until then the sentence is voiced normally.
+- `Voice lab` workflow (by hand, no quota): cuts the brand sentence from approved takes, tests Whisper on Persian.

@@ -53,6 +53,13 @@ def check(path):
             errs.append('long video needs >= 2 sources')
         if not ep.get('pronunciation_checked'):
             errs.append('pronunciation_checked missing: list the homographs you diacritized in `say` (or [] if none)')
+        # owner rule 2026-12-25: the voice misreads the brand name, so it is only said in the one pre-recorded sentence
+        fx = ' '.join(re.sub('[ً-ْٰ]', '', CFG['voice']['fixed_line']['say']).split())
+        shown = [' '.join(b['text'].split()) for b in beats]
+        if shown.count(fx) != 1:
+            errs.append(f'the brand sentence must be exactly one beat of its own: «{fx}»')
+        if any('کومندی' in t for t in shown if t != fx):
+            errs.append('«کومندی» may only be said in the fixed brand sentence')
         # owner rules 2026-11-27: no own Shorts inside long videos, many collages, few text cards, re-hooks
         types = [b['visual']['type'] for b in beats]
         if 'short_clip' in types:

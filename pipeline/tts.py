@@ -345,7 +345,39 @@ def _verify_starts(g, gc, wav, ck, lines, c):
     return {'word': '(unverified)', 'heard': 'no usable line timing', 'note': 'extra speech cannot be ruled out'}
 
 
+def fixed_clip(level):
+    """The approved recording of the brand sentence, brought to the loudness `level` (RMS) of this episode."""
+    a, _ = _load(ROOT / CFG['voice']['fixed_line']['wav'])
+    gain = level / max(1e-6, _rms(a))
+    return a * min(gain, 0.99 / max(1e-6, float(np.max(np.abs(a)))))
+
+
+def _rms(a):
+    loud = a[np.abs(a) > 0.01]
+    return float(np.sqrt(np.mean(loud ** 2))) if len(loud) else 0.0
+
+
+def is_fixed(say):
+    """True for the brand sentence, when its approved recording exists."""
+    fx = CFG['voice'].get('fixed_line') or {}
+    return bool(fx) and strip_marks(say).split() == strip_marks(fx['say']).split() and (ROOT / fx['wav']).exists()
+
+
 def _gemini_all(says, seg, out_dir):
+    """Voice the episode; the brand sentence comes from its approved recording, everything else from Gemini."""
+    fixed = {i for i, s in enumerate(says) if is_fixed(s)}
+    free = [i for i in range(len(says)) if i not in fixed]
+    arrays = [None] * len(says)
+    for i, a in zip(free, _gemini_voice([says[i] for i in free], seg, out_dir)):
+        arrays[i] = a
+    if fixed:
+        level = float(np.median([_rms(arrays[i]) for i in free]))
+        for i in fixed:
+            arrays[i] = fixed_clip(level); print(f'beat {i}: approved brand recording', file=sys.stderr)
+    return arrays
+
+
+def _gemini_voice(says, seg, out_dir):
     """Voice the episode in a few large Gemini requests (free tier: ~10 requests/day per model), let Gemini listen back to
     each chunk, re-voice a chunk with a mispronounced word (max `retries`), still wrong -> the episode fails. A chunk that
     is much slower than the others (the voice read extra speech, e.g. the English directions) is voiced again. Returns the
@@ -402,7 +434,8 @@ def _gemini_all(says, seg, out_dir):
             print(f'chunk {c} round {rnd}: {len(idx)} beats, issues {issues}', file=sys.stderr)
             if best is None or len(issues) < best[0]:      # keep the cleanest take of this chunk
                 best = (len(issues), issues); shutil.copyfile(wav, wav.with_suffix('.best.wav'))
-            if not issues:
+            if not issues:                                 # keep it at once: a later quota stop must not lose it
+                TTS_CACHE.mkdir(parents=True, exist_ok=True); shutil.copyfile(wav, ck)
                 break
             if g.LAST_MODEL and any('extra speech' in str(x.get('word', '')).lower() for x in issues):
                 avoid.add(g.LAST_MODEL)
@@ -428,6 +461,8 @@ def _gemini_all(says, seg, out_dir):
             print(f'chunk {c} is {r / med:.2f}x slower than the rest: extra speech? voicing it again', file=sys.stderr)
             takes[c] = take(c, idx, use_cache=False)
             if rate(c) > tol * med:
+                for f in (takes[c][1], takes[c][1].with_suffix('.starts.json')):
+                    f.unlink(missing_ok=True)
                 report.append({'word': f'chunk {c}', 'heard': 'extra speech / far too long', 'note': f'{rate(c) / med:.2f}x the normal length'})
     arrays = [None] * len(says)
     for c, idx in enumerate(chunks):

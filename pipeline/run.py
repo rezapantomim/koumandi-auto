@@ -7,8 +7,10 @@ python -m pipeline.run --id S-20261202-x --dry-run   # one episode, even if not 
 import argparse, datetime as dt, json, os, pathlib, shutil, subprocess, sys, traceback
 from .common import ROOT, CFG, WORK, PUBLIC, load, save, sh
 from . import tts, media, audio, qa, notify, shorts
+from .gemini_tts import QuotaError
 
 HIST = 'data/history.json'
+QUOTA_ALERT_H = 30        # voice quota used up less than this many hours before publishing -> alert the owner
 
 
 def now():
@@ -179,9 +181,11 @@ def main():
         try:
             final, thumb, timeline, track, secs = build(ep, out)
         except Exception as e:
+            late = now() - dt.datetime.fromisoformat(ep['publish_at'].replace('Z', '+00:00'))
+            if isinstance(e, QuotaError) and late < -dt.timedelta(hours=QUOTA_ALERT_H):   # still time: go on after the quota reset
+                report.append(f'⏳ {ep["id"]}: voice quota used up, continues on the next run'); continue
             traceback.print_exc()
             report.append(f'❌ {ep["id"]}: build failed: {str(e)[:500]}')
-            late = now() - dt.datetime.fromisoformat(ep['publish_at'].replace('Z', '+00:00'))
             if late > dt.timedelta(hours=24) and not a.dry_run:          # give up: park it so the queue keeps moving
                 (ROOT / 'failed').mkdir(exist_ok=True); shutil.move(str(f), ROOT / 'failed' / f.name)
             continue
@@ -238,7 +242,7 @@ def main():
         except Exception as e:
             traceback.print_exc(); report.append(f'❌ shorts: {str(e)[:400]}')
     q = len(list((ROOT / 'queue').glob('*.json')))
-    if q < 3 and not a.dry_run:
+    if q < 2 and not a.dry_run:                          # up to 2 more are already uploaded (72 h ahead)
         report.append(f'⚠️ queue has only {q} episodes left - the weekly writer must run')
     if report:
         msg = 'KOUMANDI\n' + '\n'.join(report); print(msg)

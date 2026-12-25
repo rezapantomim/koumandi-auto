@@ -39,6 +39,9 @@ fallback themes in config/rules.md. Never repeat a title in data/topics.json or 
    words, names, foreign words, numbers, ezafe the voice could miss). Read each `say` aloud in your
    head the way a machine would; mark every homograph and the ezafe where needed. Fill `pronunciation_checked`.
    New names → add to `config/lexicon_fa.json`.
+   **Brand name:** the voice misreads «کومندی». Say it ONLY in the fixed brand sentence, as one beat of its own in the last
+   scene, copied exactly from `voice.fixed_line.say` in `config/channel.json` (`text` = the same without diacritics); its
+   approved recording is inserted. Nowhere else, also not in the story opening («کوروش، میا و ایمان رسیدن به …»).
 3. **Storyboard.** A `visual` for every beat:
    - NEVER our own Short videos (`short_clip` is forbidden in long videos; Shorts only inspire the topic).
    - Pictures first: ≥ 50% of beats `image`/`collage`, ≥ 33% `collage` (2–4 pictures that tell the moment together);

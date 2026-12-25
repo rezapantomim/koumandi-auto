@@ -1,0 +1,31 @@
+name: Voice lab
+# By hand only: experiments on already approved voice chunks. Uses no Gemini quota and publishes nothing.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lab:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        job: [brand, whisper small, whisper large-v3-turbo, whisper large-v3]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.12' }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q numpy soundfile requests faster-whisper
+      - uses: actions/cache/restore@v4
+        with:
+          path: work/tts-cache
+          key: tts-lab-${{ github.run_id }}
+          restore-keys: tts-
+      - run: python tools/voice_lab.py ${{ matrix.job }}
+      - if: matrix.job == 'brand'
+        uses: actions/upload-artifact@v5
+        with: { name: brand, path: work/lab/brand_*.wav, retention-days: 14 }

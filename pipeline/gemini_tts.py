@@ -65,17 +65,24 @@ def speak(text, wav, voice=None, model=None, style=None, avoid=()):
     models = [model] if model != g.get('model', 'gemini-3.8-flash-tts') else [model] + g.get('fallback_models', [])
     models = sorted(models, key=lambda m: m in avoid)      # stable: the usual order, avoided ones last
     part, why = None, []
+    if len(models) == 1:
+        models = models * 3                            # SAFETY refusals are random: the same text often passes the next time
     for k, m in enumerate(models):                     # each TTS model has its own free daily quota and its own filter
         try:
             j = _post(m, body)
         except QuotaError:
-            why.append(f'{m}: daily quota'); print(f'{m}: daily quota used', file=sys.stderr); continue
+            why.append(f'{m}: daily quota'); print(f'{m}: daily quota used', file=sys.stderr)
+            if len(set(models)) == 1:
+                break
+            continue
         c = (j.get('candidates') or [{}])[0]
         parts = (c.get('content') or {}).get('parts') or []
         if parts and 'inlineData' in parts[0]:
             part = parts[0]['inlineData']; LAST_MODEL = m; break
         why.append(f'{m}: no audio ({c.get("finishReason")})')   # e.g. SAFETY false positive -> next model
         print(why[-1], file=sys.stderr)
+    if part is None and why[-1].endswith('daily quota') and len(set(models)) == 1:
+        raise QuotaError(f'Gemini TTS {models[0]}: daily free quota used up')
     if part is None:
         raise RuntimeError('Gemini TTS failed on every model: ' + '; '.join(why))
     pcm = np.frombuffer(base64.b64decode(part['data']), dtype='<i2')
