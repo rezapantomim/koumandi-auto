@@ -52,7 +52,8 @@ fallback themes in config/rules.md. Never repeat a title in data/topics.json or 
      open the sheet, never a NO PREVIEW candidate; copy provider, id, url, license, credit, page, `checked`.
    - Text cards (few!): `title`, `keyword`, `list`, `stat`, `compare`, `quote` (Persian).
    - A change every beat; never 3 identical non-video types in a row.
-4. **Thumbnail:** `thumb_text` (2–4 Persian words, curiosity), `thumb_highlight` (one word of it).
+4. **Thumbnail:** read `docs/THUMBNAILS.md` and fill `thumb`, `thumb_text`, `thumb_highlight`: one huge subject, 2–4 words,
+   nothing else. Choose the picture from the contact sheets you opened.
 5. **Upload package** per config/rules.md; `playlist`: `long`.
 6. `id` = slot (`L-YYYYMMDD-<short-english-slug>`), `kind` = long, `topic_id`, `publish_at`, `sources`, `from_shorts`.
 

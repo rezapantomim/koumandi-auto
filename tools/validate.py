@@ -60,6 +60,13 @@ def check(path):
             errs.append(f'the brand sentence must be exactly one beat of its own: «{fx}»')
         if any('کومندی' in t for t in shown if t != fx):
             errs.append('«کومندی» may only be said in the fixed brand sentence')
+        # owner rule 2026-12-25: thumbnail = one huge subject + a very short headline (docs/THUMBNAILS.md)
+        ids = {str(p['id']) for b in beats for p in b['visual'].get('images', [])}
+        heroes = (ep.get('thumb') or {}).get('heroes') or []
+        if not heroes or any(str(h['id']) not in ids for h in heroes):
+            errs.append('thumb.heroes missing or not a picture of this episode (docs/THUMBNAILS.md)')
+        if not 2 <= len((ep.get('thumb_text') or '').split()) <= 4:
+            errs.append('thumb_text needs 2-4 words')
         # owner rules 2026-11-27: no own Shorts inside long videos, many collages, few text cards, re-hooks
         types = [b['visual']['type'] for b in beats]
         if 'short_clip' in types:
