@@ -75,3 +75,5 @@
 - 2026-12-25: owner chose ElevenLabs voice Meisam (`voice.elevenlabs`, model eleven_v4) for long videos; `engine` is elevenlabs.
   Gemini still listens back (words + line timing). Needs GitHub secret ELEVENLABS_API_KEY; until then only episodes due in < 30 h
   are built (Gemini voice), the others wait. Sample cost 206 credits for 413 characters; plan Creator, 122k credits/month.
+- 2026-12-25: owner: do not rebuild videos that were already made (saves credits); only new videos get Meisam. The remakes chameleon v2 and
+  tardigrade v2 wait in `paused/` (not built from there) until the owner decides; set a new `publish_at` when moving them back to `queue/`.
