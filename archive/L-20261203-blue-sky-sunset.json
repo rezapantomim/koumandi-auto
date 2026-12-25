@@ -4,8 +4,8 @@
  "topic_id": "T02",
  "publish_at": "2026-12-03T15:30:00Z",
  "playlist": "long",
- "thumb_text": "غروب آبی مریخ!",
- "thumb_highlight": "آبی",
+ "thumb_text": "غروب مریخ آبیه!",
+ "thumb_highlight": "آبیه!",
  "upload": {
   "title": "چرا آسمون بنفش نیست؟ راز رنگ‌های آسمون و غروب آبی مریخ",
   "description": "چرا آسمون ظهر آبیه، ولی غروب نارنجی و قرمز می‌شه؟ اگه موج بنفش از آبی هم کوتاه‌تره، چرا آسمون بنفش نیست؟ با کوروش، میا و ایمان بالای یه تپه با یه لیوان آب و شیر و یه چراغ‌قوه راز رنگای آسمونو کشف کن، بفهم چرا ابرا سفیدن، و ببین کدوم سیاره غروبش آبیه!\n\n{CHAPTERS}\n\nمنابع:\nNASA Space Place: Why Is the Sky Blue?: https://spaceplace.nasa.gov/blue-sky/\nScientific American: Why is the sky blue? (why not violet): https://www.scientificamerican.com/article/why-is-the-sky-blue\nBritannica: Rayleigh scattering: https://www.britannica.com/science/Rayleigh-scattering\nMet Office: Why are clouds white?: https://www.metoffice.gov.uk/weather/learn-about/weather/types-of-weather/clouds/why-are-clouds-white\nNASA Goddard: Rayleigh and Mie scattering (cloud droplets 100-1000x the wavelength): https://acd-ext.gsfc.nasa.gov/anonftp/acd/daac_ozone/Lecture4/Text/Lecture_4/raymie.html\nNASA JPL: NASA's Curiosity Rover Views Serene Sundown on Mars (2015): https://www.jpl.nasa.gov/news/nasas-curiosity-rover-views-serene-sundown-on-mars/\nUCAR Center for Science Education: Blue Skies and Red Sunsets (milk-in-water demo): https://scied.ucar.edu/activity/blue-skies-and-red-sunsets\nNASA Glenn: The Moon (sky always black): https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/moon/\n\n#کومندی #آسمون #دانستنی",
@@ -1425,6 +1425,22 @@
    "HARD 7-8: 768 words (~5.8 min), 9 scenes hook-story-fact-fact-story-fact-fact-game-summary(+cta); new title not in history/archive/queue. OK",
    "HARD 9-10: spoken Tehrani tone; open loop (planet with blue sunset) in the first sentence, paid off in scene 7; Iman's/Mia's questions as second loops; rehook gaps max 147 words. OK",
    "SOFT: real adventure (goal: best sunset photo; obstacle: nobody knows why sky is blue; surprise: orange light in the milk glass; payoff: the photo + clouds/Mars). Minus: atom icon stands in for air molecules; Earth/Mars sunset image reused 2x; milk demo has no matching photo (glass + flashlight collage)."
+  ]
+ },
+ "thumb": {
+  "heroes": [
+   {
+    "id": "8331285",
+    "x": 50,
+    "y": 50,
+    "zoom": 1.2
+   },
+   {
+    "id": "TwoWorldsOneSun Bouic 1080.jpg",
+    "x": 88,
+    "y": 45,
+    "zoom": 1.25
+   }
   ]
  }
 }

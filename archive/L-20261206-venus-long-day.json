@@ -5,8 +5,8 @@
  "publish_at": "2026-12-06T15:30:00Z",
  "not_before": "2026-12-06T08:05:00Z",
  "playlist": "long",
- "thumb_text": "روزش از سالش درازتره",
- "thumb_highlight": "درازتره",
+ "thumb_text": "خورشید از غرب درمیاد!",
+ "thumb_highlight": "غرب",
  "upload": {
   "title": "روزش از سالش درازتره! چرا زهره برعکس می‌چرخه؟",
   "description": "می‌دونستی روی زهره یه چرخش کامل از یه سال طولانی‌تره و خورشید از غرب درمیاد؟ با کوروش، میا و ایمان سوار سفینه شو و ببین چرا زهره برعکس می‌چرخه، چرا داغ‌ترین سیاره‌ی منظومه‌ی شمسیه و چطوری دانشمندا از پشت ابرای کلفتش نقشه کشیدن. آخرشم می‌فهمی چطور تو هر سال زهره تقریبا دو بار طلوع آفتاب می‌بینی!\n\n{CHAPTERS}\n\nمنابع:\nNASA Science, Venus Facts: https://science.nasa.gov/venus/facts\nNASA Space Place, All About Venus: https://spaceplace.nasa.gov/all-about-venus/\nScientific American, Why Venus Spins the Wrong Way: https://www.scientificamerican.com/article/why-venus-spins-the-wrong/\nCorreia & Laskar 2001, Nature: https://pubmed.ncbi.nlm.nih.gov/11459048/\nNASA NSSDCA, Venera 13: https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1981-106D\n\nتصاویر: NASA/JPL، ESO/Y. Beletsky (CC BY 4.0)، Kevin M. Gill (CC BY 2.0)، Pixabay\n\n#کومندی #زهره #دانستنی",
@@ -1436,5 +1436,15 @@
     }
    ]
   }
- ]
+ ],
+ "thumb": {
+  "heroes": [
+   {
+    "id": "Venus globe.jpg",
+    "x": 50,
+    "y": 50,
+    "zoom": 1.0
+   }
+  ]
+ }
 }

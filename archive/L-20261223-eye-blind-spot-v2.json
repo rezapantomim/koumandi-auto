@@ -6,8 +6,8 @@
  "topic_id": "T14",
  "publish_at": "2026-12-23T15:30:00Z",
  "playlist": "long",
- "thumb_text": "یه سوراخ تو چشمت",
- "thumb_highlight": "سوراخ",
+ "thumb_text": "چشمت گولت می‌زنه!",
+ "thumb_highlight": "گولت",
  "upload": {
   "title": "یه نقطه تو چشمت هست که هیچی نمی‌بینه! 👁️ راز نقطه‌ی کور",
   "description": "همین الان یه تیکه از دنیا جلوی چشمته که نمی‌بینیش! با کوروش، میا و ایمان برو به فرانسه‌ی نزدیک ۳۶۰ سال پیش، پیش ادم ماریوت که نقطه‌ی کور چشم رو کشف کرد. ببین چرا این نقطه هست، مغزت چطوری جاشو پر می‌کنه، چرا اختاپوس اصلا نقطه‌ی کور نداره، و با یه کاغذ و مداد نقطه‌ی کور خودتو پیدا کن.\n\n{CHAPTERS}\n\nمنابع:\nWikipedia: Blind spot (vision): https://en.wikipedia.org/wiki/Blind_spot_(vision)\nWikipedia: Optic disc: https://en.wikipedia.org/wiki/Optic_disc\nMuseo Galileo: Edme Mariotte: https://catalogue.museogalileo.it/biography/EdmeMariotte.html\nEncyclopedia.com: Mariotte, Edme: https://www.encyclopedia.com/people/science-and-technology/physics-biographies/edme-mariotte\nHanke & Kelber 2020, Frontiers in Physiology: The Eye of the Common Octopus: https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2019.01637/full\nWikipedia: Retina: https://en.wikipedia.org/wiki/Retina\n\n#کومندی #دانستنی #نقطه_کور",
@@ -919,6 +919,16 @@
    "Visuals: 0 short_clip, 2 checked stock clips (octopus with visible eye), 18/37 collages, 4/37 text cards; no 3 identical non-video types in a row; eye photos are close-ups only, no faces.",
    "Test instructions are correct: cross on the left, dot on the right, left eye closed, right eye fixes the cross -> dot falls in the right eye's temporal blind spot.",
    "Soft: some pictures reused across scenes (paper, fundus, eye close-ups); characters fade out after the story scene."
+  ]
+ },
+ "thumb": {
+  "heroes": [
+   {
+    "id": "5248678",
+    "x": 55,
+    "y": 55,
+    "zoom": 1.1
+   }
   ]
  }
 }

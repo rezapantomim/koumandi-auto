@@ -5,8 +5,8 @@
  "publish_at": "2026-12-05T15:30:00Z",
  "not_before": "2026-12-05T08:05:00Z",
  "playlist": "long",
- "thumb_text": "کامپیوتر ۲۰۰۰ ساله",
- "thumb_highlight": "۲۰۰۰",
+ "thumb_text": "کامپیوتر ۲۰۰۰ ساله؟!",
+ "thumb_highlight": "کامپیوتر",
  "upload": {
   "title": "یه کامپیوتر از ته دریا! مکانیسم آنتیکیترا چی حساب می‌کرد؟",
   "description": "سال ۱۹۰۰ غواصای اسفنج کنار جزیره‌ی آنتیکیترا یه کشتی غرق‌شده‌ی خیلی قدیمی پیدا کردن و توش یه تیکه برنز زنگ‌زده بود که بعدا معلوم شد پر از چرخ‌دنده‌ست. با کوروش، میا و ایمان برو موزه‌ی آتن و ببین این دستگاه دو هزار ساله چطوری گرفتگی‌ها، شکل ماه، تقویم و نوبت بازی‌های المپیکو حساب می‌کرد. آخرشم یه معمای بزرگ: چرا تا بیشتر از هزار سال بعدش چیزی مثل اون پیدا نشده؟\n\n{CHAPTERS}\n\nمنابع:\nFreeth et al. 2006, Nature: https://www.nature.com/articles/nature05357\nFreeth et al. 2021, Scientific Reports: https://www.nature.com/articles/s41598-021-84310-w\nScientific American (Tony Freeth): https://www.scientificamerican.com/article/decoding-an-ancient-computer/\nEncyclopaedia Britannica: https://www.britannica.com/topic/Antikythera-mechanism\nLinda Hall Library: https://www.lindahall.org/about/news/scientist-of-the-day/the-antikythera-mechanism/\n\n#کومندی #آنتیکیترا #دانستنی",
@@ -1495,5 +1495,15 @@
     }
    ]
   }
- ]
+ ],
+ "thumb": {
+  "heroes": [
+   {
+    "id": "NAMA Machine d'Anticythère 1.jpg",
+    "x": 50,
+    "y": 50,
+    "zoom": 1.1
+   }
+  ]
+ }
 }

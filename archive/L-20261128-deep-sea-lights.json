@@ -5,8 +5,8 @@
  "publish_at": "2026-11-28T15:30:00Z",
  "not_before": "2026-11-28T08:10:00Z",
  "playlist": "long",
- "thumb_text": "ته دریا چراغ داره!",
- "thumb_highlight": "چراغ",
+ "thumb_text": "ته دریا چراغه؟!",
+ "thumb_highlight": "چراغه؟!",
  "upload": {
   "title": "چرا ته دریا پر از چراغه؟ ماهی‌هایی که خودشون نور می‌سازن",
   "description": "می‌دونستی هزار متر زیر دریا هیچ نوری از خورشید نمی‌رسه، ولی اونجا پر از چراغه؟ با کوروش، میا و ایمان سوار زیردریایی شو و ببین جونورای اعماق چطوری خودشون نور می‌سازن و باهاش شکار می‌کنن، قایم می‌شن، همدیگه رو پیدا می‌کنن و فرار می‌کنن. آخرشم می‌فهمی کدوم ماهی یه چراغ‌قوه‌ی مخفی داره!\n\n{CHAPTERS}\n\nمنابع:\nNOAA Ocean Exploration: https://oceanexplorer.noaa.gov/facts/bioluminescence.html\nNOAA Ocean Service: https://oceanservice.noaa.gov/facts/light_travel.html\nSmithsonian Ocean: https://ocean.si.edu/ocean-life/fish/bioluminescence\nMartini & Haddock 2017, Scientific Reports: https://www.nature.com/articles/srep45750\n\n#کومندی #اعماق_دریا #دانستنی",
@@ -1305,6 +1305,16 @@
    "HARD 9: spoken Tehrani throughout (می‌دونستی، فکرشو بکن، بذار، واسه همین، جیم می‌شه); no bookish forms. OK",
    "HARD 10: open loop (secret-flashlight fish) at ~0:25, paid off in scene 6 (red-light dragonfish); second loop (Iman's blue question) paid off too; rehooks at words 65/155/214/318/464/588/676 (max gap 146). OK",
    "SOFT: strong hook and real adventure (goal: see a glowing fish; obstacle: lights scare animals; surprise: dots appear in the dark; payoff). Minus: several jellyfish pictures/clips (no free photos of live deep-sea fish glowing), some species pictures are old drawings or specimens; ~5.9 min estimated."
+  ]
+ },
+ "thumb": {
+  "heroes": [
+   {
+    "id": "2883",
+    "x": 50,
+    "y": 45,
+    "zoom": 1.15
+   }
   ]
  }
 }

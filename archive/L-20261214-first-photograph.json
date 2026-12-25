@@ -4,8 +4,8 @@
  "topic_id": "T09",
  "publish_at": "2026-12-14T15:30:00Z",
  "playlist": "long",
- "thumb_text": "اولین عکس دنیا!",
- "thumb_highlight": "اولین",
+ "thumb_text": "اولین سلفی دنیا؟",
+ "thumb_highlight": "سلفی",
  "upload": {
   "title": "اولین عکس دنیا: چرا تو این خیابون شلوغ فقط یه نفر هست؟",
   "description": "تو قدیمی‌ترین عکس‌های دنیا، خیابون‌های شلوغ پاریس خالی‌ان و فقط یه آقا دیده می‌شه! با کوروش، میا و ایمان برو سراغ قصه‌ی اختراع عکاسی: از اتاق تاریکی که تصویر رو برعکس نشون می‌ده، تا صفحه‌ی قیراندود نیپس که ساعت‌ها جلوی پنجره موند، دوربین داگر، اولین سلفی و رسیدن دوربین به ایران.\n\n{CHAPTERS}\n\nمنابع:\nHarry Ransom Center: The Niépce Heliograph: https://www.hrc.utexas.edu/niepce-heliograph/\nWikipedia: View from the Window at Le Gras: https://en.wikipedia.org/wiki/View_from_the_Window_at_Le_Gras\nSmarthistory: Daguerre, Boulevard du Temple: https://smarthistory.org/daguerre-paris-boulevard\nThe Met: The Daguerreian Age in France: https://www.metmuseum.org/essays/the-daguerreian-age-in-france-1839-1855\nLibrary of Congress: Robert Cornelius self-portrait: https://www.loc.gov/exhibitions/images-from-americas-library/about-this-exhibition/icons/robert-cornelius-self-portrait-1839/\nEncyclopaedia Iranica: Daguerreotype: https://www.iranicaonline.org/articles/daguerreotype\n\n#کومندی #عکاسی #تاریخ #دانستنی",
@@ -1344,5 +1344,16 @@
    "Tone: conversational Tehrani throughout; replaced 'پدیده ... با دقت' with 'ماجرا ... حسابی'. Open loop (empty Paris street, one man) set in the hook and paid off in scene 7; re-hooks every 15-105 words.",
    "Soft: story frame with Kourosh, Mia and Iman is light after scene 2; acceptable because the facts are carried as a quest (how to 'trap light')."
   ]
+ },
+ "thumb": {
+  "heroes": [
+   {
+    "id": "1839 Self-portrait by Robert Cornelius.jpg",
+    "x": 50,
+    "y": 25,
+    "zoom": 1.05
+   }
+  ],
+  "text": "bottom"
  }
 }

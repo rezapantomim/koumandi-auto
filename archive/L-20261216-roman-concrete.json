@@ -4,8 +4,8 @@
  "topic_id": "T10",
  "publish_at": "2026-12-16T15:30:00Z",
  "playlist": "long",
- "thumb_text": "راز بتن رومی",
- "thumb_highlight": "راز",
+ "thumb_text": "چرا هنوز نریخته؟!",
+ "thumb_highlight": "نریخته؟!",
  "upload": {
   "title": "گنبدی که ۱۹۰۰ ساله سرپاست: راز بتن رومی چی بود؟",
   "description": "چرا گنبد پانتئون تو رم، بدون حتی یه میله‌ی آهن، نزدیک ۱۹۰۰ ساله سرپاست، ولی پیاده‌روی جلوی خونه‌ی ما زود ترک می‌خوره؟ با کوروش، میا و ایمان برو سراغ رازهای بتن رومی: خاکستر آتشفشان، سنگ پا بالای گنبد، اسکله‌هایی که تو دریا محکم‌تر شدن و تیکه‌های آهکی که ترک رو خودشون پر می‌کنن.\n\n{CHAPTERS}\n\nمنابع:\nWikipedia: Pantheon, Rome: https://en.wikipedia.org/wiki/Pantheon,_Rome\nWikipedia: Roman concrete: https://en.wikipedia.org/wiki/Roman_concrete\nMIT News (2023): Riddle solved: Why was Roman concrete so durable?: https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106\nUniversity of Utah (2017): Roman concrete and seawater: https://unews.utah.edu/articles/roman-concrete/\nPBS Building Big: Pantheon: https://www.pbs.org/wgbh/buildingbig/wonder/structure/pantheon.html\n\n#کومندی #دانستنی #تاریخ",
@@ -965,6 +965,16 @@
    "Round 2: every say line re-read; homographs تَرَک/پُر/مُرده/گِرد/سَبُک/سِفت/زِنده/عُمر/رُم marked; ezafe marked; names via lexicon.",
    "Hooks: open loop (self-healing experiment) at 0:15 paid off in scene 5; rehooks every ~100-150 words; game scene riddle.",
    "Visuals: no short_clip; 16 collages, 18 images, 2 checked stock clips, 5 text cards (12%). Soft: some generic lab/sea pictures, captions avoid calling them Roman."
+  ]
+ },
+ "thumb": {
+  "heroes": [
+   {
+    "id": "3456741",
+    "x": 50,
+    "y": 40,
+    "zoom": 1.05
+   }
   ]
  }
 }

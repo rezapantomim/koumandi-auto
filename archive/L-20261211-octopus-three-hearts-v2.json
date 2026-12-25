@@ -4,8 +4,8 @@
  "topic_id": "T07",
  "publish_at": "2026-12-11T15:30:00Z",
  "playlist": "long",
- "thumb_text": "سه قلب، خون آبی!",
- "thumb_highlight": "آبی",
+ "thumb_text": "سه تا قلب داره!",
+ "thumb_highlight": "قلب",
  "upload": {
   "title": "اختاپوس: سه تا قلب، خون آبی و بازوهایی که خودشون حس می‌کنن!",
   "description": "یه موجود تو دریا هست که سه تا قلب داره، خونش آبیه و بیشتر سلولای عصبیش تو بازوهاشه. با کوروش، میا و ایمان برو آکواریوم و رازای اختاپوسو کشف کن: از رنگ عوض کردن تو کمتر از یه ثانیه و ابر جوهر، تا اختاپوسایی که پوست نارگیل با خودشون می‌برن. آخرش هم داستان واقعی اینکی، اختاپوسی که از آکواریوم فرار کرد!\n\n{CHAPTERS}\n\nمنابع:\nSmithsonian Magazine: Ten Curious Facts About Octopuses: https://www.smithsonianmag.com/science-nature/ten-curious-facts-about-octopuses-7625828/\nLive Science: How many hearts does an octopus have?: https://www.livescience.com/how-many-hearts-does-an-octopus-have\nHarvard Gazette: Octopus suction cups hold taste and touch sensors: https://news.harvard.edu/gazette/story/2020/10/octopus-suction-cups-hold-its-taste-and-touch-sensors/\nSmithsonian Ocean: How Octopuses and Squids Change Color: https://ocean.si.edu/ocean-life/invertebrates/how-octopuses-and-squids-change-color\nNational Geographic: Octopuses carry coconuts as instant shelters: https://www.nationalgeographic.com/animals/article/octopus-behavior-shelter-animals\nNational Geographic: Inky's daring escape: https://www.nationalgeographic.com/animals/article/160414-inky-octopus-escapes-intelligence\nBritannica: Octopus: https://www.britannica.com/animal/octopus-mollusk\n\n#کومندی #اختاپوس #دانستنی",
@@ -1321,5 +1321,15 @@
    "Soft: adventure frame (aquarium visit -> colour change surprise -> guide's 'full of secrets' -> escape payoff). Some pictures reused across beats; coconut-octopus photos show shells rather than coconuts, so the coconut itself is shown with a separate coconut-halves photo."
   ]
  },
- "replaces": "TZM5A-GUFVs"
+ "replaces": "TZM5A-GUFVs",
+ "thumb": {
+  "heroes": [
+   {
+    "id": "3262715",
+    "x": 55,
+    "y": 40,
+    "zoom": 1.1
+   }
+  ]
+ }
 }
