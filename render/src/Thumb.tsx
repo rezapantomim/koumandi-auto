@@ -8,7 +8,7 @@ const { fontFamily: LALEZAR, waitUntilDone } = loadFont('normal', { weights: ['4
 type Hero = { src: string; x: number; y: number; zoom: number; flip?: boolean };
 type Thumb = { heroes: Hero[]; arrow?: { x: number; y: number; from?: 'left' | 'right' } | null; text?: 'top' | 'bottom' };
 
-const grade = 'saturate(1.35) contrast(1.14) brightness(1.04)';
+const grade = 'saturate(1.35) contrast(1.14) brightness(1.13)';
 
 const Photo: React.FC<{ h: Hero }> = ({ h }) => (
   <Img src={staticFile(h.src)} style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: `${h.x}% ${h.y}%`,
@@ -33,7 +33,7 @@ const Headline: React.FC<{ text: string; hl: string; at: 'top' | 'bottom' }> = (
   ));
   const base: React.CSSProperties = { fontFamily: LALEZAR, fontSize: size, lineHeight: 1.25, whiteSpace: 'nowrap', direction: 'rtl' };
   return (
-    <div style={{ position: 'absolute', left: 0, right: 0, [at]: at === 'top' ? -6 : 4, display: 'flex', justifyContent: 'center' }}>
+    <div style={{ position: 'absolute', left: 0, right: 0, [at]: at === 'top' ? -6 : 52, display: 'flex', justifyContent: 'center' }}>
       <div style={{ position: 'relative' }}>
         <div style={{ ...base, position: 'absolute', inset: 0, WebkitTextStroke: `${size * 0.2}px #000`, filter: 'drop-shadow(0 10px 14px #000c)' }}>{line(true)}</div>
         <div ref={ref} style={{ ...base, position: 'relative' }}>{line(false)}</div>
@@ -66,7 +66,7 @@ export const Thumb: React.FC<Props> = (p) => {
         <div key={i} style={{ position: 'absolute', top: 0, bottom: 0, width: '50%', [i === 0 ? 'right' : 'left']: 0, overflow: 'hidden' }}><Photo h={h} /></div>
       )) : null}
       {heroes.length === 2 ? <div style={{ position: 'absolute', left: 634, top: 0, bottom: 0, width: 12, background: '#fff', boxShadow: '0 0 30px #000' }} /> : null}
-      <AbsoluteFill style={{ background: 'radial-gradient(ellipse at 50% 58%, #0000 48%, #000a 100%)' }} />
+      <AbsoluteFill style={{ background: 'radial-gradient(ellipse at 50% 58%, #0000 55%, #0008 100%)' }} />
       <AbsoluteFill style={{ background: `linear-gradient(${at === 'top' ? 180 : 0}deg, #000d 0%, #0007 24%, #0000 42%)` }} />
       {t?.arrow ? <Arrow {...t.arrow} /> : null}
       <Headline text={p.thumbText} hl={p.thumbHighlight || ''} at={at} />
