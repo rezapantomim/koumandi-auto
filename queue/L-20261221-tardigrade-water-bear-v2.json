@@ -5,8 +5,8 @@
  "topic_id": "T13",
  "publish_at": "2026-12-27T15:30:00Z",
  "playlist": "long",
- "thumb_text": "خرس نابودنشدنی؟",
- "thumb_highlight": "نابودنشدنی",
+ "thumb_text": "تو فضا زنده موند!",
+ "thumb_highlight": "زنده",
  "upload": {
   "title": "خرس آبی: جونوری که از فضا زنده برگشت! 🐻🔬",
   "description": "یه جونور نیم‌میلی‌متری که خشک می‌شه، سی سال تو فریزر می‌مونه، حتی ده روز تو فضای باز دووم میاره و باز زنده می‌شه! با کوروش، میا و ایمان یه قطره آب خزه رو زیر میکروسکوپ ببین، با خرس آبی (تاردیگرید) آشنا شو و بفهم نقطه‌ضعف عجیبش چیه.\n\n{CHAPTERS}\n\nمنابع:\nESA: Tiny animals survive exposure to space (FOTON-M3, 2007): https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Research/Tiny_animals_survive_exposure_to_space\nNational Geographic: Tardigrades become first animals to survive vacuum of space: https://www.nationalgeographic.com/science/article/tardigrades-become-first-animals-to-survive-vacuum-of-space\nTsujimoto, Imura & Kanda 2016, Cryobiology (ScienceDaily): tardigrades revived after more than 30 years frozen: https://www.sciencedaily.com/releases/2016/02/160216104552.htm\nNature News 2016: Tardigrade protein helps human DNA withstand radiation: https://www.nature.com/news/tardigrade-protein-helps-human-dna-withstand-radiation-1.20648\nNeves et al. 2020, Scientific Reports: thermotolerance of tardigrades: https://pmc.ncbi.nlm.nih.gov/articles/PMC6952461/\n\n#کومندی #دانستنی #خرس_آبی",
@@ -940,5 +940,15 @@
  "voice": {
   "engine": "gemini"
  },
- "not_before": "2026-12-26T08:00:00Z"
+ "not_before": "2026-12-26T08:00:00Z",
+ "thumb": {
+  "heroes": [
+   {
+    "id": "8090177",
+    "x": 50,
+    "y": 60,
+    "zoom": 1.1
+   }
+  ]
+ }
 }

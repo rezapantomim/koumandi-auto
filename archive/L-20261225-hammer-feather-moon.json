@@ -4,26 +4,77 @@
  "topic_id": "T15",
  "publish_at": "2026-12-25T15:30:00Z",
  "playlist": "long",
- "thumb_text": "چکش یا پر؟",
- "thumb_highlight": "پر",
+ "thumb_text": "کدوم زودتر می‌رسه؟",
+ "thumb_highlight": "زودتر",
  "upload": {
   "title": "چکش و پر رو با هم ول کردن روی ماه… کدوم زودتر رسید؟ 🌕🪶",
   "description": "اگه یه چکش و یه پر رو با هم ول کنی، کدوم زودتر می‌رسه؟ با کوروش، میا و ایمان از ارسطو و برج کلیسای دلفت برو تا گالیله و برج کج پیزا، و آخرش برو روی ماه؛ جایی که دیوید اسکات تو آپولو ۱۵ چکش و پر رو با هم ول کرد. ببین چرا وزن مهم نیست و مقصر اصلی هواست، و با دو تا کاغذ خودت امتحانش کن.\n\n{CHAPTERS}\n\nمنابع:\nNASA NSSDC: Apollo 15 Hammer-Feather Drop: https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_15_feather_drop.html\nNASA Science: The Apollo 15 Hammer-Feather Drop: https://science.nasa.gov/resource/the-apollo-15-hammer-feather-drop/\nWikipedia: Delft tower experiment: https://en.wikipedia.org/wiki/Delft_tower_experiment\nWikipedia: Galileo's Leaning Tower of Pisa experiment: https://en.wikipedia.org/wiki/Galileo%27s_Leaning_Tower_of_Pisa_experiment\nPhysics World: The legend of the leaning tower: https://physicsworld.com/a/the-legend-of-the-leaning-tower/\nPhysics World: Bowling balls and feathers in a vacuum: https://physicsworld.com/a/blockbuster-physics-bowling-balls-and-feathers-in-a-vacuum-and-more/\n\n#کومندی #دانستنی #فیزیک",
-  "tags": ["کومندی", "چکش و پر", "آزمایش ماه", "آپولو ۱۵", "گالیله", "ارسطو", "سقوط آزاد", "جاذبه", "مقاومت هوا", "خلأ", "برج پیزا", "فیزیک", "دانستنی", "علم برای نوجوانان", "بازی آموزشی", "کوروش میا ایمان", "hammer feather drop", "Apollo 15", "Galileo", "koumandi"],
-  "hashtags": ["#کومندی", "#دانستنی", "#فیزیک"],
+  "tags": [
+   "کومندی",
+   "چکش و پر",
+   "آزمایش ماه",
+   "آپولو ۱۵",
+   "گالیله",
+   "ارسطو",
+   "سقوط آزاد",
+   "جاذبه",
+   "مقاومت هوا",
+   "خلأ",
+   "برج پیزا",
+   "فیزیک",
+   "دانستنی",
+   "علم برای نوجوانان",
+   "بازی آموزشی",
+   "کوروش میا ایمان",
+   "hammer feather drop",
+   "Apollo 15",
+   "Galileo",
+   "koumandi"
+  ],
+  "hashtags": [
+   "#کومندی",
+   "#دانستنی",
+   "#فیزیک"
+  ],
   "pinned_comment": "آزمایش دو تا کاغذ رو امتحان کردی؟ 📄 کدوم زودتر رسید؟ و اگه روی ماه بودی، اول چی رو با هم ول می‌کردی؟ 🌕👇"
  },
  "sources": [
-  {"title": "NASA NSSDC: Apollo 15 Hammer-Feather Drop: at the end of the last EVA David Scott dropped a 1.32 kg aluminium geological hammer and a falcon feather from about 1.6 m; they hit the surface together; transcript 'Mr. Galileo was correct in his findings'", "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_15_feather_drop.html"},
-  {"title": "NASA Science: The Apollo 15 Hammer-Feather Drop (video, 1971)", "url": "https://science.nasa.gov/resource/the-apollo-15-hammer-feather-drop/"},
-  {"title": "Atlas Obscura: The Falcon Feather on the Moon (feather from the Air Force Academy falcon mascot; LM named Falcon; 2 August 1971)", "url": "https://www.atlasobscura.com/articles/objects-of-intrigue-the-falcon-feather-on-the-moon"},
-  {"title": "Wikipedia: Delft tower experiment: Simon Stevin and Jan Cornets de Groot, 1586, two lead balls, one ten times heavier, dropped about 30 feet from the Nieuwe Kerk tower in Delft onto a board, landed together", "url": "https://en.wikipedia.org/wiki/Delft_tower_experiment"},
-  {"title": "Wikipedia: Galileo's Leaning Tower of Pisa experiment: told only by his student and secretary Vincenzo Viviani, doubted by most historians; Galileo's thought experiment with tied heavy and light bodies refutes Aristotle", "url": "https://en.wikipedia.org/wiki/Galileo%27s_Leaning_Tower_of_Pisa_experiment"},
-  {"title": "Physics World: The legend of the leaning tower", "url": "https://physicsworld.com/a/the-legend-of-the-leaning-tower/"},
-  {"title": "Physics World: Brian Cox, BBC Human Universe (2014): bowling ball and feathers fall together in NASA's Space Power Facility, the world's largest vacuum chamber, after hours of pumping out the air", "url": "https://physicsworld.com/a/blockbuster-physics-bowling-balls-and-feathers-in-a-vacuum-and-more/"},
-  {"title": "NASA Moon fact sheet: surface gravity 1.62 m/s2, about 1/6 of Earth's; essentially no atmosphere", "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"}
+  {
+   "title": "NASA NSSDC: Apollo 15 Hammer-Feather Drop: at the end of the last EVA David Scott dropped a 1.32 kg aluminium geological hammer and a falcon feather from about 1.6 m; they hit the surface together; transcript 'Mr. Galileo was correct in his findings'",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_15_feather_drop.html"
+  },
+  {
+   "title": "NASA Science: The Apollo 15 Hammer-Feather Drop (video, 1971)",
+   "url": "https://science.nasa.gov/resource/the-apollo-15-hammer-feather-drop/"
+  },
+  {
+   "title": "Atlas Obscura: The Falcon Feather on the Moon (feather from the Air Force Academy falcon mascot; LM named Falcon; 2 August 1971)",
+   "url": "https://www.atlasobscura.com/articles/objects-of-intrigue-the-falcon-feather-on-the-moon"
+  },
+  {
+   "title": "Wikipedia: Delft tower experiment: Simon Stevin and Jan Cornets de Groot, 1586, two lead balls, one ten times heavier, dropped about 30 feet from the Nieuwe Kerk tower in Delft onto a board, landed together",
+   "url": "https://en.wikipedia.org/wiki/Delft_tower_experiment"
+  },
+  {
+   "title": "Wikipedia: Galileo's Leaning Tower of Pisa experiment: told only by his student and secretary Vincenzo Viviani, doubted by most historians; Galileo's thought experiment with tied heavy and light bodies refutes Aristotle",
+   "url": "https://en.wikipedia.org/wiki/Galileo%27s_Leaning_Tower_of_Pisa_experiment"
+  },
+  {
+   "title": "Physics World: The legend of the leaning tower",
+   "url": "https://physicsworld.com/a/the-legend-of-the-leaning-tower/"
+  },
+  {
+   "title": "Physics World: Brian Cox, BBC Human Universe (2014): bowling ball and feathers fall together in NASA's Space Power Facility, the world's largest vacuum chamber, after hours of pumping out the air",
+   "url": "https://physicsworld.com/a/blockbuster-physics-bowling-balls-and-feathers-in-a-vacuum-and-more/"
+  },
+  {
+   "title": "NASA Moon fact sheet: surface gravity 1.62 m/s2, about 1/6 of Earth's; essentially no atmosphere",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+  }
  ],
- "from_shorts": ["TG-222"],
+ "from_shorts": [
+  "TG-222"
+ ],
  "pronunciation_checked": [
   "پَر (feather), never پُر: پَر، پَرِ یه شاهین، پَرِش (his feather); but هَوا پُر اَز ذَرّه‌ها (full)",
   "پَرِش (jump) in پَرِشِ بَعدی",
@@ -37,230 +88,956 @@
   "ezafe kasra marked: سُؤالِ ساده، آخَرِ ویدیو، آقایِ گالیله، سَفَرِ کومَندی، یونانِ باستان، فیلسوفِ مَعروف، اِسمِ اَرَسطو، نَزدیکِ دو هِزار، پَرِشِ بَعدی، سالِ هِزار، بالایِ بُرجِ کَلیسایِ شَهرِ دِلفت، گُلوله‌یِ سُربی، دَه بَرابَرِ، حُدودِ نُه، تَخته‌یِ پایین، اُستادِ جَوون، بُرجِ کَجِ پیزا، تویِ ذِهن، سَنگِ سَنگین، سَنگِ سَبُک، مِثلِ تَرمُز، طِبقِ هَمون، ذَرّه‌هایِ ریز، جِلویِ هَر چیزی، مُقاوِمَتِ هَوا، چَترِ نِجات، چَکُشِ سَنگین، سُؤالِ اَصلی، دُوُمِ اوت، فَضاپِیمایِ آپولو، رویِ ماه، اِسمِ ماه‌نِشینِشون، آخَرِ آخَرین، جِلویِ دوربین، پَرِ یه شاهین، خاکِ ماه، مِثلِ چَکُش، یِک شِشُمِ زَمین، سُؤالِ عَجیب‌تَر، تِکون دادَنِ یه چیزِ سَنگین، توپِ کوچیک، اُتاقِ خَلَأِ دُنیا، مالِ ناسا، هَوایِ اُتاق، توپِ بولینگ، نوبَتِ توئه، بَرگه‌یِ کاغَذِ عِینِ هَم، چیزایِ سَبُک، رازِ تازه، اَپِ کومَندی"
  ],
  "scenes": [
-  {"title": "چکش یا پر؟", "layer": "hook", "beats": [
-   {"text": "یه سؤال ساده: اگه یه چکش و یه پر رو با هم ول کنی، کدوم زودتر می‌رسه زمین؟",
-    "say": "یه سُؤالِ ساده: اَگه یه چَکُش و یه پَر رو با هَم وِل کُنی، کُدوم زودتَر می‌رِسه زَمین؟",
-    "visual": {"type": "collage", "images": [
-     {"provider": "pixabay", "id": "682767", "url": "https://pixabay.com/get/g50f6597c2578f3c9b592031ff3402d5fc4bba70b60818f68fdd99086ec59171145ea3d11d710b7274b9a6ae73dd4b599c323c2916337e90a96a07b91f81382c0_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/hammer-sledgehammer-mallet-tool-682767/", "checked": "a heavy old sledgehammer head on a dark background", "caption": "چکش"},
-     {"provider": "pixabay", "id": "6184325", "url": "https://pixabay.com/get/g5133d853b4c657b9843c8b2a47ac4ac86e060bc0068bccdaef7831928943aff3797b1b1cdeae3aa4dea18f541f31ef258f82dc1c17bca164a2c4c85ebe5d1680_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/feather-ice-snow-plume-6184325/", "checked": "a single soft grey-white feather lying on snow", "caption": "پر"}]},
-    "sfx": "riser"},
-   {"text": "معلومه، چکش! ولی یه جا هست که این دو تا دقیقا با هم می‌رسن.",
-    "say": "مَعلومه، چَکُش! وَلی یه جا هَست که این دو تا دَقیقاً با هَم می‌رِسَن.",
-    "visual": {"type": "image", "images": [
-     {"provider": "pixabay", "id": "8855057", "url": "https://pixabay.com/get/g3e0c1537d90bbaff490597bedbf34fb65f9f32d168c2b25635c0c9d909ce9c285fbb206b521cbe667fc016c6ec28cf1496ce991cac41914f3fd2f60886856c84_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/moon-lunar-craters-space-moonlight-8855057/", "checked": "a bright full moon with dark seas and craters on a black sky"}]}},
-   {"text": "آخر ویدیو می‌گم چرا یه فضانورد اونجا گفت: «آقای گالیله درست می‌گفت!»",
-    "say": "آخَرِ ویدیو می‌گَم چِرا یه فَضانَوَرد اونجا گُفت: «آقایِ گالیله دُرُست می‌گُفت!»",
-    "visual": {"type": "image", "images": [
-     {"provider": "pixabay", "id": "60582", "url": "https://pixabay.com/get/gb644fc612f5fce4e555466dba8272b55eaf3c6d47f1b8afab2ba7453e277259085ee52ce1f7ccafc2940b63cbf739f94_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/astronaut-moon-landing-apollo-11-60582/", "checked": "an Apollo astronaut in a white spacesuit standing on the grey lunar surface"}]},
-    "rehook": true},
-   {"text": "ولی اول باید بریم خیلی عقب‌تر؛ بیشتر از دو هزار و سیصد سال پیش!",
-    "say": "وَلی اَوَّل بایَد بِریم خِیلی عَقَب‌تَر؛ بیشتَر اَز دو هِزار و سیصَد سال پیش!",
-    "visual": {"type": "title", "text": "چکش یا پر؟", "highlight": "پر"},
-    "sfx": "reveal"}
-  ]},
-  {"title": "حرف ارسطو و برج دلفت", "layer": "story", "beats": [
-   {"text": "کوروش، میا و ایمان تو سفر کومندی رسیدن به یونان باستان، پیش یه فیلسوف معروف به اسم ارسطو.",
-    "say": "کوروش، میا و ایمان تو سَفَرِ کومَندی رِسیدَن به یونانِ باستان، پیشِ یه فیلسوفِ مَعروف به اِسمِ اَرَسطو.",
-    "visual": {"type": "collage", "images": [
-     {"provider": "pixabay", "id": "5397886", "url": "https://pixabay.com/get/gd68534c173c0438e856445bc434879ac2bc4bb4eba80dbd6df2f7e4ad36108aad8344cdd75d243e1ffa494ca9acc59dd53b8cc57e75d01960151be43d97f144a_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/sculpture-bronze-figure-aristotle-5397886/", "checked": "bronze statue of the seated philosopher Aristotle in front of a red stone building", "caption": "ارسطو"},
-     {"provider": "pixabay", "id": "478105", "url": "https://pixabay.com/get/gd988cd201f9353b60864d4a9a41177f47f0296638c4b85a6059e18544b133b9872b80a2466d0506bedfdcfda1b3267ff53e7cfbca3ab17a4c0753d72f103c220_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/fresco-vatican-vatican-museums-478105/", "checked": "Raphael's fresco The School of Athens: many ancient Greek thinkers under big arches", "caption": "یونان باستان"}]},
-    "sfx": "whoosh"},
-   {"text": "ارسطو گفت: «هر چی سنگین‌تر باشه، تندتر میفته. سنگ از برگ تندتره، برگ از پر.»",
-    "say": "اَرَسطو گُفت: «هَر چی سَنگین‌تَر باشه، تُندتَر میفته. سَنگ اَز بَرگ تُندتَره، بَرگ اَز پَر.»",
-    "visual": {"type": "image", "images": [
-     {"provider": "pixabay", "id": "2298848", "url": "https://pixabay.com/get/g4cbed880326eb42bd368869ff52326f4518b3c1e4b9c9a19817c50b8a7bac12f7be4021b2316e914c5f454f136b008c456a1883393120e623f126276122460f1_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/sculpture-bronze-figure-aristotle-2298848/", "checked": "close view of the bronze Aristotle statue writing, against a blue sky"}]}},
-   {"text": "ایمان سر تکون داد: «خب معلومه دیگه!» آخه هر روز همینو می‌بینیم، نه؟",
-    "say": "ایمان سَر تِکون داد: «خُب مَعلومه دیگه!» آخه هَر روز هَمینو می‌بینیم، نه؟",
-    "visual": {"type": "collage", "images": [
-     {"provider": "pixabay", "id": "15539", "url": "https://pixabay.com/get/g5b91230363740371f5ae8585ee11d4fb5af0397431a6bc3c12327e447fc556ee853a5be5c08442f19bbf33c1744413c8_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/tools-hammer-wrench-screw-nails-15539/", "checked": "a steel hammer and a wrench with screws on a white background"},
-     {"provider": "pixabay", "id": "5488401", "url": "https://pixabay.com/get/g5ba0b6fc8e5c3c248c33785945e9bd612eef0cbd4d6e321e34bd32bcdb6e7b369eace8b83eaa48167de47483fd0d9d6cf2fbb40311eaf4493dc08fa9e6e61646_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/feather-bird-feather-filigree-5488401/", "checked": "close-up of a soft pink-orange feather"}]}},
-   {"text": "نزدیک دو هزار سال، خیلیا همینو باور داشتن. ولی کمتر کسی واقعا امتحانش کرده بود!",
-    "say": "نَزدیکِ دو هِزار سال، خِیلیا هَمینو باوَر داشتَن. وَلی کَمتَر کَسی واقِعاً اِمتِحانِش کَرده بود!",
-    "visual": {"type": "image", "images": [
-     {"provider": "pixabay", "id": "1659717", "url": "https://pixabay.com/get/g1ff6f7b781f44db4577da8e6e8569846b506afa06585bb281a67a594751eef3d53b4fcf7dd5b13f7f4614aa197e998c0d12606bb248887777d3c3bf28b2fa88e_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/christmas-background-book-read-old-1659717/", "checked": "a row of very old leather-bound books on a shelf"}]}},
-   {"text": "پرش بعدی: هلند، سال هزار و پونصد و هشتاد و شش. یه دانشمند به اسم سیمون استوین با دوستش رفتن بالای برج کلیسای شهر دلفت.",
-    "say": "پَرِشِ بَعدی: هُلَند، سالِ هِزار و پونصَد و هَشتاد و شِش. یه دانِشمَند به اِسمِ سیمون اِستِوین با دوستِش رَفتَن بالایِ بُرجِ کَلیسایِ شَهرِ دِلفت.",
-    "visual": {"type": "collage", "images": [
-     {"provider": "pixabay", "id": "2677981", "url": "https://pixabay.com/get/g262cb6310185616f6c46ad673d9a077b4c8e4b1f3b335b0cd4ad77b018fc3a451442544bbf3add4cc2a517dbcbbe34ec5319a3e1fe29eccd4c3842b645659717_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/cathedral-church-protestant-2677981/", "checked": "tall Gothic church tower with a clock in Delft, Netherlands, white clouds behind", "caption": "دلفت"},
-     {"provider": "pixabay", "id": "106229", "url": "https://pixabay.com/get/g0a3390fdd47195355082f047e29f2b46998ba61c1a4c6897035d3e7ce0ab600fe3ae581e8376df872a6784cf24365b813000d13a3cf1001355741edee0b7eb87_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/delft-netherlands-city-skyline-106229/", "checked": "skyline of the old Dutch town of Delft with two tall church towers above red roofs"}]},
-    "sfx": "whoosh"},
-   {"text": "دو تا گلوله‌ی سربی داشتن؛ یکیش ده برابر اون یکی سنگین‌تر بود! از حدود نه متری با هم ولشون کردن…",
-    "say": "دو تا گُلوله‌یِ سُربی داشتَن؛ یِکیش دَه بَرابَرِ اون یکی سَنگین‌تَر بود! اَز حُدودِ نُه مِتری با هَم وِلِشون کَردَن…",
-    "visual": {"type": "image", "images": [
-     {"provider": "pixabay", "id": "5431788", "url": "https://pixabay.com/get/gacfae80da3304869c02ae3e60e95b4c4470591f0aa65b6c05ea58c434403c9e1aff297b2ea7cdf2dc3ae5f946c9519a2213c60e03ea7467bb0981477df15a20f_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/cat-ball-kitten-steel-petanque-5431788/", "checked": "a big shiny metal ball next to a small wooden ball on the floor (a heavy and a light ball)"}]}},
-   {"text": "تق! هر دو تقریبا با هم خوردن به تخته‌ی پایین. میا گفت: «یعنی ارسطو اشتباه می‌کرد؟!»",
-    "say": "تَق! هَر دو تَقریباً با هَم خوردَن به تَخته‌یِ پایین. میا گُفت: «یَعنی اَرَسطو اِشتِباه می‌کَرد؟!»",
-    "visual": {"type": "collage", "images": [
-     {"provider": "pixabay", "id": "256213", "url": "https://pixabay.com/get/gc0d93659cded26822730656b7dcfa04dc6774c1ee7a0ad1cbcfdeb55072a9c453f2e1b75fcc8155f8be014c9b426ce5cedc5043b46396d5d4bb653ea7c121b2f_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/newtons-cradle-balls-ball-share-256213/", "checked": "Newton's cradle: shiny steel balls about to hit each other", "caption": "تق!"},
-     {"provider": "pixabay", "id": "4327510", "url": "https://pixabay.com/get/g1d916924c0831a96e3c759d5350e3b947e698d4880cfb599f0b1af2c10ad4c975faca0e8372638216637c6007197ce80cd9cc2d7957195276e68b3e3614cb9e0_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/the-netherlands-delft-architecture-4327510/", "checked": "old church with a tall tower above red-roofed houses in Delft"}]},
-    "rehook": true, "sfx": "pop"}
-  ]},
-  {"title": "راز برج کج", "layer": "story", "beats": [
-   {"text": "چند سال بعد، تو ایتالیا، یه استاد جوون به اسم گالیله هم داشت به همین سؤال فکر می‌کرد.",
-    "say": "چَند سال بَعد، تو ایتالیا، یه اُستادِ جَوون به اِسمِ گالیله هَم داشت به هَمین سُؤال فِکر می‌کَرد.",
-    "visual": {"type": "image", "images": [
-     {"provider": "pixabay", "id": "4368166", "url": "https://pixabay.com/get/g620b4103a58d01a1b4d010c35ccd1224e5250c5b2dc511ad3b2df37beaac48466258a87a36fd3d91fa58adf0f5d20f671b0f40cb86673557a8a007421c300e46_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/illustrations/galileo-telescope-invention-4368166/", "checked": "old engraved portrait of Galileo in an ornate frame, with a telescope drawn on parchment"}]}},
-   {"text": "حتما شنیدی که گالیله از بالای برج کج پیزا دو تا گلوله انداخت پایین، نه؟",
-    "say": "حَتماً شِنیدی که گالیله اَز بالایِ بُرجِ کَجِ پیزا دو تا گُلوله اَنداخت پایین، نه؟",
-    "visual": {"type": "collage", "images": [
-     {"provider": "pixabay", "id": "4426291", "url": "https://pixabay.com/get/g21275047d3980e3b57ec111644d6b3b5826997a75ece70ca1b42cfed328b9c102167b4a71c13d91fff9dc85d085d28a894b43b12f359a701371ad2036ce7668f_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/tower-of-pisa-pisa-architecture-4426291/", "checked": "the white Leaning Tower of Pisa leaning on a green lawn", "caption": "برج پیزا"},
-     {"provider": "pixabay", "id": "4484564", "url": "https://pixabay.com/get/g1e27d0c2233c993b5ef47db8a39c7ec77da147dfd2911c5fc4a16f30cb1d2c49cce915753d606a5c03d5c6a7fc57b1ec57f10f9bcf3c11554b11a742bd8e2edb_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/pisa-italy-leaning-tower-of-pisa-4484564/", "checked": "the Leaning Tower of Pisa under a blue sky with clouds"}]}},
-   {"text": "ولی یه راز: این داستانو فقط شاگردش سال‌ها بعد نوشته، و خیلی از تاریخ‌دانا شک دارن که واقعا اتفاق افتاده باشه!",
-    "say": "وَلی یه راز: این داستانو فَقَط شاگِردِش سال‌ها بَعد نِوِشته، و خِیلی اَز تاریخ‌دانا شَک دارَن که واقِعاً اِتِّفاق اُفتاده باشه!",
-    "visual": {"type": "collage", "images": [
-     {"provider": "pixabay", "id": "1998120", "url": "https://pixabay.com/get/gba39511352d94d93554d1faa9db33fedbd8731b2b61ee96c22a41fe5e77728bdfc58b4b7afc9301952c5c7bc00a9b8a63cba6d7390fa3a80dc18c0ede23e50bb_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/pisa-leaning-tower-of-pisa-tower-1998120/", "checked": "the Leaning Tower of Pisa seen from below with a red flag on top"},
-     {"provider": "pixabay", "id": "10225493", "url": "https://pixabay.com/get/g57f3b1b513e4df832933e6d7b6dc8c08e118377a2ff821adbc3fff4887bf56263524f73d99e580585a261b2ae479c85a3388eef88cfca28fb6be688bae8bbbf9_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/old-pages-literature-historical-10225493/", "checked": "yellowed old printed book pages scattered on a table", "caption": "یه داستان؟"}]},
-    "rehook": true},
-   {"text": "چیزی که مطمئنیم، یه آزمایش توی ذهنه. گالیله گفت: «فرض کن یه سنگ سنگین و یه سنگ سبکو با طناب به هم ببندیم.»",
-    "say": "چیزی که مُطمَئِنیم، یه آزمایش تویِ ذِهنه. گالیله گُفت: «فَرض کُن یه سَنگِ سَنگین و یه سَنگِ سَبُکو با طَناب به هَم بِبَندیم.»",
-    "visual": {"type": "image", "images": [
-     {"provider": "pixabay", "id": "3364324", "url": "https://pixabay.com/get/gaf26790bf8b8db929518ff5568e7ec2b02460e38c9695e6f97d9b46945aa941c94cc000e54eea3b184209791c426e0754ad079ca855159d82a471a3e20a464a4_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/stones-balance-harmony-inspiration-3364324/", "checked": "smooth grey stones stacked on each other with a rope and an old key on top"}]}},
-   {"text": "اگه ارسطو راست بگه، سنگ سبک کندتر میفته و مثل ترمز، سنگ سنگینو عقب نگه می‌داره. پس باید آروم‌تر بیفتن.",
-    "say": "اَگه اَرَسطو راست بِگه، سَنگِ سَبُک کُندتَر میفته و مِثلِ تَرمُز، سَنگِ سَنگینو عَقَب نِگَه می‌داره. پَس بایَد آروم‌تَر بیفتَن.",
-    "visual": {"type": "collage", "images": [
-     {"provider": "pixabay", "id": "5431788", "url": "https://pixabay.com/get/gacfae80da3304869c02ae3e60e95b4c4470591f0aa65b6c05ea58c434403c9e1aff297b2ea7cdf2dc3ae5f946c9519a2213c60e03ea7467bb0981477df15a20f_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/cat-ball-kitten-steel-petanque-5431788/", "checked": "a big heavy metal ball and a small light wooden ball", "caption": "سنگین و سبک"},
-     {"provider": "pixabay", "id": "3364324", "url": "https://pixabay.com/get/gaf26790bf8b8db929518ff5568e7ec2b02460e38c9695e6f97d9b46945aa941c94cc000e54eea3b184209791c426e0754ad079ca855159d82a471a3e20a464a4_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/stones-balance-harmony-inspiration-3364324/", "checked": "stones stacked together with a rope"}]}},
-   {"text": "ولی صبر کن! دو تا سنگ به هم بسته، روی هم از هر کدومشون سنگین‌ترن. پس طبق همون قانون باید تندتر بیفتن!",
-    "say": "وَلی صَبر کُن! دو تا سَنگِ به هَم بَسته، رویِ هَم اَز هَر کُدومِشون سَنگین‌تَرَن. پَس طِبقِ هَمون قانون بایَد تُندتَر بیفتَن!",
-    "visual": {"type": "image", "images": [
-     {"provider": "pixabay", "id": "4368208", "url": "https://pixabay.com/get/g795b143ceb9a362e7a64667fa4cc4739fa5e809437d0ed07005322794139a04b0bd39f4704419530ef46ce929fc4ad0d5ff20e44c025962473ff0e5864a78536_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/illustrations/galileo-telescope-invention-4368208/", "checked": "engraved Galileo portrait in a decorated frame beside a sketch of a telescope"}]},
-    "rehook": true},
-   {"text": "هم آروم‌تر، هم تندتر؟ نمی‌شه که! گالیله گفت پس فقط یه جواب می‌مونه: سنگین و سبک، با هم میفتن.",
-    "say": "هَم آروم‌تَر، هَم تُندتَر؟ نِمی‌شه که! گالیله گُفت پَس فَقَط یه جَواب می‌مونه: سَنگین و سَبُک، با هَم میفتَن.",
-    "visual": {"type": "collage", "images": [
-     {"provider": "pixabay", "id": "4368166", "url": "https://pixabay.com/get/g620b4103a58d01a1b4d010c35ccd1224e5250c5b2dc511ad3b2df37beaac48466258a87a36fd3d91fa58adf0f5d20f671b0f40cb86673557a8a007421c300e46_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/illustrations/galileo-telescope-invention-4368166/", "checked": "Galileo engraving with a telescope on old parchment", "caption": "گالیله"},
-     {"provider": "pixabay", "id": "256213", "url": "https://pixabay.com/get/gc0d93659cded26822730656b7dcfa04dc6774c1ee7a0ad1cbcfdeb55072a9c453f2e1b75fcc8155f8be014c9b426ce5cedc5043b46396d5d4bb653ea7c121b2f_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/newtons-cradle-balls-ball-share-256213/", "checked": "row of identical steel balls hanging side by side"}]}}
-  ]},
-  {"title": "مقصر کیه؟", "layer": "fact", "beats": [
-   {"text": "ایمان یه پر از جیبش درآورد و ولش کرد. پر تاب خورد و آروم آروم اومد پایین. «پس این چی؟!»",
-    "say": "ایمان یه پَر اَز جیبِش دَرآوَرد و وِلِش کَرد. پَر تاب خورد و آروم آروم اومَد پایین. «پَس این چی؟!»",
-    "visual": {"type": "collage", "images": [
-     {"provider": "pixabay", "id": "6184325", "url": "https://pixabay.com/get/g5133d853b4c657b9843c8b2a47ac4ac86e060bc0068bccdaef7831928943aff3797b1b1cdeae3aa4dea18f541f31ef258f82dc1c17bca164a2c4c85ebe5d1680_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/feather-ice-snow-plume-6184325/", "checked": "a light grey-white feather resting on snow"},
-     {"provider": "pixabay", "id": "10075497", "url": "https://pixabay.com/get/gb3930359b5d60dcfd0ae2f178c9f52a469d2dec6e9619911d748fa5211d9f364f7be113d966be76839b5d0fae0d871ebbb370bbd986f7dee8ad2b3fd5aaa4425_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/peacock-nature-bird-feathers-10075497/", "checked": "a white peacock with its fan of white feathers spread", "caption": "پر"}]},
-    "rehook": true},
-   {"text": "ایمان حق داشت. ولی مقصر وزن نیست؛ مقصر هواست! هوا پر از ذره‌های ریزه که جلوی هر چیزی که میفته رو می‌گیرن.",
-    "say": "ایمان حَق داشت. وَلی مُقَصِّر وَزن نیست؛ مُقَصِّر هَواست! هَوا پُر اَز ذَرّه‌هایِ ریزه که جِلویِ هَر چیزی که میفته رو می‌گیرَن.",
-    "visual": {"type": "image", "images": [
-     {"provider": "pixabay", "id": "5488401", "url": "https://pixabay.com/get/g5ba0b6fc8e5c3c248c33785945e9bd612eef0cbd4d6e321e34bd32bcdb6e7b369eace8b83eaa48167de47483fd0d9d6cf2fbb40311eaf4493dc08fa9e6e61646_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/feather-bird-feather-filigree-5488401/", "checked": "macro of a wide soft feather with fine filaments"}]}},
-   {"text": "به این می‌گن مقاومت هوا. چتر نجات هم دقیقا با همین کار می‌کنه!",
-    "say": "به این می‌گَن مُقاوِمَتِ هَوا. چَترِ نِجات هَم دَقیقاً با هَمین کار می‌کُنه!",
-    "visual": {"type": "image", "images": [
-     {"provider": "pixabay", "id": "7519058", "url": "https://pixabay.com/get/g3a6f92f3ddaea62344710ac1bf0ac3ed4f0736037cad58701a8336d475557323632e404660467b6fe27c3e4b941fe64f13bb3ef3d77ba0f13bf7b046e6776f3b_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/sky-clouds-skydivers-parachute-7519058/", "checked": "a wide round parachute with a skydiver hanging below it in a blue sky"}]}},
-   {"text": "پر سبک و پهنه، هوا راحت هلش می‌ده عقب. ولی برای یه چکش سنگین، این هل دادن تقریبا هیچی نیست.",
-    "say": "پَر سَبُک و پَهنه، هَوا راحَت هُلِش می‌ده عَقَب. وَلی بَرایِ یه چَکُشِ سَنگین، این هُل دادَن تَقریباً هیچی نیست.",
-    "visual": {"type": "collage", "images": [
-     {"provider": "pixabay", "id": "6184325", "url": "https://pixabay.com/get/g5133d853b4c657b9843c8b2a47ac4ac86e060bc0068bccdaef7831928943aff3797b1b1cdeae3aa4dea18f541f31ef258f82dc1c17bca164a2c4c85ebe5d1680_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/feather-ice-snow-plume-6184325/", "checked": "a light feather lying on snow", "caption": "سبک و پهن"},
-     {"provider": "pixabay", "id": "15539", "url": "https://pixabay.com/get/g5b91230363740371f5ae8585ee11d4fb5af0397431a6bc3c12327e447fc556ee853a5be5c08442f19bbf33c1744413c8_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/tools-hammer-wrench-screw-nails-15539/", "checked": "a solid steel hammer on a white background", "caption": "سنگین"}]}},
-   {"text": "پس سؤال اصلی اینه: اگه هوا رو کلا برداریم چی می‌شه؟ برای جوابش باید بریم… ماه!",
-    "say": "پَس سُؤالِ اَصلی اینه: اَگه هَوا رو کُلّاً بَرداریم چی می‌شه؟ بَرایِ جَوابِش بایَد بِریم… ماه!",
-    "visual": {"type": "image", "images": [
-     {"provider": "pixabay", "id": "11014", "url": "https://pixabay.com/get/gf97c9f7cfc67caaca6f7ec2c40e7b7920952081490cefb63c2dd862fd32a41df2a24e1162a763e70e459b64133af6eb1_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/earth-moon-lunar-surface-11014/", "checked": "the blue Earth rising above the grey horizon of the Moon (Apollo photo)"}]},
-    "rehook": true, "sfx": "whoosh"}
-  ]},
-  {"title": "آزمایش روی ماه", "layer": "story", "beats": [
-   {"text": "دوم اوت هزار و نهصد و هفتاد و یک. فضاپیمای آپولو پونزده روی ماه نشسته بود.",
-    "say": "دُوُمِ اوت هِزار و نُهصَد و هَفتاد و یِک. فَضاپِیمایِ آپولو پونزده رویِ ماه نِشَسته بود.",
-    "visual": {"type": "collage", "images": [
-     {"provider": "wikimedia", "id": "Apollo 15 flag, rover, LM, Irwin.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Apollo_15_flag%2C_rover%2C_LM%2C_Irwin.jpg/1280px-Apollo_15_flag%2C_rover%2C_LM%2C_Irwin.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Apollo_15_flag,_rover,_LM,_Irwin.jpg", "checked": "Apollo 15 on the Moon: astronaut saluting by the flag, the lunar module and the lunar rover", "caption": "آپولو ۱۵"},
-     {"provider": "wikimedia", "id": "Falcon lunar module on the Moon.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Falcon_lunar_module_on_the_Moon.jpg/1280px-Falcon_lunar_module_on_the_Moon.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Falcon_lunar_module_on_the_Moon.jpg", "checked": "the small Apollo 15 lunar module far away among grey lunar hills"}]}},
-   {"text": "جالبه بدونی اسم ماه‌نشینشون «شاهین» بود! فرمانده‌شون هم دیوید اسکات بود.",
-    "say": "جالِبه بِدونی اِسمِ ماه‌نِشینِشون «شاهین» بود! فَرمانده‌شون هَم دیوید اِسکات بود.",
-    "visual": {"type": "collage", "images": [
-     {"provider": "pixabay", "id": "5073270", "url": "https://pixabay.com/get/g3c00b4a498fc2296d83903235f998198abcafa6038ca571ce9a4d26b9497970ec5a2ca979dfa5fc5163a170797da6ee37cb494cfeaf3f4424a6b5c61d9082d55_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/bird-kestrel-falcon-hawk-animal-5073270/", "checked": "close-up of a falcon's head with yellow eye-ring, dark background", "caption": "شاهین"},
-     {"provider": "wikimedia", "id": "Apollo 15 Lunar Module Falcon - 51358762770.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Apollo_15_Lunar_Module_Falcon_-_51358762770.jpg/1280px-Apollo_15_Lunar_Module_Falcon_-_51358762770.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Apollo_15_Lunar_Module_Falcon_-_51358762770.jpg", "checked": "the gold-foil Apollo 15 lunar module Falcon standing on the lunar surface"}]}},
-   {"text": "آخر آخرین پیاده‌رویشون، اسکات جلوی دوربین وایستاد: یه چکش تو یه دست، یه پر تو اون یکی دست.",
-    "say": "آخَرِ آخَرین پیاده‌رَویِشون، اِسکات جِلویِ دوربین وایستاد: یه چَکُش تو یه دَست، یه پَر تو اون یکی دَست.",
-    "visual": {"type": "image", "images": [
-     {"provider": "wikimedia", "id": "Apollo 15 Lunar Module Falcon - 51357978113.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Apollo_15_Lunar_Module_Falcon_-_51357978113.jpg/1280px-Apollo_15_Lunar_Module_Falcon_-_51357978113.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Apollo_15_Lunar_Module_Falcon_-_51357978113.jpg", "checked": "the Apollo 15 lunar module Falcon on the grey Moon, the landing site where the hammer-feather drop took place"}]}},
-   {"text": "پرش هم واقعی بود: پر یه شاهین! حدس بزن چی شد؟ هر دو رو با هم ول کرد…",
-    "say": "پَرِش هَم واقِعی بود: پَرِ یه شاهین! حَدس بِزَن چی شُد؟ هَر دو رو با هَم وِل کَرد…",
-    "visual": {"type": "image", "images": [
-     {"provider": "pixabay", "id": "2678684", "url": "https://pixabay.com/get/gc4a365461261b09293d34c93b63101a8f1e980529c7b11c6903f21fc3cdfc79577f75daf6f0390c662779de4a7d77c5157bc0ade333955eecf43c49bcc3f2ac0_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/gyrfalcon-falcon-bird-raptor-2678684/", "checked": "a pale falcon looking straight at the camera, its feathers clearly visible"}]},
-    "rehook": true, "sfx": "tick"},
-   {"text": "و هر دو دقیقا با هم خوردن به خاک ماه! اسکات گفت: «آقای گالیله درست می‌گفت!»",
-    "say": "و هَر دو دَقیقاً با هَم خوردَن به خاکِ ماه! اِسکات گُفت: «آقایِ گالیله دُرُست می‌گُفت!»",
-    "visual": {"type": "collage", "images": [
-     {"provider": "pixabay", "id": "60615", "url": "https://pixabay.com/get/g33fecbb1dd5f66a0b5b92a2193db54a60c00eedd965271b152ba54fc03f35b17ad129c2e07df9eeb4c668d07d72e10fa_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/space-station-moon-landing-apollo-15-60615/", "checked": "Apollo 15 photo: astronaut, flag, lunar module and rover on the grey lunar surface"},
-     {"provider": "pixabay", "id": "508756", "url": "https://pixabay.com/get/g48df06424c94d2fd28b60e703033241d84b5358b646b7eb971fc2bee59b4c629de207c4a4c581eaf9d18dd9dab0d1e45978eff3e25eab7216f438aa029cd02f5_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/moon-lunar-crater-crater-508756/", "checked": "close-up of the grey cratered surface of the Moon", "caption": "خاک ماه"}]},
-    "sfx": "reveal"}
-  ]},
-  {"title": "چرا با هم؟", "layer": "fact", "beats": [
-   {"text": "چرا؟ چون ماه تقریبا هیچ هوایی نداره. وقتی هوا نباشه، مقاومتی هم نیست؛ پس پر هم مثل چکش میفته.",
-    "say": "چِرا؟ چون ماه تَقریباً هیچ هَوایی نَداره. وَقتی هَوا نَباشه، مُقاوِمَتی هَم نیست؛ پَس پَر هَم مِثلِ چَکُش میفته.",
-    "visual": {"type": "image", "images": [
-     {"provider": "pixabay", "id": "8855057", "url": "https://pixabay.com/get/g3e0c1537d90bbaff490597bedbf34fb65f9f32d168c2b25635c0c9d909ce9c285fbb206b521cbe667fc016c6ec28cf1496ce991cac41914f3fd2f60886856c84_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/moon-lunar-craters-space-moonlight-8855057/", "checked": "the full moon alone on a black sky"}]}},
-   {"text": "البته ماه جاذبه داره، ولی حدود یک ششم زمین. واسه همین اونجا همه‌چیز آروم‌تر میفته… ولی همه با هم!",
-    "say": "اَلبَتّه ماه جاذِبه داره، وَلی حُدودِ یِک شِشُمِ زَمین. واسه هَمین اونجا هَمه‌چیز آروم‌تَر میفته… وَلی هَمه با هَم!",
-    "visual": {"type": "stat", "value": "۱/۶", "label": "جاذبه‌ی ماه نسبت به زمین"}},
-   {"text": "حالا یه سؤال عجیب‌تر: اصلا چرا یه چکش سنگین تندتر نمیفته؟ زمین اونو محکم‌تر می‌کشه دیگه!",
-    "say": "حالا یه سُؤالِ عَجیب‌تَر: اَصلاً چِرا یه چَکُشِ سَنگین تُندتَر نِمیفته؟ زَمین اونو مُحکَم‌تَر می‌کِشه دیگه!",
-    "visual": {"type": "image", "images": [
-     {"provider": "pixabay", "id": "880735", "url": "https://pixabay.com/get/g06551f3e19f2ab0198c877cc057458157c0ba43d4f4a5669778c7bbc2f6916f3bd7d15bc0a4cb7f403915e065cae62881c6c85915d6897fec9fe2865c1eb7878_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/confused-muddled-illogical-880735/", "checked": "a heavy hammer coming down on a screw in wood, a wrench beside it"}]},
-    "rehook": true},
-   {"text": "آره، ولی تکون دادن یه چیز سنگین هم سخت‌تره. یه قطارو با یه توپ کوچیک مقایسه کن!",
-    "say": "آره، وَلی تِکون دادَنِ یه چیزِ سَنگین هَم سَخت‌تَره. یه قَطارو با یه توپِ کوچیک مُقایِسه کُن!",
-    "visual": {"type": "collage", "images": [
-     {"provider": "pixabay", "id": "3173387", "url": "https://pixabay.com/get/g707932e9405614a053fe72e3a942fa1c38d7941c0d3633ea290728014c56d0dc3ff836e19c35e4c005912b742d83f1f782bcaefd11f0eb78d48da7fbf841a84b_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/regional-train-transport-schubzug-3173387/", "checked": "a long blue-and-white passenger train standing at a station", "caption": "سخت"},
-     {"provider": "pixabay", "id": "5431788", "url": "https://pixabay.com/get/gacfae80da3304869c02ae3e60e95b4c4470591f0aa65b6c05ea58c434403c9e1aff297b2ea7cdf2dc3ae5f946c9519a2213c60e03ea7467bb0981477df15a20f_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/cat-ball-kitten-steel-petanque-5431788/", "checked": "a small light wooden ball on the floor", "caption": "آسون"}]}},
-   {"text": "این دو تا دقیقا همدیگه رو خنثی می‌کنن. نتیجه: اگه هوا نباشه، همه‌چیز یه جور میفته؛ سنگین یا سبک.",
-    "say": "این دو تا دَقیقاً هَمدیگه رو خُنثی می‌کُنَن. نَتیجه: اَگه هَوا نَباشه، هَمه‌چیز یه جور میفته؛ سَنگین یا سَبُک.",
-    "visual": {"type": "image", "images": [
-     {"provider": "pixabay", "id": "256213", "url": "https://pixabay.com/get/gc0d93659cded26822730656b7dcfa04dc6774c1ee7a0ad1cbcfdeb55072a9c453f2e1b75fcc8155f8be014c9b426ce5cedc5043b46396d5d4bb653ea7c121b2f_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/newtons-cradle-balls-ball-share-256213/", "checked": "Newton's cradle: identical steel balls hanging in balance"}]}},
-   {"text": "تازه، سال دو هزار و چهارده همینو روی زمین هم امتحان کردن؛ تو بزرگ‌ترین اتاق خلأ دنیا، مال ناسا تو آمریکا.",
-    "say": "تازه، سالِ دو هِزار و چَهارده هَمینو رویِ زَمین هَم اِمتِحان کَردَن؛ تو بُزُرگ‌تَرین اُتاقِ خَلَأِ دُنیا، مالِ ناسا تو آمریکا.",
-    "visual": {"type": "collage", "images": [
-     {"provider": "wikimedia", "id": "Space Power Facility, World's Largest Vacuum Chamber.jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Space_Power_Facility%2C_World%27s_Largest_Vacuum_Chamber.jpg/1280px-Space_Power_Facility%2C_World%27s_Largest_Vacuum_Chamber.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Space_Power_Facility,_World%27s_Largest_Vacuum_Chamber.jpg", "checked": "inside NASA's Space Power Facility: a gigantic metal chamber with tiny people in white suits", "caption": "اتاق خلأ"},
-     {"provider": "wikimedia", "id": "Space Power Facility at NASA’s Plum Brook Station (GRC-1969-C-00723).jpg", "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Space_Power_Facility_at_NASA%E2%80%99s_Plum_Brook_Station_%28GRC-1969-C-00723%29.jpg/1280px-Space_Power_Facility_at_NASA%E2%80%99s_Plum_Brook_Station_%28GRC-1969-C-00723%29.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Space_Power_Facility_at_NASA%E2%80%99s_Plum_Brook_Station_(GRC-1969-C-00723).jpg", "checked": "the big domed building of NASA's Space Power Facility at Plum Brook, Ohio"}]},
-    "rehook": true},
-   {"text": "ساعت‌ها هوای اتاقو کشیدن بیرون، بعد یه توپ بولینگ و چند تا پر رو با هم ول کردن… و با هم رسیدن پایین!",
-    "say": "ساعَت‌ها هَوایِ اُتاقو کِشیدَن بیرون، بَعد یه توپِ بولینگ و چَند تا پَر رو با هَم وِل کَردَن… و با هَم رِسیدَن پایین!",
-    "visual": {"type": "collage", "images": [
-     {"provider": "pixabay", "id": "2440916", "url": "https://pixabay.com/get/g3c9d9ba8915962cc59d1c87edcd34d3461a2717eba7e73cac4313c6f00a4c8a9b826b7648da6a68e703e1df70bea97d686ae645100f5dd92fa273db0c08523a6_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/bowling-bocce-entertainment-2440916/", "checked": "a black bowling ball in front of a row of black bowling pins, white background", "caption": "توپ بولینگ"},
-     {"provider": "pixabay", "id": "10075497", "url": "https://pixabay.com/get/gb3930359b5d60dcfd0ae2f178c9f52a469d2dec6e9619911d748fa5211d9f364f7be113d966be76839b5d0fae0d871ebbb370bbd986f7dee8ad2b3fd5aaa4425_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/peacock-nature-bird-feathers-10075497/", "checked": "a fan of white feathers", "caption": "پر"}]},
-    "sfx": "pop"}
-  ]},
-  {"title": "آزمایش تو خونه", "layer": "game", "beats": [
-   {"text": "حالا نوبت توئه! دو تا برگه‌ی کاغذ عین هم بردار. یکیشو مچاله کن، اون یکی صاف بمونه.",
-    "say": "حالا نوبَتِ توئه! دو تا بَرگه‌یِ کاغَذِ عِینِ هَم بَردار. یِکیشو مُچاله کُن، اون یکی صاف بِمونه.",
-    "visual": {"type": "image", "images": [
-     {"provider": "pixabay", "id": "62015", "url": "https://pixabay.com/get/gc10bdde60ab7ba9956a50bab65cfa3bced1741497a2f2c8f800709944b8fefdcae9fc02133e37b3f3a2948a76f0ab3a1_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/white-paper-sheet-62015/", "checked": "a single white crumpled paper ball on a plain grey table"}]},
-    "rehook": true, "sfx": "whoosh"},
-   {"text": "وزنشون که یکیه. حالا با هم ولشون کن. کدوم زودتر می‌رسه؟ فکر کن…",
-    "say": "وَزنِشون که یِکیه. حالا با هَم وِلِشون کُن. کُدوم زودتَر می‌رِسه؟ فِکر کُن…",
-    "visual": {"type": "keyword", "text": "مچاله یا صاف؟", "highlight": "مچاله"},
-    "rehook": true, "sfx": "tick"},
-   {"text": "جواب: مچاله! چون هوا کمتر بهش گیر می‌ده. وزن یکیه، ولی شکل فرق داره. یعنی باز هم مقصر هواست!",
-    "say": "جَواب: مُچاله! چون هَوا کَمتَر بِهِش گیر می‌ده. وَزن یِکیه، وَلی شِکل فَرق داره. یَعنی باز هَم مُقَصِّر هَواست!",
-    "visual": {"type": "collage", "images": [
-     {"provider": "pixabay", "id": "1551431", "url": "https://pixabay.com/get/gbcebb6fae0589523866c01866479d3f9b05857d4d908a89c7653886d6aa5cc02a8ca63d83c21d2df4760eab5f34ebaa1883b092e60061c4cfffd8c41166b468a_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/crumpled-paper-abstract-antique-1551431/", "checked": "a tightly crumpled white paper ball close-up", "caption": "مچاله"},
-     {"provider": "pixabay", "id": "7519058", "url": "https://pixabay.com/get/g3a6f92f3ddaea62344710ac1bf0ac3ed4f0736037cad58701a8336d475557323632e404660467b6fe27c3e4b941fe64f13bb3ef3d77ba0f13bf7b046e6776f3b_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/sky-clouds-skydivers-parachute-7519058/", "checked": "a wide open parachute slowly carrying a skydiver", "caption": "پهن"}]},
-    "sfx": "reveal"}
-  ]},
-  {"title": "سه نکته", "layer": "summary", "beats": [
-   {"text": "پس یادت باشه: یک، اگه هوا نباشه، سنگین و سبک با هم میفتن. دو، هوا جلوی چیزای سبک و پهنو می‌گیره. سه، روی ماه، چکش و پر با هم رسیدن!",
-    "say": "پَس یادِت باشه: یِک، اَگه هَوا نَباشه، سَنگین و سَبُک با هَم میفتَن. دو، هَوا جِلویِ چیزایِ سَبُک و پَهنو می‌گیره. سه، رویِ ماه، چَکُش و پَر با هَم رِسیدَن!",
-    "visual": {"type": "list", "text": "سه نکته", "items": ["بدون هوا، سنگین و سبک با هم میفتن", "هوا جلوی چیزای سبک و پهنو می‌گیره", "روی ماه، چکش و پر با هم رسیدن"]},
-    "sfx": "pop"}
-  ]},
-  {"title": "سفر بعدی", "layer": "cta", "beats": [
-   {"text": "تو کومندی هم کوروش، میا و ایمان هر بار یه راز تازه کشف می‌کنن. اپ کومندی به‌زودی میاد!",
-    "say": "تو کومَندی هَم کوروش، میا و ایمان هَر بار یه رازِ تازه کَشف می‌کُنَن. اَپِ کومَندی بِه‌زودی میاد!",
-    "visual": {"type": "collage", "images": [
-     {"provider": "pixabay", "id": "2528477", "url": "https://pixabay.com/get/g469a92079e76a80388ee28d19147b335e3b5b8b898e0bff44539b3860cb40189136649269334662a244ab3c708cc2d9772ce8e2e2498d25245c6d502fe197b28_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/adventure-treasure-map-old-world-map-2528477/", "checked": "an old torn treasure map with a compass, gold coins and a seal on a wooden table"},
-     {"provider": "pixabay", "id": "4896141", "url": "https://pixabay.com/get/gca845bc76a4dfbf509245335d03ddf13235eadc055b0508d2d89d764422193190ba76bb545a5be15a0e0ea7c7fefbdf56e1f7f6873290397c7b19bb1aa171277_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/vintage-map-compass-atlas-coins-4896141/", "checked": "an old compass, a coin and a key lying on a vintage map"}]}},
-   {"text": "حالا تو بگو: اگه روی ماه بودی، اول چی رو با هم ول می‌کردی؟ تو کامنتا بنویس، کانالو سابسکرایب کن و این ویدیو رو به یه دوست هم نشون بده!",
-    "say": "حالا تو بِگو: اَگه رویِ ماه بودی، اَوَّل چی رو با هَم وِل می‌کَردی؟ تو کامِنتا بِنِویس، کانالو سابسکرایب کُن و این ویدیو رو به یه دوست هَم نِشون بِده!",
-    "visual": {"type": "image", "images": [
-     {"provider": "pixabay", "id": "60582", "url": "https://pixabay.com/get/gb644fc612f5fce4e555466dba8272b55eaf3c6d47f1b8afab2ba7453e277259085ee52ce1f7ccafc2940b63cbf739f94_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/astronaut-moon-landing-apollo-11-60582/", "checked": "an astronaut in a white spacesuit walking on the Moon"}]}}
-  ]}
+  {
+   "title": "چکش یا پر؟",
+   "layer": "hook",
+   "beats": [
+    {
+     "text": "یه سؤال ساده: اگه یه چکش و یه پر رو با هم ول کنی، کدوم زودتر می‌رسه زمین؟",
+     "say": "یه سُؤالِ ساده: اَگه یه چَکُش و یه پَر رو با هَم وِل کُنی، کُدوم زودتَر می‌رِسه زَمین؟",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "682767",
+        "url": "https://pixabay.com/get/g50f6597c2578f3c9b592031ff3402d5fc4bba70b60818f68fdd99086ec59171145ea3d11d710b7274b9a6ae73dd4b599c323c2916337e90a96a07b91f81382c0_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/hammer-sledgehammer-mallet-tool-682767/",
+        "checked": "a heavy old sledgehammer head on a dark background",
+        "caption": "چکش"
+       },
+       {
+        "provider": "pixabay",
+        "id": "6184325",
+        "url": "https://pixabay.com/get/g5133d853b4c657b9843c8b2a47ac4ac86e060bc0068bccdaef7831928943aff3797b1b1cdeae3aa4dea18f541f31ef258f82dc1c17bca164a2c4c85ebe5d1680_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/feather-ice-snow-plume-6184325/",
+        "checked": "a single soft grey-white feather lying on snow",
+        "caption": "پر"
+       }
+      ]
+     },
+     "sfx": "riser"
+    },
+    {
+     "text": "معلومه، چکش! ولی یه جا هست که این دو تا دقیقا با هم می‌رسن.",
+     "say": "مَعلومه، چَکُش! وَلی یه جا هَست که این دو تا دَقیقاً با هَم می‌رِسَن.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "8855057",
+        "url": "https://pixabay.com/get/g3e0c1537d90bbaff490597bedbf34fb65f9f32d168c2b25635c0c9d909ce9c285fbb206b521cbe667fc016c6ec28cf1496ce991cac41914f3fd2f60886856c84_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/moon-lunar-craters-space-moonlight-8855057/",
+        "checked": "a bright full moon with dark seas and craters on a black sky"
+       }
+      ]
+     }
+    },
+    {
+     "text": "آخر ویدیو می‌گم چرا یه فضانورد اونجا گفت: «آقای گالیله درست می‌گفت!»",
+     "say": "آخَرِ ویدیو می‌گَم چِرا یه فَضانَوَرد اونجا گُفت: «آقایِ گالیله دُرُست می‌گُفت!»",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "60582",
+        "url": "https://pixabay.com/get/gb644fc612f5fce4e555466dba8272b55eaf3c6d47f1b8afab2ba7453e277259085ee52ce1f7ccafc2940b63cbf739f94_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/astronaut-moon-landing-apollo-11-60582/",
+        "checked": "an Apollo astronaut in a white spacesuit standing on the grey lunar surface"
+       }
+      ]
+     },
+     "rehook": true
+    },
+    {
+     "text": "ولی اول باید بریم خیلی عقب‌تر؛ بیشتر از دو هزار و سیصد سال پیش!",
+     "say": "وَلی اَوَّل بایَد بِریم خِیلی عَقَب‌تَر؛ بیشتَر اَز دو هِزار و سیصَد سال پیش!",
+     "visual": {
+      "type": "title",
+      "text": "چکش یا پر؟",
+      "highlight": "پر"
+     },
+     "sfx": "reveal"
+    }
+   ]
+  },
+  {
+   "title": "حرف ارسطو و برج دلفت",
+   "layer": "story",
+   "beats": [
+    {
+     "text": "کوروش، میا و ایمان تو سفر کومندی رسیدن به یونان باستان، پیش یه فیلسوف معروف به اسم ارسطو.",
+     "say": "کوروش، میا و ایمان تو سَفَرِ کومَندی رِسیدَن به یونانِ باستان، پیشِ یه فیلسوفِ مَعروف به اِسمِ اَرَسطو.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "5397886",
+        "url": "https://pixabay.com/get/gd68534c173c0438e856445bc434879ac2bc4bb4eba80dbd6df2f7e4ad36108aad8344cdd75d243e1ffa494ca9acc59dd53b8cc57e75d01960151be43d97f144a_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/sculpture-bronze-figure-aristotle-5397886/",
+        "checked": "bronze statue of the seated philosopher Aristotle in front of a red stone building",
+        "caption": "ارسطو"
+       },
+       {
+        "provider": "pixabay",
+        "id": "478105",
+        "url": "https://pixabay.com/get/gd988cd201f9353b60864d4a9a41177f47f0296638c4b85a6059e18544b133b9872b80a2466d0506bedfdcfda1b3267ff53e7cfbca3ab17a4c0753d72f103c220_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/fresco-vatican-vatican-museums-478105/",
+        "checked": "Raphael's fresco The School of Athens: many ancient Greek thinkers under big arches",
+        "caption": "یونان باستان"
+       }
+      ]
+     },
+     "sfx": "whoosh"
+    },
+    {
+     "text": "ارسطو گفت: «هر چی سنگین‌تر باشه، تندتر میفته. سنگ از برگ تندتره، برگ از پر.»",
+     "say": "اَرَسطو گُفت: «هَر چی سَنگین‌تَر باشه، تُندتَر میفته. سَنگ اَز بَرگ تُندتَره، بَرگ اَز پَر.»",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "2298848",
+        "url": "https://pixabay.com/get/g4cbed880326eb42bd368869ff52326f4518b3c1e4b9c9a19817c50b8a7bac12f7be4021b2316e914c5f454f136b008c456a1883393120e623f126276122460f1_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/sculpture-bronze-figure-aristotle-2298848/",
+        "checked": "close view of the bronze Aristotle statue writing, against a blue sky"
+       }
+      ]
+     }
+    },
+    {
+     "text": "ایمان سر تکون داد: «خب معلومه دیگه!» آخه هر روز همینو می‌بینیم، نه؟",
+     "say": "ایمان سَر تِکون داد: «خُب مَعلومه دیگه!» آخه هَر روز هَمینو می‌بینیم، نه؟",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "15539",
+        "url": "https://pixabay.com/get/g5b91230363740371f5ae8585ee11d4fb5af0397431a6bc3c12327e447fc556ee853a5be5c08442f19bbf33c1744413c8_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/tools-hammer-wrench-screw-nails-15539/",
+        "checked": "a steel hammer and a wrench with screws on a white background"
+       },
+       {
+        "provider": "pixabay",
+        "id": "5488401",
+        "url": "https://pixabay.com/get/g5ba0b6fc8e5c3c248c33785945e9bd612eef0cbd4d6e321e34bd32bcdb6e7b369eace8b83eaa48167de47483fd0d9d6cf2fbb40311eaf4493dc08fa9e6e61646_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/feather-bird-feather-filigree-5488401/",
+        "checked": "close-up of a soft pink-orange feather"
+       }
+      ]
+     }
+    },
+    {
+     "text": "نزدیک دو هزار سال، خیلیا همینو باور داشتن. ولی کمتر کسی واقعا امتحانش کرده بود!",
+     "say": "نَزدیکِ دو هِزار سال، خِیلیا هَمینو باوَر داشتَن. وَلی کَمتَر کَسی واقِعاً اِمتِحانِش کَرده بود!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1659717",
+        "url": "https://pixabay.com/get/g1ff6f7b781f44db4577da8e6e8569846b506afa06585bb281a67a594751eef3d53b4fcf7dd5b13f7f4614aa197e998c0d12606bb248887777d3c3bf28b2fa88e_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/christmas-background-book-read-old-1659717/",
+        "checked": "a row of very old leather-bound books on a shelf"
+       }
+      ]
+     }
+    },
+    {
+     "text": "پرش بعدی: هلند، سال هزار و پونصد و هشتاد و شش. یه دانشمند به اسم سیمون استوین با دوستش رفتن بالای برج کلیسای شهر دلفت.",
+     "say": "پَرِشِ بَعدی: هُلَند، سالِ هِزار و پونصَد و هَشتاد و شِش. یه دانِشمَند به اِسمِ سیمون اِستِوین با دوستِش رَفتَن بالایِ بُرجِ کَلیسایِ شَهرِ دِلفت.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "2677981",
+        "url": "https://pixabay.com/get/g262cb6310185616f6c46ad673d9a077b4c8e4b1f3b335b0cd4ad77b018fc3a451442544bbf3add4cc2a517dbcbbe34ec5319a3e1fe29eccd4c3842b645659717_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/cathedral-church-protestant-2677981/",
+        "checked": "tall Gothic church tower with a clock in Delft, Netherlands, white clouds behind",
+        "caption": "دلفت"
+       },
+       {
+        "provider": "pixabay",
+        "id": "106229",
+        "url": "https://pixabay.com/get/g0a3390fdd47195355082f047e29f2b46998ba61c1a4c6897035d3e7ce0ab600fe3ae581e8376df872a6784cf24365b813000d13a3cf1001355741edee0b7eb87_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/delft-netherlands-city-skyline-106229/",
+        "checked": "skyline of the old Dutch town of Delft with two tall church towers above red roofs"
+       }
+      ]
+     },
+     "sfx": "whoosh"
+    },
+    {
+     "text": "دو تا گلوله‌ی سربی داشتن؛ یکیش ده برابر اون یکی سنگین‌تر بود! از حدود نه متری با هم ولشون کردن…",
+     "say": "دو تا گُلوله‌یِ سُربی داشتَن؛ یِکیش دَه بَرابَرِ اون یکی سَنگین‌تَر بود! اَز حُدودِ نُه مِتری با هَم وِلِشون کَردَن…",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "5431788",
+        "url": "https://pixabay.com/get/gacfae80da3304869c02ae3e60e95b4c4470591f0aa65b6c05ea58c434403c9e1aff297b2ea7cdf2dc3ae5f946c9519a2213c60e03ea7467bb0981477df15a20f_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/cat-ball-kitten-steel-petanque-5431788/",
+        "checked": "a big shiny metal ball next to a small wooden ball on the floor (a heavy and a light ball)"
+       }
+      ]
+     }
+    },
+    {
+     "text": "تق! هر دو تقریبا با هم خوردن به تخته‌ی پایین. میا گفت: «یعنی ارسطو اشتباه می‌کرد؟!»",
+     "say": "تَق! هَر دو تَقریباً با هَم خوردَن به تَخته‌یِ پایین. میا گُفت: «یَعنی اَرَسطو اِشتِباه می‌کَرد؟!»",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "256213",
+        "url": "https://pixabay.com/get/gc0d93659cded26822730656b7dcfa04dc6774c1ee7a0ad1cbcfdeb55072a9c453f2e1b75fcc8155f8be014c9b426ce5cedc5043b46396d5d4bb653ea7c121b2f_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/newtons-cradle-balls-ball-share-256213/",
+        "checked": "Newton's cradle: shiny steel balls about to hit each other",
+        "caption": "تق!"
+       },
+       {
+        "provider": "pixabay",
+        "id": "4327510",
+        "url": "https://pixabay.com/get/g1d916924c0831a96e3c759d5350e3b947e698d4880cfb599f0b1af2c10ad4c975faca0e8372638216637c6007197ce80cd9cc2d7957195276e68b3e3614cb9e0_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/the-netherlands-delft-architecture-4327510/",
+        "checked": "old church with a tall tower above red-roofed houses in Delft"
+       }
+      ]
+     },
+     "rehook": true,
+     "sfx": "pop"
+    }
+   ]
+  },
+  {
+   "title": "راز برج کج",
+   "layer": "story",
+   "beats": [
+    {
+     "text": "چند سال بعد، تو ایتالیا، یه استاد جوون به اسم گالیله هم داشت به همین سؤال فکر می‌کرد.",
+     "say": "چَند سال بَعد، تو ایتالیا، یه اُستادِ جَوون به اِسمِ گالیله هَم داشت به هَمین سُؤال فِکر می‌کَرد.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "4368166",
+        "url": "https://pixabay.com/get/g620b4103a58d01a1b4d010c35ccd1224e5250c5b2dc511ad3b2df37beaac48466258a87a36fd3d91fa58adf0f5d20f671b0f40cb86673557a8a007421c300e46_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/galileo-telescope-invention-4368166/",
+        "checked": "old engraved portrait of Galileo in an ornate frame, with a telescope drawn on parchment"
+       }
+      ]
+     }
+    },
+    {
+     "text": "حتما شنیدی که گالیله از بالای برج کج پیزا دو تا گلوله انداخت پایین، نه؟",
+     "say": "حَتماً شِنیدی که گالیله اَز بالایِ بُرجِ کَجِ پیزا دو تا گُلوله اَنداخت پایین، نه؟",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "4426291",
+        "url": "https://pixabay.com/get/g21275047d3980e3b57ec111644d6b3b5826997a75ece70ca1b42cfed328b9c102167b4a71c13d91fff9dc85d085d28a894b43b12f359a701371ad2036ce7668f_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/tower-of-pisa-pisa-architecture-4426291/",
+        "checked": "the white Leaning Tower of Pisa leaning on a green lawn",
+        "caption": "برج پیزا"
+       },
+       {
+        "provider": "pixabay",
+        "id": "4484564",
+        "url": "https://pixabay.com/get/g1e27d0c2233c993b5ef47db8a39c7ec77da147dfd2911c5fc4a16f30cb1d2c49cce915753d606a5c03d5c6a7fc57b1ec57f10f9bcf3c11554b11a742bd8e2edb_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/pisa-italy-leaning-tower-of-pisa-4484564/",
+        "checked": "the Leaning Tower of Pisa under a blue sky with clouds"
+       }
+      ]
+     }
+    },
+    {
+     "text": "ولی یه راز: این داستانو فقط شاگردش سال‌ها بعد نوشته، و خیلی از تاریخ‌دانا شک دارن که واقعا اتفاق افتاده باشه!",
+     "say": "وَلی یه راز: این داستانو فَقَط شاگِردِش سال‌ها بَعد نِوِشته، و خِیلی اَز تاریخ‌دانا شَک دارَن که واقِعاً اِتِّفاق اُفتاده باشه!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1998120",
+        "url": "https://pixabay.com/get/gba39511352d94d93554d1faa9db33fedbd8731b2b61ee96c22a41fe5e77728bdfc58b4b7afc9301952c5c7bc00a9b8a63cba6d7390fa3a80dc18c0ede23e50bb_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/pisa-leaning-tower-of-pisa-tower-1998120/",
+        "checked": "the Leaning Tower of Pisa seen from below with a red flag on top"
+       },
+       {
+        "provider": "pixabay",
+        "id": "10225493",
+        "url": "https://pixabay.com/get/g57f3b1b513e4df832933e6d7b6dc8c08e118377a2ff821adbc3fff4887bf56263524f73d99e580585a261b2ae479c85a3388eef88cfca28fb6be688bae8bbbf9_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/old-pages-literature-historical-10225493/",
+        "checked": "yellowed old printed book pages scattered on a table",
+        "caption": "یه داستان؟"
+       }
+      ]
+     },
+     "rehook": true
+    },
+    {
+     "text": "چیزی که مطمئنیم، یه آزمایش توی ذهنه. گالیله گفت: «فرض کن یه سنگ سنگین و یه سنگ سبکو با طناب به هم ببندیم.»",
+     "say": "چیزی که مُطمَئِنیم، یه آزمایش تویِ ذِهنه. گالیله گُفت: «فَرض کُن یه سَنگِ سَنگین و یه سَنگِ سَبُکو با طَناب به هَم بِبَندیم.»",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "3364324",
+        "url": "https://pixabay.com/get/gaf26790bf8b8db929518ff5568e7ec2b02460e38c9695e6f97d9b46945aa941c94cc000e54eea3b184209791c426e0754ad079ca855159d82a471a3e20a464a4_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/stones-balance-harmony-inspiration-3364324/",
+        "checked": "smooth grey stones stacked on each other with a rope and an old key on top"
+       }
+      ]
+     }
+    },
+    {
+     "text": "اگه ارسطو راست بگه، سنگ سبک کندتر میفته و مثل ترمز، سنگ سنگینو عقب نگه می‌داره. پس باید آروم‌تر بیفتن.",
+     "say": "اَگه اَرَسطو راست بِگه، سَنگِ سَبُک کُندتَر میفته و مِثلِ تَرمُز، سَنگِ سَنگینو عَقَب نِگَه می‌داره. پَس بایَد آروم‌تَر بیفتَن.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "5431788",
+        "url": "https://pixabay.com/get/gacfae80da3304869c02ae3e60e95b4c4470591f0aa65b6c05ea58c434403c9e1aff297b2ea7cdf2dc3ae5f946c9519a2213c60e03ea7467bb0981477df15a20f_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/cat-ball-kitten-steel-petanque-5431788/",
+        "checked": "a big heavy metal ball and a small light wooden ball",
+        "caption": "سنگین و سبک"
+       },
+       {
+        "provider": "pixabay",
+        "id": "3364324",
+        "url": "https://pixabay.com/get/gaf26790bf8b8db929518ff5568e7ec2b02460e38c9695e6f97d9b46945aa941c94cc000e54eea3b184209791c426e0754ad079ca855159d82a471a3e20a464a4_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/stones-balance-harmony-inspiration-3364324/",
+        "checked": "stones stacked together with a rope"
+       }
+      ]
+     }
+    },
+    {
+     "text": "ولی صبر کن! دو تا سنگ به هم بسته، روی هم از هر کدومشون سنگین‌ترن. پس طبق همون قانون باید تندتر بیفتن!",
+     "say": "وَلی صَبر کُن! دو تا سَنگِ به هَم بَسته، رویِ هَم اَز هَر کُدومِشون سَنگین‌تَرَن. پَس طِبقِ هَمون قانون بایَد تُندتَر بیفتَن!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "4368208",
+        "url": "https://pixabay.com/get/g795b143ceb9a362e7a64667fa4cc4739fa5e809437d0ed07005322794139a04b0bd39f4704419530ef46ce929fc4ad0d5ff20e44c025962473ff0e5864a78536_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/galileo-telescope-invention-4368208/",
+        "checked": "engraved Galileo portrait in a decorated frame beside a sketch of a telescope"
+       }
+      ]
+     },
+     "rehook": true
+    },
+    {
+     "text": "هم آروم‌تر، هم تندتر؟ نمی‌شه که! گالیله گفت پس فقط یه جواب می‌مونه: سنگین و سبک، با هم میفتن.",
+     "say": "هَم آروم‌تَر، هَم تُندتَر؟ نِمی‌شه که! گالیله گُفت پَس فَقَط یه جَواب می‌مونه: سَنگین و سَبُک، با هَم میفتَن.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "4368166",
+        "url": "https://pixabay.com/get/g620b4103a58d01a1b4d010c35ccd1224e5250c5b2dc511ad3b2df37beaac48466258a87a36fd3d91fa58adf0f5d20f671b0f40cb86673557a8a007421c300e46_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/galileo-telescope-invention-4368166/",
+        "checked": "Galileo engraving with a telescope on old parchment",
+        "caption": "گالیله"
+       },
+       {
+        "provider": "pixabay",
+        "id": "256213",
+        "url": "https://pixabay.com/get/gc0d93659cded26822730656b7dcfa04dc6774c1ee7a0ad1cbcfdeb55072a9c453f2e1b75fcc8155f8be014c9b426ce5cedc5043b46396d5d4bb653ea7c121b2f_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/newtons-cradle-balls-ball-share-256213/",
+        "checked": "row of identical steel balls hanging side by side"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "مقصر کیه؟",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "ایمان یه پر از جیبش درآورد و ولش کرد. پر تاب خورد و آروم آروم اومد پایین. «پس این چی؟!»",
+     "say": "ایمان یه پَر اَز جیبِش دَرآوَرد و وِلِش کَرد. پَر تاب خورد و آروم آروم اومَد پایین. «پَس این چی؟!»",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "6184325",
+        "url": "https://pixabay.com/get/g5133d853b4c657b9843c8b2a47ac4ac86e060bc0068bccdaef7831928943aff3797b1b1cdeae3aa4dea18f541f31ef258f82dc1c17bca164a2c4c85ebe5d1680_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/feather-ice-snow-plume-6184325/",
+        "checked": "a light grey-white feather resting on snow"
+       },
+       {
+        "provider": "pixabay",
+        "id": "10075497",
+        "url": "https://pixabay.com/get/gb3930359b5d60dcfd0ae2f178c9f52a469d2dec6e9619911d748fa5211d9f364f7be113d966be76839b5d0fae0d871ebbb370bbd986f7dee8ad2b3fd5aaa4425_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/peacock-nature-bird-feathers-10075497/",
+        "checked": "a white peacock with its fan of white feathers spread",
+        "caption": "پر"
+       }
+      ]
+     },
+     "rehook": true
+    },
+    {
+     "text": "ایمان حق داشت. ولی مقصر وزن نیست؛ مقصر هواست! هوا پر از ذره‌های ریزه که جلوی هر چیزی که میفته رو می‌گیرن.",
+     "say": "ایمان حَق داشت. وَلی مُقَصِّر وَزن نیست؛ مُقَصِّر هَواست! هَوا پُر اَز ذَرّه‌هایِ ریزه که جِلویِ هَر چیزی که میفته رو می‌گیرَن.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "5488401",
+        "url": "https://pixabay.com/get/g5ba0b6fc8e5c3c248c33785945e9bd612eef0cbd4d6e321e34bd32bcdb6e7b369eace8b83eaa48167de47483fd0d9d6cf2fbb40311eaf4493dc08fa9e6e61646_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/feather-bird-feather-filigree-5488401/",
+        "checked": "macro of a wide soft feather with fine filaments"
+       }
+      ]
+     }
+    },
+    {
+     "text": "به این می‌گن مقاومت هوا. چتر نجات هم دقیقا با همین کار می‌کنه!",
+     "say": "به این می‌گَن مُقاوِمَتِ هَوا. چَترِ نِجات هَم دَقیقاً با هَمین کار می‌کُنه!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "7519058",
+        "url": "https://pixabay.com/get/g3a6f92f3ddaea62344710ac1bf0ac3ed4f0736037cad58701a8336d475557323632e404660467b6fe27c3e4b941fe64f13bb3ef3d77ba0f13bf7b046e6776f3b_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/sky-clouds-skydivers-parachute-7519058/",
+        "checked": "a wide round parachute with a skydiver hanging below it in a blue sky"
+       }
+      ]
+     }
+    },
+    {
+     "text": "پر سبک و پهنه، هوا راحت هلش می‌ده عقب. ولی برای یه چکش سنگین، این هل دادن تقریبا هیچی نیست.",
+     "say": "پَر سَبُک و پَهنه، هَوا راحَت هُلِش می‌ده عَقَب. وَلی بَرایِ یه چَکُشِ سَنگین، این هُل دادَن تَقریباً هیچی نیست.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "6184325",
+        "url": "https://pixabay.com/get/g5133d853b4c657b9843c8b2a47ac4ac86e060bc0068bccdaef7831928943aff3797b1b1cdeae3aa4dea18f541f31ef258f82dc1c17bca164a2c4c85ebe5d1680_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/feather-ice-snow-plume-6184325/",
+        "checked": "a light feather lying on snow",
+        "caption": "سبک و پهن"
+       },
+       {
+        "provider": "pixabay",
+        "id": "15539",
+        "url": "https://pixabay.com/get/g5b91230363740371f5ae8585ee11d4fb5af0397431a6bc3c12327e447fc556ee853a5be5c08442f19bbf33c1744413c8_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/tools-hammer-wrench-screw-nails-15539/",
+        "checked": "a solid steel hammer on a white background",
+        "caption": "سنگین"
+       }
+      ]
+     }
+    },
+    {
+     "text": "پس سؤال اصلی اینه: اگه هوا رو کلا برداریم چی می‌شه؟ برای جوابش باید بریم… ماه!",
+     "say": "پَس سُؤالِ اَصلی اینه: اَگه هَوا رو کُلّاً بَرداریم چی می‌شه؟ بَرایِ جَوابِش بایَد بِریم… ماه!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "11014",
+        "url": "https://pixabay.com/get/gf97c9f7cfc67caaca6f7ec2c40e7b7920952081490cefb63c2dd862fd32a41df2a24e1162a763e70e459b64133af6eb1_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/earth-moon-lunar-surface-11014/",
+        "checked": "the blue Earth rising above the grey horizon of the Moon (Apollo photo)"
+       }
+      ]
+     },
+     "rehook": true,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "title": "آزمایش روی ماه",
+   "layer": "story",
+   "beats": [
+    {
+     "text": "دوم اوت هزار و نهصد و هفتاد و یک. فضاپیمای آپولو پونزده روی ماه نشسته بود.",
+     "say": "دُوُمِ اوت هِزار و نُهصَد و هَفتاد و یِک. فَضاپِیمایِ آپولو پونزده رویِ ماه نِشَسته بود.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "Apollo 15 flag, rover, LM, Irwin.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Apollo_15_flag%2C_rover%2C_LM%2C_Irwin.jpg/1280px-Apollo_15_flag%2C_rover%2C_LM%2C_Irwin.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Apollo_15_flag,_rover,_LM,_Irwin.jpg",
+        "checked": "Apollo 15 on the Moon: astronaut saluting by the flag, the lunar module and the lunar rover",
+        "caption": "آپولو ۱۵"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "Falcon lunar module on the Moon.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Falcon_lunar_module_on_the_Moon.jpg/1280px-Falcon_lunar_module_on_the_Moon.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Falcon_lunar_module_on_the_Moon.jpg",
+        "checked": "the small Apollo 15 lunar module far away among grey lunar hills"
+       }
+      ]
+     }
+    },
+    {
+     "text": "جالبه بدونی اسم ماه‌نشینشون «شاهین» بود! فرمانده‌شون هم دیوید اسکات بود.",
+     "say": "جالِبه بِدونی اِسمِ ماه‌نِشینِشون «شاهین» بود! فَرمانده‌شون هَم دیوید اِسکات بود.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "5073270",
+        "url": "https://pixabay.com/get/g3c00b4a498fc2296d83903235f998198abcafa6038ca571ce9a4d26b9497970ec5a2ca979dfa5fc5163a170797da6ee37cb494cfeaf3f4424a6b5c61d9082d55_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/bird-kestrel-falcon-hawk-animal-5073270/",
+        "checked": "close-up of a falcon's head with yellow eye-ring, dark background",
+        "caption": "شاهین"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "Apollo 15 Lunar Module Falcon - 51358762770.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Apollo_15_Lunar_Module_Falcon_-_51358762770.jpg/1280px-Apollo_15_Lunar_Module_Falcon_-_51358762770.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Apollo_15_Lunar_Module_Falcon_-_51358762770.jpg",
+        "checked": "the gold-foil Apollo 15 lunar module Falcon standing on the lunar surface"
+       }
+      ]
+     }
+    },
+    {
+     "text": "آخر آخرین پیاده‌رویشون، اسکات جلوی دوربین وایستاد: یه چکش تو یه دست، یه پر تو اون یکی دست.",
+     "say": "آخَرِ آخَرین پیاده‌رَویِشون، اِسکات جِلویِ دوربین وایستاد: یه چَکُش تو یه دَست، یه پَر تو اون یکی دَست.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "Apollo 15 Lunar Module Falcon - 51357978113.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Apollo_15_Lunar_Module_Falcon_-_51357978113.jpg/1280px-Apollo_15_Lunar_Module_Falcon_-_51357978113.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Apollo_15_Lunar_Module_Falcon_-_51357978113.jpg",
+        "checked": "the Apollo 15 lunar module Falcon on the grey Moon, the landing site where the hammer-feather drop took place"
+       }
+      ]
+     }
+    },
+    {
+     "text": "پرش هم واقعی بود: پر یه شاهین! حدس بزن چی شد؟ هر دو رو با هم ول کرد…",
+     "say": "پَرِش هَم واقِعی بود: پَرِ یه شاهین! حَدس بِزَن چی شُد؟ هَر دو رو با هَم وِل کَرد…",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "2678684",
+        "url": "https://pixabay.com/get/gc4a365461261b09293d34c93b63101a8f1e980529c7b11c6903f21fc3cdfc79577f75daf6f0390c662779de4a7d77c5157bc0ade333955eecf43c49bcc3f2ac0_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/gyrfalcon-falcon-bird-raptor-2678684/",
+        "checked": "a pale falcon looking straight at the camera, its feathers clearly visible"
+       }
+      ]
+     },
+     "rehook": true,
+     "sfx": "tick"
+    },
+    {
+     "text": "و هر دو دقیقا با هم خوردن به خاک ماه! اسکات گفت: «آقای گالیله درست می‌گفت!»",
+     "say": "و هَر دو دَقیقاً با هَم خوردَن به خاکِ ماه! اِسکات گُفت: «آقایِ گالیله دُرُست می‌گُفت!»",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "60615",
+        "url": "https://pixabay.com/get/g33fecbb1dd5f66a0b5b92a2193db54a60c00eedd965271b152ba54fc03f35b17ad129c2e07df9eeb4c668d07d72e10fa_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/space-station-moon-landing-apollo-15-60615/",
+        "checked": "Apollo 15 photo: astronaut, flag, lunar module and rover on the grey lunar surface"
+       },
+       {
+        "provider": "pixabay",
+        "id": "508756",
+        "url": "https://pixabay.com/get/g48df06424c94d2fd28b60e703033241d84b5358b646b7eb971fc2bee59b4c629de207c4a4c581eaf9d18dd9dab0d1e45978eff3e25eab7216f438aa029cd02f5_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/moon-lunar-crater-crater-508756/",
+        "checked": "close-up of the grey cratered surface of the Moon",
+        "caption": "خاک ماه"
+       }
+      ]
+     },
+     "sfx": "reveal"
+    }
+   ]
+  },
+  {
+   "title": "چرا با هم؟",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "چرا؟ چون ماه تقریبا هیچ هوایی نداره. وقتی هوا نباشه، مقاومتی هم نیست؛ پس پر هم مثل چکش میفته.",
+     "say": "چِرا؟ چون ماه تَقریباً هیچ هَوایی نَداره. وَقتی هَوا نَباشه، مُقاوِمَتی هَم نیست؛ پَس پَر هَم مِثلِ چَکُش میفته.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "8855057",
+        "url": "https://pixabay.com/get/g3e0c1537d90bbaff490597bedbf34fb65f9f32d168c2b25635c0c9d909ce9c285fbb206b521cbe667fc016c6ec28cf1496ce991cac41914f3fd2f60886856c84_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/moon-lunar-craters-space-moonlight-8855057/",
+        "checked": "the full moon alone on a black sky"
+       }
+      ]
+     }
+    },
+    {
+     "text": "البته ماه جاذبه داره، ولی حدود یک ششم زمین. واسه همین اونجا همه‌چیز آروم‌تر میفته… ولی همه با هم!",
+     "say": "اَلبَتّه ماه جاذِبه داره، وَلی حُدودِ یِک شِشُمِ زَمین. واسه هَمین اونجا هَمه‌چیز آروم‌تَر میفته… وَلی هَمه با هَم!",
+     "visual": {
+      "type": "stat",
+      "value": "۱/۶",
+      "label": "جاذبه‌ی ماه نسبت به زمین"
+     }
+    },
+    {
+     "text": "حالا یه سؤال عجیب‌تر: اصلا چرا یه چکش سنگین تندتر نمیفته؟ زمین اونو محکم‌تر می‌کشه دیگه!",
+     "say": "حالا یه سُؤالِ عَجیب‌تَر: اَصلاً چِرا یه چَکُشِ سَنگین تُندتَر نِمیفته؟ زَمین اونو مُحکَم‌تَر می‌کِشه دیگه!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "880735",
+        "url": "https://pixabay.com/get/g06551f3e19f2ab0198c877cc057458157c0ba43d4f4a5669778c7bbc2f6916f3bd7d15bc0a4cb7f403915e065cae62881c6c85915d6897fec9fe2865c1eb7878_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/confused-muddled-illogical-880735/",
+        "checked": "a heavy hammer coming down on a screw in wood, a wrench beside it"
+       }
+      ]
+     },
+     "rehook": true
+    },
+    {
+     "text": "آره، ولی تکون دادن یه چیز سنگین هم سخت‌تره. یه قطارو با یه توپ کوچیک مقایسه کن!",
+     "say": "آره، وَلی تِکون دادَنِ یه چیزِ سَنگین هَم سَخت‌تَره. یه قَطارو با یه توپِ کوچیک مُقایِسه کُن!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "3173387",
+        "url": "https://pixabay.com/get/g707932e9405614a053fe72e3a942fa1c38d7941c0d3633ea290728014c56d0dc3ff836e19c35e4c005912b742d83f1f782bcaefd11f0eb78d48da7fbf841a84b_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/regional-train-transport-schubzug-3173387/",
+        "checked": "a long blue-and-white passenger train standing at a station",
+        "caption": "سخت"
+       },
+       {
+        "provider": "pixabay",
+        "id": "5431788",
+        "url": "https://pixabay.com/get/gacfae80da3304869c02ae3e60e95b4c4470591f0aa65b6c05ea58c434403c9e1aff297b2ea7cdf2dc3ae5f946c9519a2213c60e03ea7467bb0981477df15a20f_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/cat-ball-kitten-steel-petanque-5431788/",
+        "checked": "a small light wooden ball on the floor",
+        "caption": "آسون"
+       }
+      ]
+     }
+    },
+    {
+     "text": "این دو تا دقیقا همدیگه رو خنثی می‌کنن. نتیجه: اگه هوا نباشه، همه‌چیز یه جور میفته؛ سنگین یا سبک.",
+     "say": "این دو تا دَقیقاً هَمدیگه رو خُنثی می‌کُنَن. نَتیجه: اَگه هَوا نَباشه، هَمه‌چیز یه جور میفته؛ سَنگین یا سَبُک.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "256213",
+        "url": "https://pixabay.com/get/gc0d93659cded26822730656b7dcfa04dc6774c1ee7a0ad1cbcfdeb55072a9c453f2e1b75fcc8155f8be014c9b426ce5cedc5043b46396d5d4bb653ea7c121b2f_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/newtons-cradle-balls-ball-share-256213/",
+        "checked": "Newton's cradle: identical steel balls hanging in balance"
+       }
+      ]
+     }
+    },
+    {
+     "text": "تازه، سال دو هزار و چهارده همینو روی زمین هم امتحان کردن؛ تو بزرگ‌ترین اتاق خلأ دنیا، مال ناسا تو آمریکا.",
+     "say": "تازه، سالِ دو هِزار و چَهارده هَمینو رویِ زَمین هَم اِمتِحان کَردَن؛ تو بُزُرگ‌تَرین اُتاقِ خَلَأِ دُنیا، مالِ ناسا تو آمریکا.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "wikimedia",
+        "id": "Space Power Facility, World's Largest Vacuum Chamber.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Space_Power_Facility%2C_World%27s_Largest_Vacuum_Chamber.jpg/1280px-Space_Power_Facility%2C_World%27s_Largest_Vacuum_Chamber.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Space_Power_Facility,_World%27s_Largest_Vacuum_Chamber.jpg",
+        "checked": "inside NASA's Space Power Facility: a gigantic metal chamber with tiny people in white suits",
+        "caption": "اتاق خلأ"
+       },
+       {
+        "provider": "wikimedia",
+        "id": "Space Power Facility at NASA’s Plum Brook Station (GRC-1969-C-00723).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Space_Power_Facility_at_NASA%E2%80%99s_Plum_Brook_Station_%28GRC-1969-C-00723%29.jpg/1280px-Space_Power_Facility_at_NASA%E2%80%99s_Plum_Brook_Station_%28GRC-1969-C-00723%29.jpg",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Space_Power_Facility_at_NASA%E2%80%99s_Plum_Brook_Station_(GRC-1969-C-00723).jpg",
+        "checked": "the big domed building of NASA's Space Power Facility at Plum Brook, Ohio"
+       }
+      ]
+     },
+     "rehook": true
+    },
+    {
+     "text": "ساعت‌ها هوای اتاقو کشیدن بیرون، بعد یه توپ بولینگ و چند تا پر رو با هم ول کردن… و با هم رسیدن پایین!",
+     "say": "ساعَت‌ها هَوایِ اُتاقو کِشیدَن بیرون، بَعد یه توپِ بولینگ و چَند تا پَر رو با هَم وِل کَردَن… و با هَم رِسیدَن پایین!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "2440916",
+        "url": "https://pixabay.com/get/g3c9d9ba8915962cc59d1c87edcd34d3461a2717eba7e73cac4313c6f00a4c8a9b826b7648da6a68e703e1df70bea97d686ae645100f5dd92fa273db0c08523a6_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/bowling-bocce-entertainment-2440916/",
+        "checked": "a black bowling ball in front of a row of black bowling pins, white background",
+        "caption": "توپ بولینگ"
+       },
+       {
+        "provider": "pixabay",
+        "id": "10075497",
+        "url": "https://pixabay.com/get/gb3930359b5d60dcfd0ae2f178c9f52a469d2dec6e9619911d748fa5211d9f364f7be113d966be76839b5d0fae0d871ebbb370bbd986f7dee8ad2b3fd5aaa4425_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/peacock-nature-bird-feathers-10075497/",
+        "checked": "a fan of white feathers",
+        "caption": "پر"
+       }
+      ]
+     },
+     "sfx": "pop"
+    }
+   ]
+  },
+  {
+   "title": "آزمایش تو خونه",
+   "layer": "game",
+   "beats": [
+    {
+     "text": "حالا نوبت توئه! دو تا برگه‌ی کاغذ عین هم بردار. یکیشو مچاله کن، اون یکی صاف بمونه.",
+     "say": "حالا نوبَتِ توئه! دو تا بَرگه‌یِ کاغَذِ عِینِ هَم بَردار. یِکیشو مُچاله کُن، اون یکی صاف بِمونه.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "62015",
+        "url": "https://pixabay.com/get/gc10bdde60ab7ba9956a50bab65cfa3bced1741497a2f2c8f800709944b8fefdcae9fc02133e37b3f3a2948a76f0ab3a1_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/white-paper-sheet-62015/",
+        "checked": "a single white crumpled paper ball on a plain grey table"
+       }
+      ]
+     },
+     "rehook": true,
+     "sfx": "whoosh"
+    },
+    {
+     "text": "وزنشون که یکیه. حالا با هم ولشون کن. کدوم زودتر می‌رسه؟ فکر کن…",
+     "say": "وَزنِشون که یِکیه. حالا با هَم وِلِشون کُن. کُدوم زودتَر می‌رِسه؟ فِکر کُن…",
+     "visual": {
+      "type": "keyword",
+      "text": "مچاله یا صاف؟",
+      "highlight": "مچاله"
+     },
+     "rehook": true,
+     "sfx": "tick"
+    },
+    {
+     "text": "جواب: مچاله! چون هوا کمتر بهش گیر می‌ده. وزن یکیه، ولی شکل فرق داره. یعنی باز هم مقصر هواست!",
+     "say": "جَواب: مُچاله! چون هَوا کَمتَر بِهِش گیر می‌ده. وَزن یِکیه، وَلی شِکل فَرق داره. یَعنی باز هَم مُقَصِّر هَواست!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1551431",
+        "url": "https://pixabay.com/get/gbcebb6fae0589523866c01866479d3f9b05857d4d908a89c7653886d6aa5cc02a8ca63d83c21d2df4760eab5f34ebaa1883b092e60061c4cfffd8c41166b468a_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/crumpled-paper-abstract-antique-1551431/",
+        "checked": "a tightly crumpled white paper ball close-up",
+        "caption": "مچاله"
+       },
+       {
+        "provider": "pixabay",
+        "id": "7519058",
+        "url": "https://pixabay.com/get/g3a6f92f3ddaea62344710ac1bf0ac3ed4f0736037cad58701a8336d475557323632e404660467b6fe27c3e4b941fe64f13bb3ef3d77ba0f13bf7b046e6776f3b_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/sky-clouds-skydivers-parachute-7519058/",
+        "checked": "a wide open parachute slowly carrying a skydiver",
+        "caption": "پهن"
+       }
+      ]
+     },
+     "sfx": "reveal"
+    }
+   ]
+  },
+  {
+   "title": "سه نکته",
+   "layer": "summary",
+   "beats": [
+    {
+     "text": "پس یادت باشه: یک، اگه هوا نباشه، سنگین و سبک با هم میفتن. دو، هوا جلوی چیزای سبک و پهنو می‌گیره. سه، روی ماه، چکش و پر با هم رسیدن!",
+     "say": "پَس یادِت باشه: یِک، اَگه هَوا نَباشه، سَنگین و سَبُک با هَم میفتَن. دو، هَوا جِلویِ چیزایِ سَبُک و پَهنو می‌گیره. سه، رویِ ماه، چَکُش و پَر با هَم رِسیدَن!",
+     "visual": {
+      "type": "list",
+      "text": "سه نکته",
+      "items": [
+       "بدون هوا، سنگین و سبک با هم میفتن",
+       "هوا جلوی چیزای سبک و پهنو می‌گیره",
+       "روی ماه، چکش و پر با هم رسیدن"
+      ]
+     },
+     "sfx": "pop"
+    }
+   ]
+  },
+  {
+   "title": "سفر بعدی",
+   "layer": "cta",
+   "beats": [
+    {
+     "text": "تو کومندی هم کوروش، میا و ایمان هر بار یه راز تازه کشف می‌کنن. اپ کومندی به‌زودی میاد!",
+     "say": "تو کومَندی هَم کوروش، میا و ایمان هَر بار یه رازِ تازه کَشف می‌کُنَن. اَپِ کومَندی بِه‌زودی میاد!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "2528477",
+        "url": "https://pixabay.com/get/g469a92079e76a80388ee28d19147b335e3b5b8b898e0bff44539b3860cb40189136649269334662a244ab3c708cc2d9772ce8e2e2498d25245c6d502fe197b28_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/adventure-treasure-map-old-world-map-2528477/",
+        "checked": "an old torn treasure map with a compass, gold coins and a seal on a wooden table"
+       },
+       {
+        "provider": "pixabay",
+        "id": "4896141",
+        "url": "https://pixabay.com/get/gca845bc76a4dfbf509245335d03ddf13235eadc055b0508d2d89d764422193190ba76bb545a5be15a0e0ea7c7fefbdf56e1f7f6873290397c7b19bb1aa171277_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/vintage-map-compass-atlas-coins-4896141/",
+        "checked": "an old compass, a coin and a key lying on a vintage map"
+       }
+      ]
+     }
+    },
+    {
+     "text": "حالا تو بگو: اگه روی ماه بودی، اول چی رو با هم ول می‌کردی؟ تو کامنتا بنویس، کانالو سابسکرایب کن و این ویدیو رو به یه دوست هم نشون بده!",
+     "say": "حالا تو بِگو: اَگه رویِ ماه بودی، اَوَّل چی رو با هَم وِل می‌کَردی؟ تو کامِنتا بِنِویس، کانالو سابسکرایب کُن و این ویدیو رو به یه دوست هَم نِشون بِده!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "60582",
+        "url": "https://pixabay.com/get/gb644fc612f5fce4e555466dba8272b55eaf3c6d47f1b8afab2ba7453e277259085ee52ce1f7ccafc2940b63cbf739f94_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/astronaut-moon-landing-apollo-11-60582/",
+        "checked": "an astronaut in a white spacesuit walking on the Moon"
+       }
+      ]
+     }
+    }
+   ]
+  }
  ],
- "critic": {"passed": true, "score": 8.2, "notes": [
-  "Round 1 fixes: 'بی‌هوا' (= suddenly) replaced with 'اگه هوا نباشه'; 'نزدیک دو هزار سال کسی امتحانش نکرده بود' softened to 'کمتر کسی واقعا امتحانش کرده بود' (Philoponus had doubted Aristotle); removed an invented 'Scott laughed'.",
-  "Pronunciation read line by line: every feather پَر marked (incl. پَرِ یه شاهین, پَرِش), the one 'full' reading marked پُر (هوا پُر از ذره‌ها), پَرِش (jump), کُندتَر, دُرُست, بَردار, کِشه, وِل; ezafe kasra marked where the voice could miss it; new names added to config/lexicon_fa.json.",
-  "Facts checked against sources: Aristotle's heavier-falls-faster view; Stevin and de Groot, Delft 1586, lead balls one ten times heavier, about 30 ft (~9 m), landed together on a board; Pisa story only from Viviani, doubted by historians; Galileo's tied-stones thought experiment; Apollo 15, 2 Aug 1971, LM named Falcon, commander David Scott, end of the last EVA, hammer + falcon feather landed together, quote 'Mr. Galileo was correct'; Moon gravity ~1/6, essentially no air; Brian Cox 2014, NASA Space Power Facility (largest vacuum chamber), air pumped out for hours, bowling ball and feathers fell together.",
-  "Open loop (the astronaut's Galileo quote, set at ~8 s) paid off in the Moon scene; re-hooks at beats 3, 11, 14, 17, 19, 23, 27, 31, 34, 36, 37 (all gaps under 200 words).",
-  "Visuals: 0 short_clip, 0 stock; 19/41 collage, 18/41 image, 4/41 text cards (~10%); no 3 identical non-video types in a row; NASA photos from Wikimedia are public domain; no brand logos, no children's faces.",
-  "Home riddle is safe and correct: same paper, crumpled lands first because shape changes air resistance, not weight.",
-  "Soft: no picture of the actual hammer-feather moment (none found under a usable licence); some pictures reused (feather, steel balls, Newton's cradle)."
- ]}
+ "critic": {
+  "passed": true,
+  "score": 8.2,
+  "notes": [
+   "Round 1 fixes: 'بی‌هوا' (= suddenly) replaced with 'اگه هوا نباشه'; 'نزدیک دو هزار سال کسی امتحانش نکرده بود' softened to 'کمتر کسی واقعا امتحانش کرده بود' (Philoponus had doubted Aristotle); removed an invented 'Scott laughed'.",
+   "Pronunciation read line by line: every feather پَر marked (incl. پَرِ یه شاهین, پَرِش), the one 'full' reading marked پُر (هوا پُر از ذره‌ها), پَرِش (jump), کُندتَر, دُرُست, بَردار, کِشه, وِل; ezafe kasra marked where the voice could miss it; new names added to config/lexicon_fa.json.",
+   "Facts checked against sources: Aristotle's heavier-falls-faster view; Stevin and de Groot, Delft 1586, lead balls one ten times heavier, about 30 ft (~9 m), landed together on a board; Pisa story only from Viviani, doubted by historians; Galileo's tied-stones thought experiment; Apollo 15, 2 Aug 1971, LM named Falcon, commander David Scott, end of the last EVA, hammer + falcon feather landed together, quote 'Mr. Galileo was correct'; Moon gravity ~1/6, essentially no air; Brian Cox 2014, NASA Space Power Facility (largest vacuum chamber), air pumped out for hours, bowling ball and feathers fell together.",
+   "Open loop (the astronaut's Galileo quote, set at ~8 s) paid off in the Moon scene; re-hooks at beats 3, 11, 14, 17, 19, 23, 27, 31, 34, 36, 37 (all gaps under 200 words).",
+   "Visuals: 0 short_clip, 0 stock; 19/41 collage, 18/41 image, 4/41 text cards (~10%); no 3 identical non-video types in a row; NASA photos from Wikimedia are public domain; no brand logos, no children's faces.",
+   "Home riddle is safe and correct: same paper, crumpled lands first because shape changes air resistance, not weight.",
+   "Soft: no picture of the actual hammer-feather moment (none found under a usable licence); some pictures reused (feather, steel balls, Newton's cradle)."
+  ]
+ },
+ "thumb": {
+  "heroes": [
+   {
+    "id": "682767",
+    "x": 62,
+    "y": 30,
+    "zoom": 1.1
+   },
+   {
+    "id": "6184325",
+    "x": 55,
+    "y": 55,
+    "zoom": 1.15
+   }
+  ]
+ }
 }

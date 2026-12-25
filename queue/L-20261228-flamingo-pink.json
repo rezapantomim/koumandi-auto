@@ -4,7 +4,7 @@
  "topic_id": "T17",
  "publish_at": "2026-12-28T15:30:00Z",
  "playlist": "long",
- "thumb_text": "جوجه‌ش خاکستریه؟!",
+ "thumb_text": "چرا این خاکستریه؟!",
  "thumb_highlight": "خاکستریه؟!",
  "upload": {
   "title": "چرا فلامینگو صورتیه، ولی جوجه‌ش خاکستری؟ 🦩 راز رنگ فلامینگو",
@@ -1088,5 +1088,19 @@
    "Soft: several flamingo photos reused (pale flamingo, one-leg shots); the Urmia beat uses an illustrative salt-lake photo, not Urmia itself (stated in 'checked'); one Pixabay page slug says 'pelican' although the photo clearly shows flamingos."
   ]
  },
- "not_before": "2026-12-26T08:00:00Z"
+ "not_before": "2026-12-26T08:00:00Z",
+ "thumb": {
+  "heroes": [
+   {
+    "id": "2519413",
+    "x": 42,
+    "y": 52,
+    "zoom": 1.75
+   }
+  ],
+  "arrow": {
+   "x": 56,
+   "y": 52
+  }
+ }
 }

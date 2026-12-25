@@ -5,8 +5,8 @@
  "topic_id": "T12",
  "publish_at": "2026-12-29T15:30:00Z",
  "playlist": "long",
- "thumb_text": "راز رنگ آفتاب‌پرست",
- "thumb_highlight": "رنگ",
+ "thumb_text": "همرنگ محیط نمی‌شه!",
+ "thumb_highlight": "نمی‌شه!",
  "upload": {
   "title": "آفتاب‌پرست واقعاً برای قایم شدن رنگ عوض می‌کنه؟ 🦎",
   "description": "همه فکر می‌کنن آفتاب‌پرست رنگ عوض می‌کنه که قایم بشه. ولی دانشمندا یه چیز دیگه پیدا کردن! با کوروش، میا و ایمان برو به جنگلای ماداگاسکار و ببین آفتاب‌پرست با رنگش چی می‌گه، این رنگا از کدوم آینه‌های ریز زیر پوستش میان، و چرا تو دعوای آفتاب‌پرستا رنگ سر تعیین می‌کنه کی برنده‌ست.\n\n{CHAPTERS}\n\nمنابع:\nTeyssier et al. 2015, Nature Communications: Photonic crystals cause active colour change in chameleons: https://pmc.ncbi.nlm.nih.gov/articles/PMC4366488/\nUniversity of Geneva: The chameleon reorganizes its nanocrystals to change colors: https://www.unige.ch/medias/en/2015/cdp150310-en\nStuart-Fox & Moussalli 2008, PLoS Biology: Selection for social signalling drives the evolution of chameleon colour change: https://doi.org/10.1371/journal.pbio.0060025\nLigon & McGraw 2013, Biology Letters: Chameleons communicate with complex colour changes during contests: https://pmc.ncbi.nlm.nih.gov/articles/PMC3871380/\nNational Geographic: Chameleons: https://www.nationalgeographic.com/animals/reptiles/facts/chameleon\n\n#کومندی #دانستنی #آفتاب_پرست",
@@ -859,5 +859,15 @@
  },
  "voice": {
   "engine": "gemini"
+ },
+ "thumb": {
+  "heroes": [
+   {
+    "id": "4185364",
+    "x": 55,
+    "y": 45,
+    "zoom": 1.15
+   }
+  ]
  }
 }

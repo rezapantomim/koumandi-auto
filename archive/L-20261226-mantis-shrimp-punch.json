@@ -4,8 +4,8 @@
  "topic_id": "T16",
  "publish_at": "2026-12-26T15:30:00Z",
  "playlist": "long",
- "thumb_text": "مشت ۸۰ کیلومتری!",
- "thumb_highlight": "مشت",
+ "thumb_text": "مشتش شیشه می‌شکنه!",
+ "thumb_highlight": "شیشه",
  "upload": {
   "title": "میگویی که مشتش شیشه می‌شکنه! 🦐⚡ راز میگوی آخوندکی",
   "description": "یه جونور کوچیک که زیر آب با سرعت حدود ۸۰ کیلومتر در ساعت ضربه می‌زنه! با کوروش، میا و ایمان برو سراغ میگوی آخوندکی: ببین فنر و قفل توی دستش چطوری کار می‌کنه، چرا با یه ضربه دو بار می‌زنه، چرا چکشش نمی‌شکنه و چرا چشمای عجیبش دانشمندا رو غافلگیر کرد.\n\n{CHAPTERS}\n\nمنابع:\nUC Berkeley News (2004): Mantis shrimp strike: https://newsarchive.berkeley.edu/news/media/releases/2004/04/21_shrimp.shtml\nNature (2004): Deadly strike mechanism of a mantis shrimp: https://doi.org/10.1038/428819a\nNational Geographic: The mantis shrimp has the world's fastest punch: https://www.nationalgeographic.com/science/article/the-mantis-shrimp-has-the-worlds-fastest-punch\nNational Geographic: The mantis shrimp sees like a satellite: https://www.nationalgeographic.com/science/article/the-mantis-shrimp-sees-like-a-satellite\nUC Riverside: Why mantis shrimp don't crack under pressure: https://news.ucr.edu/articles/2018/06/25/why-mantis-shrimp-dont-crack-under-pressure\nPurdue University (2016): Design feature in mantis shrimp club: https://www.purdue.edu/newsroom/releases/2016/Q2/possibly-unique-design-feature-discovered-in-mantis-shrimp.html\n\n#کومندی #دانستنی #زیست_شناسی",
@@ -1113,5 +1113,16 @@
    "Visuals: 0 short_clip, 0 stock; 20/45 collage, 20/45 image, 5/45 text cards (11%); no 3 identical non-video types in a row; Wikimedia photos credited (CC BY 4.0, CC BY 2.0); no brand logos, no children's faces, nothing violent (prey shown only as empty shells).",
    "Soft: the three characters appear mainly in the opening and in Iman's question about the club; several pictures reused (spring, eyes, mantis shrimp); the praying-mantis Pixabay page slug says 'cricket' although the photo clearly shows a mantis."
   ]
+ },
+ "thumb": {
+  "heroes": [
+   {
+    "id": "Mantis-Shrimp-Eyes.jpg",
+    "x": 55,
+    "y": 12,
+    "zoom": 1.12
+   }
+  ],
+  "text": "bottom"
  }
 }
