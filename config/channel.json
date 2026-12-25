@@ -56,7 +56,7 @@
     "max_seconds": 180
   },
   "voice": {
-    "engine": "gemini",
+    "engine": "elevenlabs",
     "edge": {
       "voice": "fa-IR-FaridNeural",
       "rate": "+0%",
@@ -74,11 +74,11 @@
       "_note": "The one brand sentence of every long video. Its recording (approved by the owner) is reused; no file -> voiced like any other beat."
     },
     "elevenlabs": {
-      "voice_id": null,
-      "voice_name": null,
-      "model": "eleven_v3",
+      "voice_id": "btWlswzMAoBbSI0PWhbz",
+      "voice_name": "Meisam-Multilingual Persian",
+      "model": "eleven_v4",
       "reserve_chars": 1500,
-      "_note": "Not used for now (owner has no ElevenLabs budget for long videos)."
+      "_note": "Owner picked Meisam (2026-12-25). Needs the secret ELEVENLABS_API_KEY; without it episodes wait and only one due within 30 h is voiced by Gemini."
     },
     "_edge_note": "edge-tts kept only for tools/voice_sample.py tests; the owner rejected its pronunciation.",
     "gemini": {

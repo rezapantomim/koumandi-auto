@@ -72,6 +72,7 @@ jobs:
           TELEGRAM_SOURCE_CHAT: ${{ secrets.TELEGRAM_SOURCE_CHAT }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           KOUMANDI_VOICE_ENGINE: ${{ github.event_name == 'workflow_dispatch' && inputs.voice_engine || '' }}
           UNSCHEDULE: ${{ github.event_name == 'workflow_dispatch' && inputs.unschedule || '' }}
         run: |

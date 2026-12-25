@@ -72,3 +72,6 @@
 - «کومندی» only in `voice.fixed_line` (config/channel.json), one beat of its own; validator enforces it. Its recording would be
   `assets/voice/brand_line.wav` (none yet: the owner rejected the takes cut from the hammer and blind-spot videos, 2026-12-25; until then voiced normally).
 - `Voice lab` workflow (by hand, no quota): cuts the brand sentence from approved takes, tests Whisper on Persian.
+- 2026-12-25: owner chose ElevenLabs voice Meisam (`voice.elevenlabs`, model eleven_v4) for long videos; `engine` is elevenlabs.
+  Gemini still listens back (words + line timing). Needs GitHub secret ELEVENLABS_API_KEY; until then only episodes due in < 30 h
+  are built (Gemini voice), the others wait. Sample cost 206 credits for 413 characters; plan Creator, 122k credits/month.

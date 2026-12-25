@@ -121,7 +121,7 @@ def _el_key():
 
 def el_remaining():
     """Characters left in the ElevenLabs plan this month."""
-    import re, shutilquests
+    import requests
     r = requests.get(f'{EL_API}/user/subscription', headers={'xi-api-key': _el_key()}, timeout=30)
     r.raise_for_status(); s = r.json()
     return s['character_limit'] - s['character_count']
@@ -139,36 +139,28 @@ def el_budget_check(ep):
     return need, left
 
 
-def _eleven(text, mp3):
-    """ElevenLabs TTS with character timings -> word timings (words split on spaces)."""
-    import base64, requests
+def has_eleven():
+    return bool(os.environ.get('ELEVENLABS_API_KEY'))
+
+
+def _eleven_speak(text, wav):
+    """One chunk of the episode in the owner's ElevenLabs voice (several beats at once keep the intonation natural)."""
+    import requests
     el = CFG['voice']['elevenlabs']
     body = {'text': text, 'model_id': el['model'], 'language_code': CFG['channel']['language']}
     if el.get('settings'):
         body['voice_settings'] = el['settings']
     for attempt in range(3):
-        r = requests.post(f'{EL_API}/text-to-speech/{el["voice_id"]}/with-timestamps', params={'output_format': 'mp3_44100_128'},
-                          headers={'xi-api-key': _el_key()}, json=body, timeout=180)
+        r = requests.post(f'{EL_API}/text-to-speech/{el["voice_id"]}', params={'output_format': 'mp3_44100_128'},
+                          headers={'xi-api-key': _el_key()}, json=body, timeout=300)
         if r.status_code < 500 and r.status_code != 429:
             break
-        print('elevenlabs retry', attempt, r.status_code, file=sys.stderr)
+        print('elevenlabs retry', attempt, r.status_code, file=sys.stderr); time.sleep(20 * (attempt + 1))
     if r.status_code >= 400:
         raise RuntimeError(f'ElevenLabs {r.status_code}: {r.text[:300]}')
-    j = r.json()
-    pathlib.Path(mp3).write_bytes(base64.b64decode(j['audio_base64']))
-    al = j.get('normalized_alignment') or j.get('alignment') or {}
-    words, cur, t0, t1 = [], '', None, None
-    for ch, a, b in zip(al.get('characters', []), al.get('character_start_times_seconds', []), al.get('character_end_times_seconds', [])):
-        if ch.isspace():
-            if cur:
-                words.append({'w': cur, 't0': t0, 't1': t1}); cur = ''
-            continue
-        if not cur:
-            t0 = a
-        cur += ch; t1 = b
-    if cur:
-        words.append({'w': cur, 't0': t0, 't1': t1})
-    return words
+    mp3 = pathlib.Path(wav).with_suffix('.mp3'); mp3.write_bytes(r.content)
+    sh('ffmpeg', '-v', 'error', '-y', '-i', str(mp3), '-ac', '1', '-ar', '32000', str(wav))   # small enough for the check request (20 MB)
+    print(f'elevenlabs: {len(text)} characters, charged {r.headers.get("character-cost", "?")}', file=sys.stderr)
 
 
 def _chunks(says, max_words):
@@ -363,12 +355,12 @@ def is_fixed(say):
     return bool(fx) and strip_marks(say).split() == strip_marks(fx['say']).split() and (ROOT / fx['wav']).exists()
 
 
-def _gemini_all(says, seg, out_dir):
+def _gemini_all(says, seg, out_dir, engine='gemini'):
     """Voice the episode; the brand sentence comes from its approved recording, everything else from Gemini."""
     fixed = {i for i, s in enumerate(says) if is_fixed(s)}
     free = [i for i in range(len(says)) if i not in fixed]
     arrays = [None] * len(says)
-    for i, a in zip(free, _gemini_voice([says[i] for i in free], seg, out_dir)):
+    for i, a in zip(free, _gemini_voice([says[i] for i in free], seg, out_dir, engine)):
         arrays[i] = a
     if fixed:
         level = float(np.median([_rms(arrays[i]) for i in free]))
@@ -377,7 +369,7 @@ def _gemini_all(says, seg, out_dir):
     return arrays
 
 
-def _gemini_voice(says, seg, out_dir):
+def _gemini_voice(says, seg, out_dir, engine='gemini'):
     """Voice the episode in a few large Gemini requests (free tier: ~10 requests/day per model), let Gemini listen back to
     each chunk, re-voice a chunk with a mispronounced word (max `retries`), still wrong -> the episode fails. A chunk that
     is much slower than the others (the voice read extra speech, e.g. the English directions) is voiced again. Returns the
@@ -390,7 +382,8 @@ def _gemini_voice(says, seg, out_dir):
     def take(c, idx, use_cache=True):
         text = '\n'.join(says[i] for i in idx)
         wav = seg / f'chunk_{c:02d}.wav'
-        sig = '|'.join([gc.get('voice', ''), gc.get('style', ''), text])
+        el = CFG['voice']['elevenlabs']
+        sig = '|'.join([el['voice_id'], el['model'], text] if engine == 'elevenlabs' else [gc.get('voice', ''), gc.get('style', ''), text])
         ck = TTS_CACHE / (hashlib.sha1(sig.encode('utf-8')).hexdigest() + '.wav')
         if not use_cache:
             for f in (ck, ck.with_suffix('.starts.json'), wav):
@@ -410,8 +403,11 @@ def _gemini_voice(says, seg, out_dir):
         best, avoid = None, set()                          # avoid: TTS models that added their own speech to this chunk
         for rnd in range(int(gc.get('retries', 1)) + 1):
             if rnd or not wav.exists():
-                g.speak(text, wav, avoid=avoid)
-                print(f'chunk {c} round {rnd}: voiced by {g.LAST_MODEL}', file=sys.stderr)
+                if engine == 'elevenlabs':
+                    _eleven_speak(text, wav); by = CFG['voice']['elevenlabs']['voice_name']
+                else:
+                    g.speak(text, wav, avoid=avoid); by = g.LAST_MODEL
+                print(f'chunk {c} round {rnd}: voiced by {by}', file=sys.stderr)
             res = None
             for wait in (0, 120, 300, 600):                 # Google 503 'overloaded' can last minutes: wait and try the chain again
                 if wait:
@@ -437,7 +433,7 @@ def _gemini_voice(says, seg, out_dir):
             if not issues:                                 # keep it at once: a later quota stop must not lose it
                 TTS_CACHE.mkdir(parents=True, exist_ok=True); shutil.copyfile(wav, ck)
                 break
-            if g.LAST_MODEL and any('extra speech' in str(x.get('word', '')).lower() for x in issues):
+            if engine == 'gemini' and g.LAST_MODEL and any('extra speech' in str(x.get('word', '')).lower() for x in issues):
                 avoid.add(g.LAST_MODEL)
         if best[0]:
             shutil.copyfile(wav.with_suffix('.best.wav'), wav)
@@ -485,22 +481,20 @@ def voice(ep, out_dir):
     out_dir = pathlib.Path(out_dir); seg = out_dir / 'tts'; seg.mkdir(parents=True, exist_ok=True)
     vc = {**CFG['voice']['edge'], **(ep.get('voice') or {})}
     engine = os.environ.get('KOUMANDI_VOICE_ENGINE') or CFG['voice']['engine']   # local previews: KOUMANDI_VOICE_ENGINE=edge
+    if engine == 'elevenlabs' and not has_eleven():
+        print('ELEVENLABS_API_KEY is not set: this episode is voiced by Gemini', file=sys.stderr); engine = 'gemini'
     if engine == 'elevenlabs':
         need, left = el_budget_check(ep); print(f'ElevenLabs: {need} chars for this episode, {left} left')
     chunks, timeline, t = [], [], 0.0
     beats = [(si, s, b) for si, s in enumerate(ep['scenes']) for b in s['beats']]
-    if engine == 'gemini':
-        gwav = _gemini_all([spoken(b.get('say') or b['text']) for _, _, b in beats], seg, out_dir)
+    if engine in ('gemini', 'elevenlabs'):                # Gemini listens back to both
+        gwav = _gemini_all([spoken(b.get('say') or b['text']) for _, _, b in beats], seg, out_dir, engine)
     for i, (si, scene, b) in enumerate(beats):
         say = spoken(b.get('say') or b['text'])
         shown = strip_marks(b['text'])
         words = None
-        if engine == 'gemini':                            # no word timings from Gemini -> captions split evenly per beat
+        if engine in ('gemini', 'elevenlabs'):            # no word timings -> captions split evenly per beat
             a, lead = gwav[i], 0.0
-        if engine == 'elevenlabs':                       # no silent fallback to another voice: a failure stops this episode
-            mp3 = seg / f'{i:03d}.mp3'
-            words = _eleven(say, mp3)
-            a, lead = _load(mp3)
         if engine == 'edge':
             try:
                 mp3 = seg / f'{i:03d}.mp3'
