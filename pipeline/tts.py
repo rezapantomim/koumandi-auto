@@ -436,6 +436,9 @@ def _gemini_voice(says, seg, out_dir, engine='gemini'):
             if not issues:                                 # keep it at once: a later quota stop must not lose it
                 TTS_CACHE.mkdir(parents=True, exist_ok=True); shutil.copyfile(wav, ck)
                 break
+            if engine == 'elevenlabs' and all(x.get('word') == '(unverified)' for x in issues):
+                TTS_CACHE.mkdir(parents=True, exist_ok=True); shutil.copyfile(wav, ck)   # words are fine, only the check is out of quota:
+                break                                      # never pay for the same speech again, the next run verifies this take
             if engine == 'gemini' and g.LAST_MODEL and any('extra speech' in str(x.get('word', '')).lower() for x in issues):
                 avoid.add(g.LAST_MODEL)
         if best[0]:

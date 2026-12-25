@@ -75,5 +75,7 @@
 - 2026-12-25: owner chose ElevenLabs voice Meisam (`voice.elevenlabs`, model eleven_v4) for long videos; `engine` is elevenlabs.
   Gemini still listens back (words + line timing). Needs GitHub secret ELEVENLABS_API_KEY; until then only episodes due in < 30 h
   are built (Gemini voice), the others wait. Sample cost 206 credits for 413 characters; plan Creator, 122k credits/month.
-- 2026-12-25: owner: hammer and mantis stay as they are; the remakes chameleon v2 and tardigrade v2 keep the old Gemini voice (`"voice": {"engine": "gemini"}`
+- 2026-12-25: owner: hammer stays as it is, mantis is voiced by Meisam; the remakes chameleon v2 and tardigrade v2 keep the old Gemini voice (`"voice": {"engine": "gemini"}`
   in the episode file). Meisam from the flamingo video (28 Dec) on, for every new video.
+- First Meisam video: mantis (Wp28xBLi3Qc), 7 takes = 4,531 credits; the API charges ~0.44 credits/character, a clean episode ~2,000.
+  The free Gemini check quota is the bottleneck now (3 paid takes were repeated only because the timing check was out of quota; fixed).
