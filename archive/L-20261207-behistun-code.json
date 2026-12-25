@@ -4,8 +4,8 @@
  "topic_id": "T05",
  "publish_at": "2026-12-07T15:30:00Z",
  "playlist": "long",
- "thumb_text": "رمزش رو چطور شکستن؟",
- "thumb_highlight": "رمزش",
+ "thumb_text": "اینو چطور خوندن؟!",
+ "thumb_highlight": "خوندن؟!",
  "upload": {
   "title": "رمز صخره‌ی بیستون: چطوری یه کتیبه کلید خط میخی شد؟",
   "description": "صد متر بالای زمین، کنار کرمانشاه، یه نوشته‌ی غول‌پیکر هست که بیشتر از دو هزار و پونصد ساله اونجاست. داریوش بزرگ یه داستانو سه بار، به سه زبان روش نوشت. با کوروش، میا و ایمان برو پای صخره‌ی بیستون، ببین راولینسون و یه پسر کرد شجاع چطوری با نردبون و طناب ازش کپی گرفتن، و چهار تا پاکت دربسته چطوری ثابت کردن رمز خط میخی واقعاً شکسته شده!\n\n{CHAPTERS}\n\nمنابع:\nEncyclopaedia Britannica: Bisitun: https://www.britannica.com/place/Bisitun\nEncyclopaedia Britannica: Persian Cuneiform Inscription at Behistun (Rawlinson): https://www.britannica.com/topic/Persian-Cuneiform-Inscription-at-Behistun\nUNESCO World Heritage: Bisotun (2006): https://whc.unesco.org/en/list/1222\nLivius: Behistun: https://www.livius.org/articles/place/behistun/\nLinda Hall Library: Henry Rawlinson: https://www.lindahall.org/about/news/scientist-of-the-day/henry-rawlinson/\nJournal of the Royal Asiatic Society: Comparative Translations (1857 test): https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/art-iv-comparative-translations/515A3FBDA0D8603D82800835246749A2\nWikipedia: Behistun Inscription: https://en.wikipedia.org/wiki/Behistun_Inscription\n\n#کومندی #بیستون #تاریخ_ایران",
@@ -1297,12 +1297,11 @@
  "thumb": {
   "heroes": [
    {
-    "id": "Darius (Behistun relief).jpg",
+    "id": "Clay Tablet with Cuneiform Writing- Nebuchadnezzar, King of Justice.jpg",
     "x": 50,
-    "y": 25,
-    "zoom": 1.05
+    "y": 50,
+    "zoom": 1.35
    }
-  ],
-  "text": "bottom"
+  ]
  }
 }

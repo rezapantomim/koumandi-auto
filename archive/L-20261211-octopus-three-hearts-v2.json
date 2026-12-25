@@ -1325,11 +1325,12 @@
  "thumb": {
   "heroes": [
    {
-    "id": "3262715",
+    "id": "Common octopus Octopus vulgaris (4681010440).jpg",
     "x": 55,
-    "y": 40,
-    "zoom": 1.1
+    "y": 15,
+    "zoom": 1.0
    }
-  ]
+  ],
+  "text": "bottom"
  }
 }
