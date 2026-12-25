@@ -69,6 +69,6 @@
 ## Voice of the long videos (owner OK, 2026-12-25)
 - Only `gemini-3.1-flash-tts-preview` (10 requests/day). SAFETY refusal -> same model again, max 3. Quota used up -> build waits
   (⏳, no alert) and alerts the owner only when < 30 h are left. Approved chunks are cached at once. Builds start 72 h ahead.
-- «کومندی» only in `voice.fixed_line` (config/channel.json), one beat of its own; validator enforces it. Its recording goes to
-  `assets/voice/brand_line.wav` after the owner has listened to it; until then the sentence is voiced normally.
+- «کومندی» only in `voice.fixed_line` (config/channel.json), one beat of its own; validator enforces it. Its recording is
+  `assets/voice/brand_line.wav` (owner chose the hammer-video take, 2026-12-25).
 - `Voice lab` workflow (by hand, no quota): cuts the brand sentence from approved takes, tests Whisper on Persian.
