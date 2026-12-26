@@ -183,5 +183,15 @@
   ],
   "status": "queued",
   "episode": "L-20261228-flamingo-pink"
+ },
+ {
+  "id": "T18",
+  "title": "موج سرکش: موجی که افسانه نبود",
+  "brief": "Can one ocean wave suddenly be twice as tall as all the others? Sailors' 'legend' confirmed on 1 Jan 1995 when the Draupner platform's laser measured a 25.6 m wave in ~12 m seas (minor platform damage); definition: > 2x significant wave height (mean of highest third), so 'rogue' is relative; 2001 Bremen and Caledonian Star bridge windows smashed by ~30 m waves, MaxWave found >10 waves over 25 m in 3 weeks of ERS radar data; causes: waves from different directions adding up, waves against strong currents; payoff: Oxford/Edinburgh 2018 recreated Draupner in a circular tank only at ~120 degree crossing, shape like the famous Japanese Great Wave print. Grows out of the rogue-wave Short.",
+  "from_shorts": [
+   "TG-210"
+  ],
+  "status": "queued",
+  "episode": "L-20261230-rogue-waves"
  }
 ]

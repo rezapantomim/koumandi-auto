@@ -1,0 +1,1029 @@
+{
+ "id": "L-20261230-rogue-waves",
+ "kind": "long",
+ "topic_id": "T18",
+ "publish_at": "2026-12-30T15:30:00Z",
+ "playlist": "long",
+ "thumb_text": "موجی که افسانه نبود!",
+ "thumb_highlight": "افسانه",
+ "upload": {
+  "title": "موجی دو برابر بقیه! 🌊 راز موج‌های سرکش اقیانوس",
+  "description": "ملوانا صدها سال از موجای غول‌آسایی تعریف می‌کردن که یهو از وسط دریا بلند می‌شن، ولی خیلیا باور نمی‌کردن. با کوروش، میا و ایمان برو سراغ موج دراپنر: اولین موج سرکشی که یه دستگاه اندازه‌ش گرفت. ببین موج سرکش دقیقا یعنی چی، ماهواره‌ها چی پیدا کردن و دانشمندا چطوری یه نسخه‌ی کوچیکشو تو آزمایشگاه ساختن.\n\n{CHAPTERS}\n\nمنابع:\nWikipedia: Draupner wave: https://en.wikipedia.org/wiki/Draupner_wave\nWikipedia: Rogue wave: https://en.wikipedia.org/wiki/Rogue_wave\nWoods Hole Oceanographic Institution: What is a rogue wave?: https://www.whoi.edu/know-your-ocean/did-you-know/what-is-a-rogue-wave/\nNOAA Ocean Service: What is a rogue wave?: https://oceanservice.noaa.gov/facts/roguewaves.html\nESA: Ship-sinking monster waves revealed by ESA satellites: https://www.esa.int/Applications/Observing_the_Earth/Ship-sinking_monster_waves_revealed_by_ESA_satellites\nUniversity of Oxford: Famous freak wave recreated in laboratory: https://eng.ox.ac.uk/news/famous-freak-wave-recreated-in-laboratory-mirrors-hokusai-s-great-wave\nNational Academies: Extreme Waves (2006): https://www.nationalacademies.org/read/11635/chapter/11\n\n#کومندی #دانستنی #اقیانوس",
+  "tags": [
+   "کومندی",
+   "موج سرکش",
+   "موج دراپنر",
+   "موج غول‌آسا",
+   "اقیانوس",
+   "دریا",
+   "ارتفاع شاخص",
+   "فیزیک موج",
+   "ماهواره",
+   "دانستنی",
+   "علم برای نوجوانان",
+   "بازی آموزشی",
+   "کوروش میا ایمان",
+   "rogue wave",
+   "Draupner wave",
+   "freak wave",
+   "koumandi"
+  ],
+  "hashtags": [
+   "#کومندی",
+   "#دانستنی",
+   "#اقیانوس"
+  ],
+  "pinned_comment": "جواب معما رو درست حدس زدی؟ 🌊 اگه ارتفاع شاخص یه دریا ده متر باشه، از چند متر به بالا یه موج سرکش حساب می‌شه؟ جوابتو بنویس 👇"
+ },
+ "sources": [
+  {
+   "title": "Wikipedia: Draupner wave: recorded 1 January 1995 at the Draupner platform in the North Sea (Norwegian sector) by a downward-pointing laser; height 25.6 m, crest 18.5 m; significant wave height about 12 m; minor damage to the platform confirmed the reading; first rogue wave detected by a measuring instrument",
+   "url": "https://en.wikipedia.org/wiki/Draupner_wave"
+  },
+  {
+   "title": "Wikipedia: Rogue wave: long thought to be mythical sailors' tales; defined as more than twice the significant wave height (mean of the highest third of waves); causes include constructive interference, focusing and waves running against strong currents (e.g. Agulhas)",
+   "url": "https://en.wikipedia.org/wiki/Rogue_wave"
+  },
+  {
+   "title": "Woods Hole Oceanographic Institution: a rogue wave is at least twice the significant wave height of the area",
+   "url": "https://www.whoi.edu/know-your-ocean/did-you-know/what-is-a-rogue-wave/"
+  },
+  {
+   "title": "NOAA Ocean Service: rogue waves; constructive interference of swells from different directions and speeds; causes not fully understood",
+   "url": "https://oceanservice.noaa.gov/facts/roguewaves.html"
+  },
+  {
+   "title": "ESA (2004): Ship-sinking monster waves revealed by ESA satellites: in one week in 2001 the cruise ships Bremen and Caledonian Star had their bridge windows smashed by ~30 m waves in the South Atlantic; Bremen drifted without navigation or propulsion for two hours; MaxWave searched three weeks of ERS radar imagettes and found more than ten waves above 25 m",
+   "url": "https://www.esa.int/Applications/Observing_the_Earth/Ship-sinking_monster_waves_revealed_by_ESA_satellites"
+  },
+  {
+   "title": "University of Oxford (2019) on McAllister et al., Journal of Fluid Mechanics (Dec 2018): Oxford and Edinburgh researchers recreated the Draupner wave at scale in the circular FloWave tank in Edinburgh; only possible with two wave groups crossing at about 120 degrees; crossing changes breaking so waves grow steeper; the lab wave resembled Hokusai's Great Wave",
+   "url": "https://eng.ox.ac.uk/news/famous-freak-wave-recreated-in-laboratory-mirrors-hokusai-s-great-wave"
+  },
+  {
+   "title": "National Academies: Extreme Waves (2006): Caledonian Star wave estimated ~98 ft (~30 m); crew boarded up the broken bridge windows and the ship returned to port",
+   "url": "https://www.nationalacademies.org/read/11635/chapter/11"
+  }
+ ],
+ "from_shorts": [
+  "TG-210"
+ ],
+ "pronunciation_checked": [
+  "names (lexicon): دراپنِر (دراپنِره، دراپنِرو)، اِدینبُرا، آکسفورد، نُروژ، کوروش، میا، ایمان، کومَندی",
+  "homographs: کِشتی (ship, never کُشتی) in کِشتیِ مُسافِربَری / هَر دو کِشتی / عَرشه‌یِ یه کِشتی؛ کَرد (did, never کُرد) in ثَبت کَرد / بَررَسی کَردَن / پِیدا کَردَن؛ خوردَن (hit) ; پُلِ فَرماندِهی (bridge)؛ سَرکِش (never سِر)؛ گِرد (round) in اِستَخرِ موجِ گِرد؛ رَد شُدَن؛ دَربارِش (avoided روش ruyash/ravesh)؛ اَز یه جایِ اَمن (avoided دور dur/dowr)؛ قَد/قَدِّ (height)",
+  "rare/scientific: اِرتِفاعِ شاخِص، میانگین، سِوُّم، سَکّو، لِیزِری، رادار، ناهَمواری، جَرَیان، فِشُرده‌تَر، زاویه، دَرَجه، نُسخه، غول‌آسا، اَطلَس، ژانویه، مَلَوانا، اَفسانه، طَبَقه، مُعَمّا",
+  "numbers: هِزار و نُهصَد و نَوَد و پَنج، دو هِزار و یِک، دو هِزار و هِجده، دَوازده مِتر، بیست و پَنج مِتر، سی مِتری، سه مِتری، هَفت مِتری، دَه مِتر، بیست مِتر، صَد و بیست دَرَجه، سه هَفته، دو ساعَت، هَشت طَبَقه",
+  "ezafe kasra marked where the voice could miss it: وَسَطِ یه دَریایِ طوفانی، دو بَرابَرِ بَقیه، قَدِّ یه ساختِمونِ هَشت طَبَقه، آخَرِ ویدیو، نُسخه‌یِ کوچیکِشو، موجایِ سَرکِش، سَکّویِ فِلِزّیِ بُزُرگ، دَریایِ شُمال، نَزدیکِ نُروژ، دَستگاهِ لِیزِری، بُلَندیِ آب، دَفتَرچه‌یِ سَکّو، اَوَّلِ ژانویه‌یِ، موجِ سَرکِش، اِرتِفاعِ شاخِص، جُنوبِ اُقیانوسِ اَطلَس، پُلِ فَرماندِهی، عَکسایِ راداریِ ماهواره‌ها، سَطحِ دَریا، جَهَتِ یه جَرَیانِ قَویِّ آب، اِستَخرِ موجِ گِرد، نَقّاشیِ مَعروفِ ژاپُنی، عَرشه‌یِ یه کِشتی، اَپِ کومَندی"
+ ],
+ "scenes": [
+  {
+   "title": "موجی که افسانه بود",
+   "layer": "hook",
+   "beats": [
+    {
+     "text": "فکرشو بکن: وسط یه دریای طوفانی، موجا بلندن، ولی کم‌وبیش هم‌قدن…",
+     "say": "فِکرِشو بُکُن: وَسَطِ یه دَریایِ طوفانی، موجا بُلَندَن، وَلی کَم‌وبیش هَم‌قَدَن…",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "71122",
+       "url": "https://cdn.pixabay.com/video/2021/04/15/71122-537102350_small.mp4",
+       "checked": "dark, choppy open sea with many similar-sized waves rolling under grey light, no ship, no land"
+      }
+     },
+     "sfx": "riser"
+    },
+    {
+     "text": "که یهو یه موج از راه می‌رسه که دو برابر بقیه‌ست؛ تقریبا قد یه ساختمون هشت طبقه!",
+     "say": "که یِهو یه موج اَز راه می‌رِسه که دو بَرابَرِ بَقیه‌ست؛ تَقریباً قَدِّ یه ساختِمونِ هَشت طَبَقه!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "4794590",
+        "url": "https://pixabay.com/get/g13e374c0aabcc87a788809ea65d8a54ba8a2dd55d7a176adec4ea2ebe5b489ae57f58f3274eab966eaf2a54463241794f331ff7a117967cf8e920645b852d126_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/flood-flooding-ship-mountains-4794590/",
+        "checked": "a huge grey-green wall of water towering over a tiny sailing boat (photo composite)",
+        "caption": "یه موج غول"
+       },
+       {
+        "provider": "pixabay",
+        "id": "2575637",
+        "url": "https://pixabay.com/get/g670d1215943ec8bee0f6f40eedc33f53317a4eba146dcf838b19c051095e87b4cc81655b987881ccf5b8af3195c656bc861dabd20cff50e89234f381b1fffe94_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/architecture-skyscraper-modern-2575637/",
+        "checked": "looking up at a multi-storey apartment building with balconies against a blue sky",
+        "caption": "هشت طبقه!"
+       }
+      ]
+     },
+     "sfx": "whoosh"
+    },
+    {
+     "text": "صدها سال ملوانا از این موجا تعریف می‌کردن، ولی خیلی از دانشمندا می‌گفتن: «اینا افسانه‌ست!»",
+     "say": "صَدها سال مَلَوانا اَز این موجا تَعریف می‌کَردَن، وَلی خِیلی اَز دانِشمَندا می‌گُفتَن: «اینا اَفسانه‌ست!»",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "8395004",
+        "url": "https://pixabay.com/get/ge3fc2af16e2aad39b2231cea57cf407539a7977646894548744ccdf356729dcf2fbd016b8616c9e5616079df9d9443c633d67bd33dd7d435960efc34a25f1b60_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/ai-generated-man-fisherman-nautical-8395004/",
+        "checked": "painted illustration of an old sailor in a cap and neckerchief sitting on a ship",
+        "caption": "ملوانا"
+       },
+       {
+        "provider": "pixabay",
+        "id": "3408928",
+        "url": "https://pixabay.com/get/g29c234be1ef6cd498f7bbb644a7d8acf2669518e3b238d10e445c8972e18b7c6c8157f447ed127d43ebcc973261af3eeda5c9ae2e4c581fb100f7f7a3e5ee93e_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/compass-nautical-vintage-map-3408928/",
+        "checked": "an old sepia sea chart with a big compass rose and a small sailing ship",
+        "caption": "افسانه؟"
+       }
+      ]
+     }
+    },
+    {
+     "text": "تا اینکه یه روز، یه دستگاه این موجو اندازه گرفت. آخر ویدیو هم می‌گم دانشمندا چطوری یه نسخه‌ی کوچیکشو تو آزمایشگاه ساختن!",
+     "say": "تا اینکه یه روز، یه دَستگاه این موجو اَندازه گِرِفت. آخَرِ ویدیو هَم می‌گَم دانِشمَندا چِطوری یه نُسخه‌یِ کوچیکِشو تو آزمایِشگاه ساختَن!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "385348",
+        "url": "https://pixabay.com/get/g284904e4d4f560d630adbaa60cff6e527b4dc29b1ef3d80889af21abe76e55a82ae5e070329e6629af81e87816bbdf431e87ce33fbab0b958d28d6092efc6a75_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/lab-laboratory-research-scientific-385348/",
+        "checked": "two adult scientists in lab coats working at computers in a laboratory"
+       }
+      ]
+     },
+     "rehook": true
+    },
+    {
+     "text": "بزن بریم ببینیم این موجای سرکش از کجا میان!",
+     "say": "بِزَن بِریم بِبینیم این موجایِ سَرکِش اَز کُجا میان!",
+     "visual": {
+      "type": "title",
+      "text": "موج سرکش!",
+      "highlight": "سرکش"
+     },
+     "sfx": "reveal"
+    }
+   ]
+  },
+  {
+   "title": "سکوی وسط دریا",
+   "layer": "story",
+   "beats": [
+    {
+     "text": "کوروش، میا و ایمان رسیدن به یه سکوی فلزی بزرگ وسط دریای شمال، تو آبای نروژ.",
+     "say": "کوروش، میا و ایمان رِسیدَن به یه سَکّویِ فِلِزّیِ بُزُرگ وَسَطِ دَریایِ شُمال، تو آبایِ نُروژ.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "5232047",
+        "url": "https://pixabay.com/get/g8ac555f924bceb1674bdf9f6430425df8581d3e0723ed96a7be1c3a891650e93fa317952b668822149df5836309e647fbe5b78e98d484f86d9a11e82d17fd982_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/oil-rig-oil-platform-ocean-rig-5232047/",
+        "checked": "a big steel offshore platform standing on red legs in a grey open sea",
+        "caption": "سکو"
+       },
+       {
+        "provider": "pixabay",
+        "id": "4841142",
+        "url": "https://pixabay.com/get/g38b87742a838efc28d1e08984af7e6afa002376664baaa4d3ce566cf725185f8b898123922e2d292caddf46df8199d4d1a141c48eff213f760588977314896bb_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/sea-wave-nature-ship-ocean-water-4841142/",
+        "checked": "a cargo ship on the horizon behind rows of breaking green waves under a pale sky",
+        "caption": "دریای شمال"
+       }
+      ]
+     },
+     "sfx": "whoosh"
+    },
+    {
+     "text": "اسم این سکو دراپنره. زیرش یه دستگاه لیزری گذاشتن که مدام بلندی آبو اندازه می‌گیره.",
+     "say": "اِسمِ این سَکّو دراپنِره. زیرِش یه دَستگاهِ لِیزِری گُذاشتَن که مُدام بُلَندیِ آبو اَندازه می‌گیره.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "2205542",
+        "url": "https://pixabay.com/get/gd0e5b63d32c73362a3ba59ae30ecf583e0bda4ce806b9483da2858fbfd8e12416f15a2e4249f6790393a34f35cd85715be558c649b228bab54d27553826ea4c2_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/oil-rig-oil-platform-oil-rig-2205542/",
+        "checked": "a red offshore platform seen from below: thick legs and a deck with cranes against a blue cloudy sky"
+       }
+      ]
+     }
+    },
+    {
+     "text": "میا دفترچه‌ی سکو رو ورق زد و رسید به یه روز عجیب: اول ژانویه‌ی هزار و نهصد و نود و پنج.",
+     "say": "میا دَفتَرچه‌یِ سَکّو رو وَرَق زَد و رِسید به یه روزِ عَجیب: اَوَّلِ ژانویه‌یِ هِزار و نُهصَد و نَوَد و پَنج.",
+     "visual": {
+      "type": "stock",
+      "clip": {
+       "provider": "pixabay",
+       "id": "201766",
+       "url": "https://cdn.pixabay.com/video/2024/02/24/201766-916357972_small.mp4",
+       "checked": "rough grey stormy sea with big waves breaking and spray blowing under a cloudy sky"
+      }
+     }
+    },
+    {
+     "text": "اون روز دریا طوفانی بود و بلندی موجای بزرگ حدود دوازده متر بود.",
+     "say": "اون روز دَریا طوفانی بود و بُلَندیِ موجایِ بُزُرگ حُدودِ دَوازده مِتر بود.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1555170",
+        "url": "https://pixabay.com/get/g695509337b684a050716f353ffd925523a5cd5e40b12b5cab12430b93ff0ba29f03d1f232a97efb50a42b212e31fad90844ed083e972dbbdb1754b3392b4a340_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/water-sea-waves-ocean-horizon-1555170/",
+        "checked": "a turquoise wave with a white foamy crest on a rough grey sea under overcast sky"
+       }
+      ]
+     }
+    },
+    {
+     "text": "ولی یهو دستگاه یه موج ثبت کرد که بیشتر از بیست و پنج متر بلندی داشت!",
+     "say": "وَلی یِهو دَستگاه یه موج ثَبت کَرد که بیشتَر اَز بیست و پَنج مِتر بُلَندی داشت!",
+     "visual": {
+      "type": "stat",
+      "value": "۲۵٫۶",
+      "label": "متر؛ بلندی موج دراپنر"
+     },
+     "sfx": "reveal"
+    },
+    {
+     "text": "ایمان گفت: «یعنی دو برابر موجای دیگه؟ پس ملوانا راست می‌گفتن!»",
+     "say": "ایمان گُفت: «یَعنی دو بَرابَرِ موجایِ دیگه؟ پَس مَلَوانا راست می‌گُفتَن!»",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "8395004",
+        "url": "https://pixabay.com/get/ge3fc2af16e2aad39b2231cea57cf407539a7977646894548744ccdf356729dcf2fbd016b8616c9e5616079df9d9443c633d67bd33dd7d435960efc34a25f1b60_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/ai-generated-man-fisherman-nautical-8395004/",
+        "checked": "illustration of an old sailor on a ship",
+        "caption": "راست می‌گفتن!"
+       },
+       {
+        "provider": "pixabay",
+        "id": "7567828",
+        "url": "https://pixabay.com/get/gfb91574082942d3acf6d935fd129a22a3d43be71ae404ab81a49b71d775e9645fbc6c7a98a0e6b1820f11e242b97d96f75960d0e225a74838e497f02312ee158_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/nazar%C3%A8-portugal-waves-high-waves-7567828/",
+        "checked": "a giant white breaking wave with a wall of foam and spray under a blue sky",
+        "caption": "دو برابر"
+       }
+      ]
+     },
+     "rehook": true
+    },
+    {
+     "text": "سکو هم یه کم آسیب دید؛ پس دستگاه اشتباه نکرده بود. این اولین موج سرکشی بود که یه دستگاه اندازه‌ش گرفت.",
+     "say": "سَکّو هَم یه کَم آسیب دید؛ پَس دَستگاه اِشتِباه نَکَرده بود. این اَوَّلین موجِ سَرکِشی بود که یه دَستگاه اَندازه‌ش گِرِفت.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "5232047",
+        "url": "https://pixabay.com/get/g8ac555f924bceb1674bdf9f6430425df8581d3e0723ed96a7be1c3a891650e93fa317952b668822149df5836309e647fbe5b78e98d484f86d9a11e82d17fd982_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/oil-rig-oil-platform-ocean-rig-5232047/",
+        "checked": "a steel offshore platform standing alone in a grey sea"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "موج سرکش یعنی چی؟",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "حالا موج سرکش دقیقا یعنی چی؟ دانشمندا یه حساب ساده دارن.",
+     "say": "حالا موجِ سَرکِش دَقیقاً یَعنی چی؟ دانِشمَندا یه حِسابِ ساده دارَن.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "7018311",
+        "url": "https://pixabay.com/get/g35ef997c09d0cb4548c4ca0f4529d588e22ced61107be7b1b56bb5f11adbd60091556a4c3382985ddf7bda693313619d0c55da4ed4fb037eca508a2bf9934483_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/storm-ocean-waves-storm-clouds-sea-7018311/",
+        "checked": "a huge white wave crashing over a breakwater next to a small lighthouse, sunbeams through dark clouds",
+        "caption": "موج سرکش"
+       },
+       {
+        "provider": "pixabay",
+        "id": "1555170",
+        "url": "https://pixabay.com/get/g695509337b684a050716f353ffd925523a5cd5e40b12b5cab12430b93ff0ba29f03d1f232a97efb50a42b212e31fad90844ed083e972dbbdb1754b3392b4a340_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/water-sea-waves-ocean-horizon-1555170/",
+        "checked": "an ordinary breaking wave on a grey sea",
+        "caption": "یعنی چی؟"
+       }
+      ]
+     },
+     "rehook": true
+    },
+    {
+     "text": "اول یه سوم از بلندترین موجای اون منطقه رو جدا می‌کنن و میانگینشونو می‌گیرن. اسمش ارتفاع شاخصه.",
+     "say": "اَوَّل یه سِوُّم اَز بُلَندتَرین موجایِ اون مَنطَقه رو جُدا می‌کُنَن و میانگینِشونو می‌گیرَن. اِسمِش اِرتِفاعِ شاخِصه.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "4841142",
+        "url": "https://pixabay.com/get/g38b87742a838efc28d1e08984af7e6afa002376664baaa4d3ce566cf725185f8b898123922e2d292caddf46df8199d4d1a141c48eff213f760588977314896bb_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/sea-wave-nature-ship-ocean-water-4841142/",
+        "checked": "several rows of waves of different heights rolling towards the camera, a ship far behind"
+       }
+      ]
+     }
+    },
+    {
+     "text": "هر موجی که از دو برابر این عدد بلندتر باشه، یه موج سرکشه.",
+     "say": "هَر موجی که اَز دو بَرابَرِ این عَدَد بُلَندتَر باشه، یه موجِ سَرکِشه.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "2208931",
+        "url": "https://pixabay.com/get/gc52c42a1a9aeaeff8ce4e21b67bfac731a8049cc91a7b1b6c30793d50c6f63d292dede2c3b0ffbb2366c866c47eea74762c2c26f80137883cb73263e3e4493ae_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/water-waves-sea-ripples-blue-2208931/",
+        "checked": "close-up of small dark blue waves with sunlight glinting on them",
+        "caption": "موج معمولی"
+       },
+       {
+        "provider": "pixabay",
+        "id": "4794590",
+        "url": "https://pixabay.com/get/g13e374c0aabcc87a788809ea65d8a54ba8a2dd55d7a176adec4ea2ebe5b489ae57f58f3274eab966eaf2a54463241794f331ff7a117967cf8e920645b852d126_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/flood-flooding-ship-mountains-4794590/",
+        "checked": "a towering wave over a tiny boat",
+        "caption": "دو برابر!"
+       }
+      ]
+     },
+     "sfx": "pop"
+    },
+    {
+     "text": "پس موج سرکش همیشه غول نیست: جایی که موجای بزرگ حدود سه متری‌ان، یه موج هفت متری هم سرکشه!",
+     "say": "پَس موجِ سَرکِش هَمیشه غول نیست: جایی که موجایِ بُزُرگ حُدودِ سه مِتری‌اَن، یه موجِ هَفت مِتری هَم سَرکِشه!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "5635065",
+        "url": "https://pixabay.com/get/g5807a647335accfd3519f3c8aaedc17ad5236d4bbab41984e1e9193e909a2430af2c84572c6ba26230e1d496fe66f733c7a172ed1189e180a15e26c63cae2d6c_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/boat-sailing-sea-sunset-sunlight-5635065/",
+        "checked": "a sailboat far out on a calmer sea at sunset with small waves in front"
+       }
+      ]
+     }
+    },
+    {
+     "text": "یعنی سرکش بودن به اندازه‌ی خود موج ربطی نداره؛ به این ربط داره که چقدر از همسایه‌هاش بلندتره!",
+     "say": "یَعنی سَرکِش بودَن به اَندازه‌یِ خودِ موج رَبطی نَداره؛ به این رَبط داره که چِقَدر اَز هَمسایه‌هاش بُلَندتَره!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1555170",
+        "url": "https://pixabay.com/get/g695509337b684a050716f353ffd925523a5cd5e40b12b5cab12430b93ff0ba29f03d1f232a97efb50a42b212e31fad90844ed083e972dbbdb1754b3392b4a340_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/water-sea-waves-ocean-horizon-1555170/",
+        "checked": "one ordinary wave on a grey sea",
+        "caption": "همسایه‌ها"
+       },
+       {
+        "provider": "pixabay",
+        "id": "7567828",
+        "url": "https://pixabay.com/get/gfb91574082942d3acf6d935fd129a22a3d43be71ae404ab81a49b71d775e9645fbc6c7a98a0e6b1820f11e242b97d96f75960d0e225a74838e497f02312ee158_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/nazar%C3%A8-portugal-waves-high-waves-7567828/",
+        "checked": "a much bigger breaking wave with a tall wall of foam",
+        "caption": "خیلی بلندتر"
+       }
+      ]
+     }
+    },
+    {
+     "text": "ولی یه سؤال: اینا چند وقت یه بار پیش میان؟ جوابش از فضا اومد!",
+     "say": "وَلی یه سُؤال: اینا چَند وَقت یه بار پیش میان؟ جَوابِش اَز فَضا اومَد!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "92968",
+        "url": "https://pixabay.com/get/g5562d428988c11a88659cd349c7d6547f688bd8827a446f986f5af19cd1e07c2f87ed6c660cf118c9c52b5506cd765d3_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/hurricane-earth-satellite-tracking-92968/",
+        "checked": "a big storm swirl over the blue ocean seen from space, Earth's curved horizon at the top"
+       }
+      ]
+     },
+     "rehook": true,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "title": "شکار موج از فضا",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "سال دو هزار و یک، تو یه هفته، دو تا کشتی مسافربری تو جنوب اقیانوس اطلس به موجای غول‌آسا خوردن.",
+     "say": "سالِ دو هِزار و یِک، تو یه هَفته، دو تا کِشتیِ مُسافِربَری تو جُنوبِ اُقیانوسِ اَطلَس به موجایِ غول‌آسا خوردَن.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "4339923",
+        "url": "https://pixabay.com/get/gfbac166eecbebfe8331e7028d6f876421bd03c6c3390acdad874d4a0585185c9d37b673861f0e7749c09f89413845ddce69b3d18aac89f7c21f2907f3588313e_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/cruise-ship-sea-travel-horizon-4339923/",
+        "checked": "a white passenger cruise ship far away on a dark, choppy sea under a cloudy sky, no readable logo",
+        "caption": "کشتی اول"
+       },
+       {
+        "provider": "pixabay",
+        "id": "1578528",
+        "url": "https://pixabay.com/get/g6570d55a5946ad68169048cd82cf49178fccdf45c5f324c33b8d2d5a358b3de343cbbc2f13d29f448f8b29fa2c14f16194a560397cf2a29ec08eb79ae75edf52_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/cruise-ship-ocean-cruise-ship-1578528/",
+        "checked": "a white passenger cruise ship on a calm grey sea, no readable logo",
+        "caption": "کشتی دوم"
+       }
+      ]
+     }
+    },
+    {
+     "text": "موجایی حدود سی متری، شیشه‌های پل فرماندهی‌شونو شکستن.",
+     "say": "موجایی حُدودِ سی مِتری، شیشه‌هایِ پُلِ فَرماندِهی‌شونو شِکَستَن.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1044723",
+        "url": "https://pixabay.com/get/g97961f78844d9e1b5087e649783d778624b94eae1301b31bc5646d1af79417a0dee8a2ca0f70e485cacaa5dcbd428c0972e3733750138d64e90572a603f462b1_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/boat-steering-wheelhouse-nautical-1044723/",
+        "checked": "inside a ship's bridge (wheelhouse): a row of front windows, screens and a wooden steering wheel, nobody inside"
+       }
+      ]
+     },
+     "sfx": "pop"
+    },
+    {
+     "text": "یکی‌شون حتی دو ساعت بدون موتور و بدون ناوبری رو آب سرگردون موند! ولی خوشبختانه هر دو کشتی از اون ماجرا رد شدن.",
+     "say": "یِکی‌شون حَتّی دو ساعَت بِدونِ موتور و بِدونِ ناوبَری رو آب سَرگَردون موند! وَلی خوشبَختانه هَر دو کِشتی اَز اون ماجَرا رَد شُدَن.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1101168",
+        "url": "https://pixabay.com/get/g6884307aea3727d5f031c24d496dd17b04f1449a059b30e1acddce624ad5248139b09d7e727a0034443607084a438943eed2b6d0b82dd8498dd85de3dae7332b_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/ship-sea-sunset-silhouette-clouds-1101168/",
+        "checked": "a small ship silhouette alone on a dark sea under heavy golden storm clouds",
+        "caption": "دو ساعت سرگردون"
+       },
+       {
+        "provider": "pixabay",
+        "id": "4339923",
+        "url": "https://pixabay.com/get/gfbac166eecbebfe8331e7028d6f876421bd03c6c3390acdad874d4a0585185c9d37b673861f0e7749c09f89413845ddce69b3d18aac89f7c21f2907f3588313e_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/cruise-ship-sea-travel-horizon-4339923/",
+        "checked": "a cruise ship sailing on, far away on a choppy sea",
+        "caption": "به خیر گذشت"
+       }
+      ]
+     }
+    },
+    {
+     "text": "یه گروه از دانشمندای اروپایی، عکسای راداری ماهواره‌ها رو از همون روزا بررسی کردن.",
+     "say": "یه گُروه اَز دانِشمَندایِ اُروپایی، عَکسایِ راداریِ ماهواره‌ها رو اَز هَمون روزا بَررَسی کَردَن.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "67718",
+        "url": "https://pixabay.com/get/g7f0be53551829c823c98239852b9ff60afd70cb8b8ef8df391fdc8d8fffac0c20051928a8725630da777f51d44c42985_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/satellite-spacecraft-space-67718/",
+        "checked": "a spacecraft with two big solar panels orbiting above the clouds and blue ocean (generic, not the ERS satellite itself)"
+       }
+      ]
+     },
+     "rehook": true
+    },
+    {
+     "text": "رادار ماهواره از اون بالا ناهمواری سطح دریا رو می‌بینه؛ حتی وقتی هوا ابریه.",
+     "say": "رادارِ ماهواره اَز اون بالا ناهَمواریِ سَطحِ دَریا رو می‌بینه؛ حَتّی وَقتی هَوا اَبریه.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "92968",
+        "url": "https://pixabay.com/get/g5562d428988c11a88659cd349c7d6547f688bd8827a446f986f5af19cd1e07c2f87ed6c660cf118c9c52b5506cd765d3_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/hurricane-earth-satellite-tracking-92968/",
+        "checked": "clouds swirling over the ocean seen from orbit",
+        "caption": "ابرا"
+       },
+       {
+        "provider": "pixabay",
+        "id": "2208931",
+        "url": "https://pixabay.com/get/gc52c42a1a9aeaeff8ce4e21b67bfac731a8049cc91a7b1b6c30793d50c6f63d292dede2c3b0ffbb2366c866c47eea74762c2c26f80137883cb73263e3e4493ae_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/water-waves-sea-ripples-blue-2208931/",
+        "checked": "the wrinkled, wavy surface of the sea, close-up",
+        "caption": "سطح دریا"
+       }
+      ]
+     }
+    },
+    {
+     "text": "فقط سه هفته عکسو گشتن… و بیشتر از ده تا موج بالای بیست و پنج متر پیدا کردن!",
+     "say": "فَقَط سه هَفته عَکسو گَشتَن… و بیشتَر اَز دَه تا موجِ بالایِ بیست و پَنج مِتر پِیدا کَردَن!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "4794590",
+        "url": "https://pixabay.com/get/g13e374c0aabcc87a788809ea65d8a54ba8a2dd55d7a176adec4ea2ebe5b489ae57f58f3274eab966eaf2a54463241794f331ff7a117967cf8e920645b852d126_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/flood-flooding-ship-mountains-4794590/",
+        "checked": "a gigantic wave towering over a small boat",
+        "caption": "بیشتر از ده تا!"
+       },
+       {
+        "provider": "pixabay",
+        "id": "7567828",
+        "url": "https://pixabay.com/get/gfb91574082942d3acf6d935fd129a22a3d43be71ae404ab81a49b71d775e9645fbc6c7a98a0e6b1820f11e242b97d96f75960d0e225a74838e497f02312ee158_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/nazar%C3%A8-portugal-waves-high-waves-7567828/",
+        "checked": "a giant breaking wave with spray",
+        "caption": "بالای ۲۵ متر"
+       }
+      ]
+     },
+     "sfx": "reveal"
+    },
+    {
+     "text": "یعنی این موجا افسانه نیستن و از اونی که فکر می‌کردیم بیشترن! ولی چرا درست می‌شن؟",
+     "say": "یَعنی این موجا اَفسانه نیستَن و اَز اونی که فِکر می‌کَردیم بیشتَرَن! وَلی چِرا دُرُست می‌شَن؟",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "8030058",
+        "url": "https://pixabay.com/get/g757c44f13f610b0d379b393f19d8bfddeb4189e17e5e624894a733dcc1f4b3a98a16b5433b40ab73605e82f18858517f38bd914eb30befeb6f53c069968c642a_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/ai-generated-ship-boat-bottle-8030058/",
+        "checked": "illustration of a sailing ship riding a big curling wave inside a glass bottle, storm clouds behind"
+       }
+      ]
+     },
+     "rehook": true
+    }
+   ]
+  },
+  {
+   "title": "دستور ساختن یه موج غول",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "میا یه سنگ انداخت تو حوض، ایمان هم یکی. دو دسته موج دایره‌ای راه افتادن.",
+     "say": "میا یه سَنگ اَنداخت تو حُوض، ایمان هَم یِکی. دو دَسته موجِ دایِره‌ای راه اُفتادَن.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "3698073",
+        "url": "https://pixabay.com/get/gd5531f5ab164419cb7d8a91d6c841f6c48fa98794b2df993402c398e78c0496dd2ce0cde28d4b9a96ab0298b1d7785c5b7d95169e3488d179635cc7de6a31399_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/drop-splash-water-liquid-wallpaper-3698073/",
+        "checked": "a splash in still water with circular ripples spreading out",
+        "caption": "شلپ!"
+       },
+       {
+        "provider": "pixabay",
+        "id": "2256201",
+        "url": "https://pixabay.com/get/g32a23614fcd30914b1f6bb30ec2a9800ecc9bee45c13722e69e88fc1ce6f7549ef4ead811787d5a27a7089c0cfb2f2310007b0abb9b86c267986aa2e73f6547c_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/waterdrop-moment-water-pool-waves-2256201/",
+        "checked": "blue water with rings of ripples spreading around a drop",
+        "caption": "موج دایره‌ای"
+       }
+      ]
+     },
+     "sfx": "pop"
+    },
+    {
+     "text": "جایی که بلندی دو تا موج به هم می‌رسه، روی هم سوار می‌شن و یه موج بلندتر می‌سازن.",
+     "say": "جایی که بُلَندیِ دو تا موج به هَم می‌رِسه، رویِ هَم سَوار می‌شَن و یه موجِ بُلَندتَر می‌سازَن.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "2256201",
+        "url": "https://pixabay.com/get/g32a23614fcd30914b1f6bb30ec2a9800ecc9bee45c13722e69e88fc1ce6f7549ef4ead811787d5a27a7089c0cfb2f2310007b0abb9b86c267986aa2e73f6547c_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/waterdrop-moment-water-pool-waves-2256201/",
+        "checked": "overlapping rings of ripples in blue water, close-up"
+       }
+      ]
+     }
+    },
+    {
+     "text": "تو اقیانوس هم همینه: موجایی که از جاهای مختلف میان، گاهی درست یه جا روی هم می‌افتن.",
+     "say": "تو اُقیانوس هَم هَمینه: موجایی که اَز جاهایِ مُختَلِف میان، گاهی دُرُست یه جا رویِ هَم می‌اُفتَن.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "7567828",
+        "url": "https://pixabay.com/get/gfb91574082942d3acf6d935fd129a22a3d43be71ae404ab81a49b71d775e9645fbc6c7a98a0e6b1820f11e242b97d96f75960d0e225a74838e497f02312ee158_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/nazar%C3%A8-portugal-waves-high-waves-7567828/",
+        "checked": "big breaking ocean waves piling up into a wall of white foam"
+       }
+      ]
+     }
+    },
+    {
+     "text": "یه دلیل دیگه: وقتی موجا خلاف جهت یه جریان قوی آب حرکت می‌کنن، فشرده‌تر و بلندتر می‌شن.",
+     "say": "یه دَلیلِ دیگه: وَقتی موجا خِلافِ جَهَتِ یه جَرَیانِ قَویِّ آب حَرِکَت می‌کُنَن، فِشُرده‌تَر و بُلَندتَر می‌شَن.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "4841142",
+        "url": "https://pixabay.com/get/g38b87742a838efc28d1e08984af7e6afa002376664baaa4d3ce566cf725185f8b898123922e2d292caddf46df8199d4d1a141c48eff213f760588977314896bb_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/sea-wave-nature-ship-ocean-water-4841142/",
+        "checked": "rows of steep waves crowding together on the open sea",
+        "caption": "موجا"
+       },
+       {
+        "provider": "pixabay",
+        "id": "7018311",
+        "url": "https://pixabay.com/get/g35ef997c09d0cb4548c4ca0f4529d588e22ced61107be7b1b56bb5f11adbd60091556a4c3382985ddf7bda693313619d0c55da4ed4fb037eca508a2bf9934483_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/storm-ocean-waves-storm-clouds-sea-7018311/",
+        "checked": "a tall wave exploding into spray on a stormy day",
+        "caption": "بلندتر!"
+       }
+      ]
+     }
+    },
+    {
+     "text": "دانشمندا هنوز دارن دربارش تحقیق می‌کنن؛ معمولا چند تا دلیل با هم دست به یکی می‌کنن.",
+     "say": "دانِشمَندا هَنوز دارَن دَربارِش تَحقیق می‌کُنَن؛ مَعمولاً چَند تا دَلیل با هَم دَست به یِکی می‌کُنَن.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "385348",
+        "url": "https://pixabay.com/get/g284904e4d4f560d630adbaa60cff6e527b4dc29b1ef3d80889af21abe76e55a82ae5e070329e6629af81e87816bbdf431e87ce33fbab0b958d28d6092efc6a75_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/lab-laboratory-research-scientific-385348/",
+        "checked": "two scientists studying data on computer screens in a lab",
+        "caption": "تحقیق"
+       },
+       {
+        "provider": "pixabay",
+        "id": "1555170",
+        "url": "https://pixabay.com/get/g695509337b684a050716f353ffd925523a5cd5e40b12b5cab12430b93ff0ba29f03d1f232a97efb50a42b212e31fad90844ed083e972dbbdb1754b3392b4a340_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/water-sea-waves-ocean-horizon-1555170/",
+        "checked": "a breaking wave on a grey sea",
+        "caption": "اقیانوس"
+       }
+      ]
+     }
+    },
+    {
+     "text": "و حالا قولی که اول ویدیو دادم: موج دراپنرو چطوری تو آزمایشگاه ساختن؟",
+     "say": "و حالا قَولی که اَوَّلِ ویدیو دادَم: موجِ دراپنِرو چِطوری تو آزمایِشگاه ساختَن؟",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "6066674",
+        "url": "https://pixabay.com/get/g58c59003e8812f08e5178acd31b3c9838ab05e9233080b139ce6f7340b7f17950281d5c4ba28146a7b2cb400a9aa278526a5aa38adb1dee69f05158705c17338_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/aesthetic-artistic-big-wave-water-6066674/",
+        "checked": "Japanese-woodblock-style illustration of a huge curling wave with claw-like foam, small boats and a snowy mountain under an orange sky"
+       }
+      ]
+     },
+     "rehook": true,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "title": "موج تو استخر",
+   "layer": "story",
+   "beats": [
+    {
+     "text": "سال دو هزار و هجده، دانشمندای آکسفورد و ادینبرا رفتن سراغ یه استخر موج گرد و خیلی بزرگ.",
+     "say": "سالِ دو هِزار و هِجده، دانِشمَندایِ آکسفورد و اِدینبُرا رَفتَن سُراغِ یه اِستَخرِ موجِ گِرد و خِیلی بُزُرگ.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "385348",
+        "url": "https://pixabay.com/get/g284904e4d4f560d630adbaa60cff6e527b4dc29b1ef3d80889af21abe76e55a82ae5e070329e6629af81e87816bbdf431e87ce33fbab0b958d28d6092efc6a75_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/lab-laboratory-research-scientific-385348/",
+        "checked": "scientists at work in a laboratory",
+        "caption": "دانشمندا"
+       },
+       {
+        "provider": "pixabay",
+        "id": "3698073",
+        "url": "https://pixabay.com/get/gd5531f5ab164419cb7d8a91d6c841f6c48fa98794b2df993402c398e78c0496dd2ce0cde28d4b9a96ab0298b1d7785c5b7d95169e3488d179635cc7de6a31399_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/drop-splash-water-liquid-wallpaper-3698073/",
+        "checked": "circular ripples spreading on still water",
+        "caption": "استخر موج"
+       }
+      ]
+     }
+    },
+    {
+     "text": "اول دو دسته موجو تقریبا هم‌جهت فرستادن؛ نشد! موجا قبل از اینکه به اون بلندی برسن، می‌شکستن.",
+     "say": "اَوَّل دو دَسته موجو تَقریباً هَم‌جَهَت فِرِستادَن؛ نَشُد! موجا قَبل اَز اینکه به اون بُلَندی بِرِسَن، می‌شِکَستَن.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "1555170",
+        "url": "https://pixabay.com/get/g695509337b684a050716f353ffd925523a5cd5e40b12b5cab12430b93ff0ba29f03d1f232a97efb50a42b212e31fad90844ed083e972dbbdb1754b3392b4a340_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/water-sea-waves-ocean-horizon-1555170/",
+        "checked": "a wave crest breaking into white foam"
+       }
+      ]
+     }
+    },
+    {
+     "text": "بعد موجا رو با زاویه فرستادن تا همدیگه رو قطع کنن. با حدود صد و بیست درجه… خودش بود!",
+     "say": "بَعد موجا رو با زاویه فِرِستادَن تا هَمدیگه رو قَطع کُنَن. با حُدودِ صَد و بیست دَرَجه… خودِش بود!",
+     "visual": {
+      "type": "stat",
+      "value": "۱۲۰°",
+      "label": "زاویه‌ی برخورد دو دسته موج"
+     },
+     "sfx": "reveal"
+    },
+    {
+     "text": "یه نسخه‌ی کوچیک از موج دراپنر ساخته شد؛ و شکلش خیلی شبیه موج اون نقاشی معروف ژاپنی دراومد!",
+     "say": "یه نُسخه‌یِ کوچیک اَز موجِ دراپنِر ساخته شُد؛ و شِکلِش خِیلی شَبیهِ موجِ اون نَقّاشیِ مَعروفِ ژاپُنی دَراومَد!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "6066674",
+        "url": "https://pixabay.com/get/g58c59003e8812f08e5178acd31b3c9838ab05e9233080b139ce6f7340b7f17950281d5c4ba28146a7b2cb400a9aa278526a5aa38adb1dee69f05158705c17338_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/aesthetic-artistic-big-wave-water-6066674/",
+        "checked": "woodblock-style great curling wave with a mountain behind",
+        "caption": "نقاشی ژاپنی"
+       },
+       {
+        "provider": "pixabay",
+        "id": "7705527",
+        "url": "https://pixabay.com/get/ga4e45d6772c7d00b004a3ced72a8edaa125108a1a1e2bac0ebb20ec3881a80ff16a9e796fcc125e41d7399b6873a6cc49267a7145d103167e6fb4ea492a36d41_1280.png",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/vectors/wave-ocean-sea-splash-wavy-foam-7705527/",
+        "checked": "blue-and-white vector drawing of the same famous curling wave shape with a small mountain",
+        "caption": "همون شکل!"
+       }
+      ]
+     },
+     "rehook": true
+    },
+    {
+     "text": "دانشمندا فهمیدن وقتی موجا با زاویه به هم می‌رسن، دیرتر می‌شکنن و می‌تونن بلندتر بشن.",
+     "say": "دانِشمَندا فَهمیدَن وَقتی موجا با زاویه به هَم می‌رِسَن، دیرتَر می‌شِکَنَن و می‌تونَن بُلَندتَر بِشَن.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "4841142",
+        "url": "https://pixabay.com/get/g38b87742a838efc28d1e08984af7e6afa002376664baaa4d3ce566cf725185f8b898123922e2d292caddf46df8199d4d1a141c48eff213f760588977314896bb_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/sea-wave-nature-ship-ocean-water-4841142/",
+        "checked": "steep waves coming from different angles on the open sea"
+       }
+      ]
+     }
+    },
+    {
+     "text": "کوروش گفت: «پس یکی از رازای موج سرکش اینه: موجایی که از چند طرف میان و درست یه جا به هم می‌رسن.»",
+     "say": "کوروش گُفت: «پَس یِکی اَز رازایِ موجِ سَرکِش اینه: موجایی که اَز چَند طَرَف میان و دُرُست یه جا به هَم می‌رِسَن.»",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "4794590",
+        "url": "https://pixabay.com/get/g13e374c0aabcc87a788809ea65d8a54ba8a2dd55d7a176adec4ea2ebe5b489ae57f58f3274eab966eaf2a54463241794f331ff7a117967cf8e920645b852d126_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/flood-flooding-ship-mountains-4794590/",
+        "checked": "a giant wave rising over a tiny boat"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "معمای موج",
+   "layer": "game",
+   "beats": [
+    {
+     "text": "حالا یه معما: اگه ارتفاع شاخص یه دریا ده متر باشه، یه موج از چند متر به بالا سرکش حساب می‌شه؟ فکر کن…",
+     "say": "حالا یه مُعَمّا: اَگه اِرتِفاعِ شاخِصِ یه دَریا دَه مِتر باشه، یه موج اَز چَند مِتر به بالا سَرکِش حِساب می‌شه؟ فِکر کُن…",
+     "visual": {
+      "type": "keyword",
+      "text": "چند متر؟",
+      "highlight": "چند"
+     },
+     "rehook": true,
+     "sfx": "tick"
+    },
+    {
+     "text": "جواب: بیشتر از بیست متر! چون دو برابر ده می‌شه بیست.",
+     "say": "جَواب: بیشتَر اَز بیست مِتر! چون دو بَرابَرِ دَه می‌شه بیست.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "7567828",
+        "url": "https://pixabay.com/get/gfb91574082942d3acf6d935fd129a22a3d43be71ae404ab81a49b71d775e9645fbc6c7a98a0e6b1820f11e242b97d96f75960d0e225a74838e497f02312ee158_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/nazar%C3%A8-portugal-waves-high-waves-7567828/",
+        "checked": "a giant breaking wave",
+        "caption": "بیشتر از ۲۰ متر"
+       },
+       {
+        "provider": "pixabay",
+        "id": "4841142",
+        "url": "https://pixabay.com/get/g38b87742a838efc28d1e08984af7e6afa002376664baaa4d3ce566cf725185f8b898123922e2d292caddf46df8199d4d1a141c48eff213f760588977314896bb_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/sea-wave-nature-ship-ocean-water-4841142/",
+        "checked": "ordinary rows of waves at sea",
+        "caption": "۱۰ متر"
+       }
+      ]
+     },
+     "sfx": "reveal"
+    }
+   ]
+  },
+  {
+   "title": "سه نکته",
+   "layer": "summary",
+   "beats": [
+    {
+     "text": "پس یادت باشه: یک، موج سرکش یعنی موجی که از دو برابر ارتفاع شاخص بلندتره. دو، موج دراپنر اولین موج سرکشی بود که یه دستگاه اندازه‌ش گرفت. سه، وقتی موجای چند جهت درست یه جا به هم برسن، یه موج غول می‌تونه درست بشه.",
+     "say": "پَس یادِت باشه: یِک، موجِ سَرکِش یَعنی موجی که اَز دو بَرابَرِ اِرتِفاعِ شاخِص بُلَندتَره. دو، موجِ دراپنِر اَوَّلین موجِ سَرکِشی بود که یه دَستگاه اَندازه‌ش گِرِفت. سه، وَقتی موجایِ چَند جَهَت دُرُست یه جا به هَم بِرِسَن، یه موجِ غول می‌تونه دُرُست بِشه.",
+     "visual": {
+      "type": "list",
+      "text": "سه نکته",
+      "items": [
+       "سرکش = بلندتر از دو برابر ارتفاع شاخص",
+       "دراپنر: اولین موج سرکش اندازه‌گیری‌شده",
+       "موجای چند جهت که یه جا به هم می‌رسن"
+      ]
+     },
+     "sfx": "pop"
+    }
+   ]
+  },
+  {
+   "title": "سفر بعدی",
+   "layer": "cta",
+   "beats": [
+    {
+     "text": "تو کومندی هم کوروش، میا و ایمان هر بار یه راز تازه کشف می‌کنن. اپ کومندی به‌زودی میاد!",
+     "say": "تو کومَندی هَم کوروش، میا و ایمان هَر بار یه رازِ تازه کَشف می‌کُنَن. اَپِ کومَندی بِه‌زودی میاد!",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "3408928",
+        "url": "https://pixabay.com/get/g29c234be1ef6cd498f7bbb644a7d8acf2669518e3b238d10e445c8972e18b7c6c8157f447ed127d43ebcc973261af3eeda5c9ae2e4c581fb100f7f7a3e5ee93e_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/illustrations/compass-nautical-vintage-map-3408928/",
+        "checked": "an old sea chart with a compass rose and a sailing ship"
+       },
+       {
+        "provider": "pixabay",
+        "id": "5635065",
+        "url": "https://pixabay.com/get/g5807a647335accfd3519f3c8aaedc17ad5236d4bbab41984e1e9193e909a2430af2c84572c6ba26230e1d496fe66f733c7a172ed1189e180a15e26c63cae2d6c_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/boat-sailing-sea-sunset-sunlight-5635065/",
+        "checked": "a sailboat heading out to sea at sunset"
+       }
+      ]
+     }
+    },
+    {
+     "text": "حالا تو بگو: اگه رو عرشه‌ی یه کشتی بودی، دوست داشتی یه موج سرکشو از یه جای امن ببینی؟ تو کامنتا بنویس، کانالو سابسکرایب کن و این ویدیو رو به یه دوست هم نشون بده!",
+     "say": "حالا تو بِگو: اَگه رو عَرشه‌یِ یه کِشتی بودی، دوست داشتی یه موجِ سَرکِشو اَز یه جایِ اَمن بِبینی؟ تو کامِنتا بِنِویس، کانالو سابسکرایب کُن و این ویدیو رو به یه دوست هَم نِشون بِده!",
+     "visual": {
+      "type": "image",
+      "images": [
+       {
+        "provider": "pixabay",
+        "id": "8030058",
+        "url": "https://pixabay.com/get/g757c44f13f610b0d379b393f19d8bfddeb4189e17e5e624894a733dcc1f4b3a98a16b5433b40ab73605e82f18858517f38bd914eb30befeb6f53c069968c642a_1280.jpg",
+        "license": "Pixabay Content License",
+        "page": "https://pixabay.com/photos/ai-generated-ship-boat-bottle-8030058/",
+        "checked": "a sailing ship on a big wave inside a glass bottle (illustration)"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "critic": {
+  "passed": true,
+  "score": 8.2,
+  "notes": [
+   "Round 1 fixes: 'نزدیک نروژ' changed to 'تو آبای نروژ' (Draupner is in the Norwegian sector, ~160 km offshore); قَولی marked (qowl, not ghuli); hashtags cut to 3; summary point 3 hedged with 'می‌تونه'; Kourosh's line says 'یکی از رازا' (causes not fully settled, NOAA); avoided homographs روش (ruyash/ravesh) and دور (dur/dowr) by rewording.",
+   "Pronunciation read line by line: کِشتی (ship) everywhere, کَرد/کَردَن (did), پُلِ فَرماندِهی, سَرکِش, گِرد (round), رَد شُدَن, حُوض, وَرَق, عَرشه, اَمن, قَدِّ; ezafe kasra marked where the voice could miss it; numbers as words in text and say; new names (دراپنر، ادینبرا، نروژ، سرکش) added to config/lexicon_fa.json.",
+   "Facts checked against sources: Draupner 1 Jan 1995, laser, 25.6 m in ~12 m significant wave height (~2x), minor platform damage, first rogue wave measured by an instrument (Wikipedia); definition > 2x significant wave height = mean of the highest third (WHOI, Wikipedia); 2001 Bremen and Caledonian Star, one week, South Atlantic, ~30 m, bridge windows smashed, Bremen drifted 2 h without navigation/propulsion, both came through (ESA, National Academies); MaxWave: 3 weeks of ERS radar imagettes, >10 waves above 25 m (ESA); radar sees the sea surface through clouds; constructive interference and opposing currents (NOAA, Wikipedia); Oxford/Edinburgh 2018 lab recreation in the circular FloWave tank only at ~120 degrees, crossing changes breaking, resembles the Great Wave print (Oxford).",
+   "Open loop (lab recreation, set at ~12 s) paid off in scene 'موج تو استخر'; re-hooks at beats 4, 11, 13, 18, 22, 25, 31, 35, 38 (every gap under 200 words).",
+   "Visuals: 0 short_clip, 2 stock (checked), 17/42 collage, 18/42 image, 5/42 text cards (12%); no brand logos, no children's faces, nothing violent; ships shown intact.",
+   "Soft: no real picture of the Draupner platform, the FloWave tank or the ERS satellite (generic platform, ripples and spacecraft used); several pictures reused (giant wave, Nazaré wave, grey-sea wave)."
+  ]
+ },
+ "thumb": {
+  "heroes": [
+   {
+    "id": "4794590",
+    "x": 50,
+    "y": 45,
+    "zoom": 1.1
+   }
+  ],
+  "text": "top"
+ }
+}
