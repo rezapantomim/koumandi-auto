@@ -195,5 +195,15 @@
   "status": "done",
   "episode": "L-20261230-rogue-waves",
   "video_id": "_B6W-3wgSto"
+ },
+ {
+  "id": "T19",
+  "title": "چرا روز ۲۴ ساعته و ساعت ۶۰ دقیقه؟",
+  "brief": "Why does a day have 24 hours and an hour 60 minutes? Egyptian shadow clocks (~3500 years ago) split daylight; at night 36 decan star groups rising one after another marked the hours; 12 night + 12 day parts = 24 (why 12: popular guess = counting finger knuckles with the thumb); hours were unequal and changed with the seasons; water clocks for night (oldest surviving: Karnak, Amenhotep III, ~3400 years ago); Hipparchus proposed 24 equal hours; equal hours spread with striking mechanical clocks in Italian cities (~1344); 60 comes from Sumerian/Babylonian base 60, easy to divide; Ptolemy split degrees into 60 and 60 again; payoff: Al-Biruni (~1000 CE) among the first to split the hour into 60ths (minutes, seconds). Grows out of the Egyptian-clocks Short.",
+  "from_shorts": [
+   "TG-226"
+  ],
+  "status": "queued",
+  "episode": "L-20270101-why-24-hours"
  }
 ]
