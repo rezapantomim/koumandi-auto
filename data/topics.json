@@ -205,5 +205,15 @@
   ],
   "status": "queued",
   "episode": "L-20270101-why-24-hours"
+ },
+ {
+  "id": "T20",
+  "title": "ستاره‌ی نوترونی: حبه قندی به وزن یه کوه",
+  "brief": "How can a sugar cube of star matter weigh about a billion tons (NASA)? Neutron stars: core collapse in a supernova, more mass than the Sun in ~20 km; the 1054 guest star seen by Chinese court astronomers (Crab Nebula); Jocelyn Bell's 1967 pulses (LGM joke); pulsars as cosmic lighthouses, 716 spins/s record, Crab ~30/s; game: all humans squeezed would be smaller than a sugar cube; payoff: neutron-star mergers (GW170817) make gold. Grows out of the neutron-star spoon Short.",
+  "from_shorts": [
+   "TG-234"
+  ],
+  "status": "queued",
+  "episode": "L-20270102-neutron-star"
  }
 ]
