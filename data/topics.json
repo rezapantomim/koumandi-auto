@@ -215,5 +215,15 @@
   ],
   "status": "queued",
   "episode": "L-20270102-neutron-star"
+ },
+ {
+  "id": "T21",
+  "title": "قاره‌ها راه می‌رن: زمینی که زیر پات حرکت می‌کنه",
+  "brief": "Is the ground under your feet really moving? Thingvellir and the Silfra fissure in Iceland (North American and Eurasian plates drift apart ~2 cm/yr, divers swim between them); plates like a cracked boiled-egg shell riding on the hotter, softer mantle (diverge, collide, slide past); Wegener 1912: Africa/South America puzzle fit, Mesosaurus fossils, Pangaea, rejected for lack of a mechanism; 1960s seafloor mapping of the Mid-Atlantic Ridge, Iceland sits on it; collisions build mountains: Himalaya (India hit Asia >50 Myr ago, Everest still rising 1-2 mm/yr), Zagros (Arabian plate pushes ~2-3 cm/yr into Eurasia); game: 2 cm/yr x 100 years = 2 m; payoff: Pangaea Proxima in ~250 Myr (one model). Grows out of the moving-plates Short.",
+  "from_shorts": [
+   "TG-218"
+  ],
+  "status": "queued",
+  "episode": "L-20270104-moving-continents"
  }
 ]

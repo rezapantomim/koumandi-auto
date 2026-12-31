@@ -1,0 +1,494 @@
+{
+ "id": "L-20270104-moving-continents",
+ "kind": "long",
+ "topic_id": "T21",
+ "publish_at": "2027-01-04T15:30:00Z",
+ "playlist": "long",
+ "thumb_text": "شنا بین دو قاره!",
+ "thumb_highlight": "دو قاره",
+ "thumb": {
+  "heroes": [
+   {"id": "3237943", "x": 50, "y": 50, "zoom": 1.2}
+  ],
+  "text": "top"
+ },
+ "upload": {
+  "title": "قاره‌ها دارن راه می‌رن! 🌍 زمینی که زیر پات حرکت می‌کنه",
+  "description": "زمینی که روش وایسادی همین الان داره آروم آروم حرکت می‌کنه! با کوروش، میا و ایمان برو ایسلند، جایی که دو تا صفحه‌ی زمین از هم فاصله می‌گیرن و غواصا بینشون شنا می‌کنن. ببین وگنر چطوری از یه پازل به پانگه‌آ رسید، کوه‌هایی مثل هیمالیا و زاگرس چطوری ساخته می‌شن و نقشه‌ی دنیا تو آینده چه شکلی می‌شه.\n\n{CHAPTERS}\n\nمنابع:\nUSGS: How fast do tectonic plates move?: https://www.usgs.gov/faqs/how-fast-do-tectonic-plates-move\nUSGS: Thingvellir, Iceland: https://pubs.usgs.gov/gip/dynamic/Thingvellir.html\nSmithsonian: Dive between two continental plates in Iceland: https://www.smithsonianmag.com/travel/dive-between-two-continental-plates-iceland-180957983/\nWikipedia: Silfra: https://en.wikipedia.org/wiki/Silfra\nNASA Earth Observatory: Alfred Wegener: https://earthobservatory.nasa.gov/features/Wegener/wegener_4.php\nScientific American: January 6, 1912 - Continental Drift: https://www.scientificamerican.com/blog/history-of-geology/january-6-1912-continental-drift/\nLive Science: What is plate tectonics?: https://www.livescience.com/37706-what-is-plate-tectonics.html\nKathmandu Post: Scientists explain Mount Everest's anomalous growth: https://kathmandupost.com/world/2024/10/01/scientists-explain-mount-everest-s-anomalous-growth\nMouthereau (2011), Geological Magazine: Arabia-Eurasia convergence and the Zagros: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/19E9DEA9D3C59A77EFB14BFA4B36A1E2/S0016756811000306a.pdf/timing_of_uplift_in_the_zagros_beltiranian_plateau_and_accommodation_of_late_cenozoic_arabiaeurasia_convergence.pdf\nNational Geographic: In 250 million years, this may be the only continent on Earth: https://www.nationalgeographic.com/magazine/article/explore-atlas-future-earth-supercontinent-pangaea-proxima\n\n#کومندی #دانستنی #زمین_شناسی",
+  "tags": [
+   "کومندی",
+   "صفحات زمین ساختی",
+   "حرکت قاره ها",
+   "پانگه آ",
+   "وگنر",
+   "ایسلند",
+   "سیلفرا",
+   "زاگرس",
+   "هیمالیا",
+   "زمین شناسی",
+   "دانستنی",
+   "علم برای نوجوانان",
+   "بازی آموزشی",
+   "کوروش میا ایمان",
+   "plate tectonics",
+   "continental drift",
+   "Pangaea",
+   "Silfra",
+   "koumandi"
+  ],
+  "hashtags": [
+   "#کومندی",
+   "#دانستنی",
+   "#زمین_شناسی"
+  ],
+  "pinned_comment": "جواب معما رو درست گفتی؟ 🌍 اگه یه صفحه سالی دو سانتی‌متر حرکت کنه، تو صد سال چقدر جابه‌جا می‌شه؟ و تو اگه بری ایسلند، دوست داری تو شکاف سیلفرا بین دو تا صفحه شنا کنی؟ بنویس 👇"
+ },
+ "sources": [
+  {"title": "USGS FAQ: tectonic plates move roughly at the same rate that fingernails grow; plates move at different speeds and directions", "url": "https://www.usgs.gov/faqs/how-fast-do-tectonic-plates-move"},
+  {"title": "USGS: Thingvellir, Iceland: the rift valley sits on the Mid-Atlantic Ridge between the North American and Eurasian plates", "url": "https://pubs.usgs.gov/gip/dynamic/Thingvellir.html"},
+  {"title": "Smithsonian: in Silfra divers swim between the North American and Eurasian plates, which drift apart about 2 cm per year", "url": "https://www.smithsonianmag.com/travel/dive-between-two-continental-plates-iceland-180957983/"},
+  {"title": "Wikipedia: Silfra: fissure in Thingvellir National Park between the North American and Eurasian plates; filled with very clear glacial meltwater from Langjokull filtered through porous lava rock", "url": "https://en.wikipedia.org/wiki/Silfra"},
+  {"title": "NASA Earth Observatory: Alfred Wegener: proposed continental drift, fit of the continents, matching fossils such as Mesosaurus on both sides of the Atlantic; supercontinent Pangaea began breaking apart about 200 million years ago; rejected for lack of a mechanism until seafloor spreading in the 1960s", "url": "https://earthobservatory.nasa.gov/features/Wegener/wegener_4.php"},
+  {"title": "Scientific American: 6 January 1912, Wegener first presented continental drift in Frankfurt", "url": "https://www.scientificamerican.com/blog/history-of-geology/january-6-1912-continental-drift/"},
+  {"title": "Live Science: What is plate tectonics? Plates ride on the hotter, softer mantle; boundaries diverge, converge or slide past; India and Asia collided about 55 million years ago forming the Himalayas", "url": "https://www.livescience.com/37706-what-is-plate-tectonics.html"},
+  {"title": "Kathmandu Post (2024): GPS shows Everest rising about 2 mm a year, long-term average about 1 mm a year", "url": "https://kathmandupost.com/world/2024/10/01/scientists-explain-mount-everest-s-anomalous-growth"},
+  {"title": "Mouthereau (2011), Geological Magazine: present-day Arabia-Eurasia convergence about 19-26 mm per year (GPS), accommodated in the Zagros and Iranian plateau; Reilinger et al. 2006: 20-30 mm per year", "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/19E9DEA9D3C59A77EFB14BFA4B36A1E2/S0016756811000306a.pdf/timing_of_uplift_in_the_zagros_beltiranian_plateau_and_accommodation_of_late_cenozoic_arabiaeurasia_convergence.pdf"},
+  {"title": "National Geographic: in about 250 million years the continents may merge again into Pangaea Proxima (formerly Pangaea Ultima); one model among several", "url": "https://www.nationalgeographic.com/magazine/article/explore-atlas-future-earth-supercontinent-pangaea-proxima"}
+ ],
+ "from_shorts": ["TG-218"],
+ "pronunciation_checked": [
+  "names (lexicon): ایسلَند، تینگ‌وِلیر، سیلفْرا، وِگنِر، آلفِرِد، مِزوسور، پانگِه‌آ، پُروکسیما، اوراسیا، زاگرُس، هیمالیا، اِوِرِست، کوروش، میا، ایمان، کومَندی",
+  "homographs: تَرَک (crack, never تُرک)؛ گِرد (round)؛ قَد (height)؛ پُر (full, never پَر)؛ سُر (slide, never سِر/سَر)؛ رَد (pass)؛ کَردَن (did)؛ زُل (stare)؛ هُل (push)؛ تَه (bottom)؛ خورد (hit)؛ avoided دور (dur/dowr) by using فاصله می‌گیرن / جدا شدن",
+  "rare/scientific: زَمین‌ساختی، صَفحه، پوسته، لایه، رِشته‌کوه، فُسیل، خَزَنده، آتَشفِشان، یَخچالِ طَبیعی، زُلال، غَوّاصا، شِکاف، نَقشه‌بَرداری، اُقیانوس، اَطلَس، حاصِل، غول‌پِیکَر، مُعَمّا، قَطعی، خَط‌کِش، ناخُن، رُشد",
+  "numbers: هِزار و نُهصَد و دَوازده، دویست میلیون، پَنجاه میلیون، دویست و پَنجاه میلیون، دو سانتی‌مِتر، دو تا سه سانتی‌مِتر، یِکی دو میلی‌مِتر، صَد سال، دو مِتر، دَهه‌یِ پَنجاه و شَصت",
+  "also: حِسِّش (feel it)؛ رویِ اون (avoided روش ruyash/ravesh)؛ مِلّی؛ دَرّه؛ اونوَرتَر",
+  "ezafe kasra marked where the voice could miss it: صَفحه‌یِ آمریکایِ شُمالی، صَفحه‌یِ اوراسیا، صَفحه‌یِ عَرَبی، پوسته‌یِ سَنگیِ زَمین، کَفِ اُقیانوسِ اَطلَس، رِشته‌کوهِ هیمالیا، رِشته‌کوهِ زاگرُس، نَقشه‌یِ دُنیا، یه جَزیره‌یِ سَرد، یه دَرّه‌یِ دِراز، یه تُخم‌مُرغِ آب‌پَز، فُسیلِ یه خَزَنده‌یِ کوچیک، اَپِ کومَندی"
+ ],
+ "scenes": [
+  {
+   "title": "زمینی که راه می‌ره",
+   "layer": "hook",
+   "beats": [
+    {
+     "text": "یه سؤال: همین الان که نشستی و داری این ویدیو رو می‌بینی، زمین زیر پات تکون می‌خوره؟",
+     "say": "یه سُؤال: هَمین اَلان که نِشَستی و داری این ویدیو رو می‌بینی، زَمینِ زیرِ پات تِکون می‌خوره؟",
+     "visual": {"type": "stock", "clip": {"provider": "pixabay", "id": "4788", "url": "https://cdn.pixabay.com/video/2016/08/24/4788-180289892_large.mp4", "checked": "realistic Earth slowly turning in black space, clouds and continents visible"}},
+     "sfx": "riser"
+    },
+    {
+     "text": "جوابش آره‌ست! و آخر ویدیو می‌گم دانشمندا فکر می‌کنن چند میلیون سال دیگه نقشه‌ی دنیا چه شکلی می‌شه!",
+     "say": "جَوابِش آره‌ست! و آخَرِ ویدیو می‌گَم دانِشمَندا فِکر می‌کُنَن چَند میلیون سالِ دیگه نَقشه‌یِ دُنیا چه شِکلی می‌شه!",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "2401458", "url": "https://pixabay.com/get/gb68cd7c478766fb5a6d0daef9e5cbddc520cf8b9c6bfa68aad5d142e9e4fa47acfa922c048bb240de1e3edaab1cbc86c0d9b533efb2bb039702a770671e9c4ee_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/illustrations/map-of-the-world-background-paper-2401458/", "checked": "blue world map printed on crumpled white paper", "caption": "نقشه‌ی امروز"},
+      {"provider": "pixabay", "id": "2743674", "url": "https://pixabay.com/get/g9c4fd61665b2e1b1dbff7676c250056a1dc9d1b6667fb20f7144cbe3430b51dc1b466d600ad5a8708d3765def0adae90175d4b7d80faabd8de0fd2e58a60b186_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/earth-planet-supercontinent-2743674/", "checked": "a blue globe with one single big green landmass in the middle (a supercontinent)", "caption": "نقشه‌ی فردا؟"}
+     ]},
+     "rehook": true
+    },
+    {
+     "text": "منظورم چرخیدن زمین نیست؛ خود قاره‌ها دارن آروم آروم سر می‌خورن و جابه‌جا می‌شن!",
+     "say": "مَنظورَم چَرخیدَنِ زَمین نیست؛ خودِ قارّه‌ها دارَن آروم آروم سُر می‌خورَن و جابه‌جا می‌شَن!",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "5998544", "url": "https://pixabay.com/get/g56ff6349755c5d13b669bf3cad7f9a45792cfbdbc76d19d50f65fee9fa2dc2dd0466f5adfe633082a25ac79cc21a728297e75ec5ece1c1b955e2ef60c96b0dd8_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/globe-earth-geography-research-5998544/", "checked": "a lit classroom globe showing the Atlantic Ocean with Africa and South America", "caption": "قاره‌ها"},
+      {"provider": "pixabay", "id": "30176", "url": "https://pixabay.com/get/g5c53e7e91cbfb767c4dfa1052747185869578b3f0cc53201f0221b0ca0fd114464bb5339aa28297e93fe05e2760b5c6b_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/earth-globe-continents-formation-30176/", "checked": "simple drawing of green continents on a blue globe with red arrows showing them drifting apart", "caption": "جابه‌جا می‌شن"}
+     ]}
+    },
+    {
+     "text": "فقط اون‌قدر آرومه که هیچ‌وقت حسش نمی‌کنی.",
+     "say": "فَقَط اون‌قَدر آرومه که هیچ‌وَقت حِسِّش نِمی‌کُنی.",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "3834058", "url": "https://pixabay.com/get/g1de4beb3aba8d758cf30b0c9010b0538c97419f8efe8f61fe837adb14f17a97ca1fa024d8801012b9c324a4f57541520b5d4a5a47ca405a9214b19d92ecb37ef_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/ruler-draw-writing-accessories-3834058/", "checked": "a plain wooden ruler with small centimetre marks (tiny distances)"}
+     ]}
+    },
+    {
+     "text": "بزن بریم سراغ جایی که می‌شه این حرکتو با چشم دید!",
+     "say": "بِزَن بِریم سُراغِ جایی که می‌شه این حَرِکَتو با چَشم دید!",
+     "visual": {"type": "title", "text": "قاره‌ها راه می‌رن!", "highlight": "راه می‌رن"},
+     "sfx": "reveal"
+    }
+   ]
+  },
+  {
+   "title": "دره‌ای بین دو قاره",
+   "layer": "story",
+   "beats": [
+    {
+     "text": "کوروش، میا و ایمان رسیدن به ایسلند؛ یه جزیره‌ی سرد پر از یخ و آتشفشان، وسط اقیانوس اطلس شمالی.",
+     "say": "کوروش، میا و ایمان رِسیدَن به ایسلَند؛ یه جَزیره‌یِ سَردِ پُر اَز یَخ و آتَشفِشان، وَسَطِ اُقیانوسِ اَطلَسِ شُمالی.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "3880104", "url": "https://pixabay.com/get/g987b1cd80949994377386f57374138870de0ba54b53f1511d85791bc5e9d00bb0ee84a6d5791628fd5a9a40dd70fd7d0a619f4a7a87f6c0c85efbe0723f2a530_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/iceland-hellissandur-sunrise-dawn-3880104/", "checked": "snowy mountains in Iceland under a pink and purple dawn sky", "caption": "یخ"},
+      {"provider": "pixabay", "id": "7396466", "url": "https://pixabay.com/get/gba3d0666acfc4a2747568bc08a273f7b416d13cc4b2a7c9ea7b8b989b323ee4ce19c70a74b65d14023245de83030a00dfa5d822973ba6f6f20775978e3f96ff7_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/volcano-lava-iceland-nature-7396466/", "checked": "a small volcanic cone in Iceland spraying orange lava at night, nobody near", "caption": "آتشفشان"}
+     ]},
+     "sfx": "whoosh"
+    },
+    {
+     "text": "رفتن به یه پارک ملی به اسم تینگ‌ولیر و رسیدن به یه دره‌ی دراز با دیوارای سنگی بلند.",
+     "say": "رَفتَن به یه پارکِ مِلّی به اِسمِ تینگ‌وِلیر و رِسیدَن به یه دَرّه‌یِ دِراز با دیوارایِ سَنگیِ بُلَند.",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "270401", "url": "https://pixabay.com/get/gb16c181efa2bc90f3da2152355ff5c8f9e6d6fdf202a6c9f7222023a3bf48704d12f9bb0322490df56e0f2d74027b1e6f966d3d5fe84724e06bcda13aa315b53_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/iceland-pingvellir-landscape-nature-270401/", "checked": "the rocky rift at Thingvellir: a long crack in mossy lava rock with water at the bottom and a mountain behind"}
+     ]}
+    },
+    {
+     "text": "راهنمای پارک گفت: «این دیواره مال صفحه‌ی آمریکای شمالیه، اون طرف هم صفحه‌ی اوراسیاست؛ یعنی اروپا و آسیا!»",
+     "say": "راهنَمایِ پارک گُفت: «این دیواره مالِ صَفحه‌یِ آمریکایِ شُمالیه، اون طَرَف هَم صَفحه‌یِ اوراسیاست؛ یَعنی اُروپا و آسیا!»",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "270400", "url": "https://pixabay.com/get/gdea79f562360b72b78b0871b2d55e1c2e0ba68b46135de40e596c90ce7241f1e72c9f95fa823fd81abf57b5e8c447d79d8f2dc8d21242b81faa8027f62205be7_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/iceland-pingvellir-landscape-nature-270400/", "checked": "a rock wall of the Thingvellir rift with a still pond reflecting the sky", "caption": "آمریکای شمالی"},
+      {"provider": "pixabay", "id": "1350906", "url": "https://pixabay.com/get/gb3ca26d28e1480ff1f041f42d0e8449e1819831771ab17665a2683bb427d9c59f84bb1aadf828bdd020596fe05b75a408a3fbc8c6781164cdc5352362c3926d1_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/%C3%BEingvellir-continental-drifting-1350906/", "checked": "a narrow canyon at Thingvellir: two high rock walls with a stream between them", "caption": "اوراسیا"}
+     ]}
+    },
+    {
+     "text": "ایمان با چشمای گرد گفت: «یعنی من الان وسط دو تا تیکه‌ی بزرگ زمین وایسادم؟»",
+     "say": "ایمان با چَشمایِ گِرد گُفت: «یَعنی مَن اَلان وَسَطِ دو تا تیکه‌یِ بُزُرگِ زَمین وایسادَم؟»",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "1350906", "url": "https://pixabay.com/get/gb3ca26d28e1480ff1f041f42d0e8449e1819831771ab17665a2683bb427d9c59f84bb1aadf828bdd020596fe05b75a408a3fbc8c6781164cdc5352362c3926d1_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/%C3%BEingvellir-continental-drifting-1350906/", "checked": "looking down a narrow rift between two rock walls at Thingvellir"}
+     ]},
+     "rehook": true
+    },
+    {
+     "text": "راهنما خندید: «تقریبا! این دو تا صفحه سالی حدود دو سانتی‌متر از هم فاصله می‌گیرن.»",
+     "say": "راهنَما خَندید: «تَقریباً! این دو تا صَفحه سالی حُدودِ دو سانتی‌مِتر اَز هَم فاصِله می‌گیرَن.»",
+     "visual": {"type": "stat", "value": "۲ سانتی‌متر", "label": "در سال؛ فاصله گرفتن دو صفحه در ایسلند"},
+     "sfx": "pop"
+    },
+    {
+     "text": "میا خط‌کششو درآورد: «دو سانت؟ این که تقریبا قد رشد ناخنای ما تو یه ساله!»",
+     "say": "میا خَط‌کِشِشو دَرآوَرد: «دو سانت؟ این که تَقریباً قَدِّ رُشدِ ناخُنایِ ما تو یه ساله!»",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "3834058", "url": "https://pixabay.com/get/g1de4beb3aba8d758cf30b0c9010b0538c97419f8efe8f61fe837adb14f17a97ca1fa024d8801012b9c324a4f57541520b5d4a5a47ca405a9214b19d92ecb37ef_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/ruler-draw-writing-accessories-3834058/", "checked": "a plain wooden 30 cm ruler on a grey background", "caption": "دو سانت"},
+      {"provider": "pixabay", "id": "2391", "url": "https://pixabay.com/get/g9c1a8a74c3705d89743569a30d2f08d1d169625b4a8f77870d7932d0e1bdf73694cf5c46bb5278cf2b1878466f6f0fbd_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/apple-diet-female-food-fresh-2391/", "checked": "an adult hand with natural fingernails holding a red apple, no face", "caption": "ناخن"}
+     ]}
+    },
+    {
+     "text": "یه کم اونورتر، یه شکاف پر از آب هست به اسم سیلفرا. غواصا توش، بین دو تا صفحه شنا می‌کنن!",
+     "say": "یه کَم اونوَرتَر، یه شِکافِ پُر اَز آب هَست به اِسمِ سیلفْرا. غَوّاصا توش، بِینِ دو تا صَفحه شِنا می‌کُنَن!",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "3237942", "url": "https://pixabay.com/get/g722a0f6e58bb65c17bcd2051c9e5a0fdf74199a784a1e26cecd688e9700bd62f534c18c1c616c8cb8b83b721653af801147ec45a354045e1300afb50276e04c0_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/underwater-a-journey-of-discovery-3237942/", "checked": "an adult diver in a drysuit floating in very clear blue water above mossy lava rocks in Silfra, bubbles rising", "caption": "سیلفرا"},
+      {"provider": "pixabay", "id": "3237943", "url": "https://pixabay.com/get/g561c8895e5a6a67f7e487074c447739721aa3d9506abb030138019537dfeff8d89c1e8e632faca1cc298cafe0d7e434cc48a61828e2e3629639646ba48c9ef37_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/underwater-a-journey-of-discovery-3237943/", "checked": "an adult diver swimming between two underwater rock walls in clear blue water (Silfra fissure)", "caption": "بین دو صفحه!"}
+     ]},
+     "sfx": "pop"
+    },
+    {
+     "text": "آبش از یخچالای طبیعی میاد و از لای سنگای آتشفشانی رد می‌شه؛ واسه همین این‌قدر زلاله.",
+     "say": "آبِش اَز یَخچالایِ طَبیعی میاد و اَز لایِ سَنگایِ آتَشفِشانی رَد می‌شه؛ واسه هَمین این‌قَدر زُلاله.",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "3237928", "url": "https://pixabay.com/get/g18975e84a3c01713e8c8b4a60a52442915cc5fc67532d72e9571a014864a06fcf308244d120b0cb13ca23da18a2acedd8a1cd7682e25729564c13c32d7160f3b_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/underwater-a-journey-of-discovery-3237928/", "checked": "a diver between big boulders in crystal-clear water, light and bubbles from above"}
+     ]}
+    },
+    {
+     "text": "کوروش پرسید: «آخه چی این غولای سنگیو تکون می‌ده؟» برای جواب، باید یه نگاه به داخل زمین بندازیم.",
+     "say": "کوروش پُرسید: «آخه چی این غولایِ سَنگیو تِکون می‌ده؟» بَرایِ جَواب، باید یه نِگاه به داخِلِ زَمین بِندازیم.",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "5660940", "url": "https://pixabay.com/get/g4c5c9299ddc80a66131b5a2f457812760c414093e5e6b1d4044d73f2a608c33c5b10a23b694c1be54fb968c7d54c0ce88f5c03e6991bd4341578e92789715079_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/illustrations/earth-globe-layer-soil-rocks-5660940/", "checked": "cut-away drawing of the Earth showing its layers: thin crust, orange-red mantle, yellow core"}
+     ]},
+     "rehook": true
+    }
+   ]
+  },
+  {
+   "title": "پوسته‌ی ترک‌خورده",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "زمینو مثل یه تخم‌مرغ آب‌پز تصور کن که پوستش ترک خورده.",
+     "say": "زَمینو مِثلِ یه تُخم‌مُرغِ آب‌پَز تَصَوُّر کُن که پوستِش تَرَک خورده.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "1108880", "url": "https://pixabay.com/get/gd4ecbbabcabb54c96742cf0f83a0a9fc393351f09e52f3d1eee7bb1f669dca19b7398de11d4ce4675a478416b5612f0233ca8d86ac50f9446c1413bab807d0db_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/egg-eggs-dinosaur-dragon-nest-1108880/", "checked": "four eggs on black whose brown shells are covered in a network of cracks", "caption": "پوسته‌ی ترک‌خورده"},
+      {"provider": "pixabay", "id": "8549451", "url": "https://pixabay.com/get/g62dc387dba8776f18e5008490dfacb7ae6cca59fc74d59810e6c6173e9d2d7a3e0ff93d43bc62b52eceae9d41ef522436872259b04696b9e3bf63e4ca86bd1dd_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/illustrations/earth-globe-cartoon-planet-world-8549451/", "checked": "cartoon Earth with continents", "caption": "زمین"}
+     ]}
+    },
+    {
+     "text": "پوسته‌ی سنگی زمین هم یه تیکه نیست؛ از چند تا تیکه‌ی خیلی بزرگ درست شده. بهشون می‌گن صفحه‌های زمین‌ساختی.",
+     "say": "پوسته‌یِ سَنگیِ زَمین هَم یه تیکه نیست؛ اَز چَند تا تیکه‌یِ خِیلی بُزُرگ دُرُست شُده. بِهِشون می‌گَن صَفحه‌هایِ زَمین‌ساختی.",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "2401458", "url": "https://pixabay.com/get/gb68cd7c478766fb5a6d0daef9e5cbddc520cf8b9c6bfa68aad5d142e9e4fa47acfa922c048bb240de1e3edaab1cbc86c0d9b533efb2bb039702a770671e9c4ee_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/illustrations/map-of-the-world-background-paper-2401458/", "checked": "world map in blue on crumpled paper, creases running across the continents"}
+     ]}
+    },
+    {
+     "text": "این صفحه‌ها روی یه لایه‌ی داغ‌تر و نرم‌تر قرار دارن و خیلی آروم روی اون جابه‌جا می‌شن.",
+     "say": "این صَفحه‌ها رویِ یه لایه‌یِ داغ‌تَر و نَرم‌تَر قَرار دارَن و خِیلی آروم رویِ اون جابه‌جا می‌شَن.",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "4229438", "url": "https://pixabay.com/get/gc9ba11264433a5b6ffc8974eaf8b75606e71bdfe507bae8023a90ee5ccfd52ca8677b34c78184e017b72dd0dbcfa858c0be48da6102e3f0a4f674c983c3e6c6f_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/illustrations/earth-quake-plates-geology-lava-4229438/", "checked": "cartoon cross-section: two green-topped blocks of crust pulling apart over a red hot layer, yellow magma rising in the gap, arrows showing the flow"}
+     ]}
+    },
+    {
+     "text": "بعضی جاها مثل ایسلند از هم فاصله می‌گیرن، بعضی جاها به هم می‌خورن، بعضی جاها هم از کنار هم رد می‌شن.",
+     "say": "بَعضی جاها مِثلِ ایسلَند اَز هَم فاصِله می‌گیرَن، بَعضی جاها به هَم می‌خورَن، بَعضی جاها هَم اَز کِنارِ هَم رَد می‌شَن.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "270401", "url": "https://pixabay.com/get/gb16c181efa2bc90f3da2152355ff5c8f9e6d6fdf202a6c9f7222023a3bf48704d12f9bb0322490df56e0f2d74027b1e6f966d3d5fe84724e06bcda13aa315b53_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/iceland-pingvellir-landscape-nature-270401/", "checked": "the opening rift at Thingvellir", "caption": "فاصله می‌گیرن"},
+      {"provider": "pixabay", "id": "413", "url": "https://pixabay.com/get/g70b1936eaa0a1f55ad493fd7c833f05e1a1fffd4901d85ef160068454b245a32a790a94288bf4e7552c4f9ab187515c0_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/mount-everest-himalaya-nepal-413/", "checked": "the dark pyramid of Mount Everest behind snowy Himalayan ridges under a deep blue sky", "caption": "به هم می‌خورن"},
+      {"provider": "pixabay", "id": "5149873", "url": "https://pixabay.com/get/g93d508861e586415fb14bc5cd402a65fb44d33ffe16fb752763245363a380a201a6fc97429445362134d5d9b3e930aa1a8e4714e6acba118c87ed0599256b92d_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/earth-globe-planet-5149873/", "checked": "a small desk globe on a red stand showing the Atlantic, Africa and South America", "caption": "کنار هم رد می‌شن"}
+     ]}
+    },
+    {
+     "text": "ولی صبر کن… اولین کسی که گفت قاره‌ها حرکت می‌کنن، خیلیا حرفشو قبول نکردن!",
+     "say": "وَلی صَبر کُن… اَوَّلین کَسی که گُفت قارّه‌ها حَرِکَت می‌کُنَن، خِیلیا حَرفِشو قَبول نَکَردَن!",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "7109829", "url": "https://pixabay.com/get/gf62b69cdb080cd5f0dbea1a7aa3537ea955f08821a6c06f2f89751294607339cc189b019f6406bfebe5037494dc2d8570239ba865bd5d23cbbd51a71cf0aea29_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/map-old-world-vintage-map-vintage-7109829/", "checked": "an old sepia world map with two round hemispheres and decorative diagrams"}
+     ]},
+     "rehook": true
+    }
+   ]
+  },
+  {
+   "title": "پازل وگنر",
+   "layer": "story",
+   "beats": [
+    {
+     "text": "سال هزار و نهصد و دوازده، یه دانشمند آلمانی به اسم آلفرد وگنر حرفای عجیبی درباره‌ی نقشه‌ی دنیا زد.",
+     "say": "سالِ هِزار و نُهصَد و دَوازده، یه دانِشمَندِ آلمانی به اِسمِ آلفِرِد وِگنِر حَرفایِ عَجیبی دَرباره‌یِ نَقشه‌یِ دُنیا زَد.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "7109829", "url": "https://pixabay.com/get/gf62b69cdb080cd5f0dbea1a7aa3537ea955f08821a6c06f2f89751294607339cc189b019f6406bfebe5037494dc2d8570239ba865bd5d23cbbd51a71cf0aea29_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/map-old-world-vintage-map-vintage-7109829/", "checked": "old sepia world map", "caption": "نقشه‌ی قدیمی"},
+      {"provider": "pixabay", "id": "5998544", "url": "https://pixabay.com/get/g56ff6349755c5d13b669bf3cad7f9a45792cfbdbc76d19d50f65fee9fa2dc2dd0466f5adfe633082a25ac79cc21a728297e75ec5ece1c1b955e2ef60c96b0dd8_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/globe-earth-geography-research-5998544/", "checked": "a globe showing the Atlantic with Africa and South America", "caption": "۱۹۱۲"}
+     ]}
+    },
+    {
+     "text": "اول یه چیز عجیب دیده بود: لبه‌ی آمریکای جنوبی و آفریقا مثل دو تیکه پازل تو هم جا می‌شن!",
+     "say": "اَوَّل یه چیزِ عَجیب دیده بود: لَبه‌یِ آمریکایِ جُنوبی و آفریقا مِثلِ دو تیکه پازِل تو هَم جا می‌شَن!",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "5149873", "url": "https://pixabay.com/get/g93d508861e586415fb14bc5cd402a65fb44d33ffe16fb752763245363a380a201a6fc97429445362134d5d9b3e930aa1a8e4714e6acba118c87ed0599256b92d_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/earth-globe-planet-5149873/", "checked": "small globe with South America and Africa facing each other across the Atlantic", "caption": "آمریکای جنوبی و آفریقا"},
+      {"provider": "pixabay", "id": "20333", "url": "https://pixabay.com/get/ge87849a65b1ab7b164945cfc0bba0a84d7a9832f80648c712a9b2524dc5d437cc7ac14fccbd146dfadd8dde2749079a4_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/hands-puzzle-pieces-connect-20333/", "checked": "black-and-white photo of two adult hands bringing two white puzzle pieces together", "caption": "پازل!"}
+     ]},
+     "sfx": "pop"
+    },
+    {
+     "text": "تازه فسیل یه خزنده‌ی کوچیک به اسم مزوسور، هم تو آمریکای جنوبی پیدا شده بود، هم تو آفریقا.",
+     "say": "تازه فُسیلِ یه خَزَنده‌یِ کوچیک به اِسمِ مِزوسور، هَم تو آمریکایِ جُنوبی پِیدا شُده بود، هَم تو آفریقا.",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "255547", "url": "https://pixabay.com/get/gee11914f4b3b76e245853448b2c0933ed4ba8f3b90bba20472be67e7014bffd3ee85ec88c2dd6db3ca1c5546a29d33e669084f879ed3c57d91934f7d145efffc_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/fossils-bones-lizard-fossil-255547/", "checked": "fossil skeleton of a small lizard-like reptile in a light stone slab (a generic reptile fossil, not Mesosaurus itself)"}
+     ]}
+    },
+    {
+     "text": "این جونور نمی‌تونست از یه اقیانوس به اون بزرگی رد بشه. پس چطوری به هر دو جا رسیده بود؟",
+     "say": "این جونِوَر نِمی‌تونِست اَز یه اُقیانوس به اون بُزُرگی رَد بِشه. پَس چِطوری به هَر دو جا رِسیده بود؟",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "255547", "url": "https://pixabay.com/get/gee11914f4b3b76e245853448b2c0933ed4ba8f3b90bba20472be67e7014bffd3ee85ec88c2dd6db3ca1c5546a29d33e669084f879ed3c57d91934f7d145efffc_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/fossils-bones-lizard-fossil-255547/", "checked": "small reptile fossil in stone", "caption": "خزنده‌ی کوچیک"},
+      {"provider": "pixabay", "id": "3255634", "url": "https://pixabay.com/get/ge685a202bc85bd62d88c46c1df92ade9b72cbf11dad9934e28317b4e88fbb64fe78941d879ffcdbd7494b88cd0ef8fc75b898f6c27fff04211b4f6e325e2eb16_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/sea-ocean-underwater-sunbeams-3255634/", "checked": "deep blue open ocean seen from underwater with sunbeams coming down from the surface", "caption": "اقیانوس بزرگ"}
+     ]},
+     "rehook": true
+    },
+    {
+     "text": "وگنر گفت: «چون یه زمانی همه‌ی قاره‌ها به هم چسبیده بودن!» اون خشکی بزرگ بعدها اسمش شد پانگه‌آ، یعنی «همه‌ی خشکی‌ها».",
+     "say": "وِگنِر گُفت: «چون یه زَمانی هَمه‌یِ قارّه‌ها به هَم چَسبیده بودَن!» اون خُشکیِ بُزُرگ بَعدها اِسمِش شُد پانگِه‌آ، یَعنی «هَمه‌یِ خُشکی‌ها».",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "2743674", "url": "https://pixabay.com/get/g9c4fd61665b2e1b1dbff7676c250056a1dc9d1b6667fb20f7144cbe3430b51dc1b466d600ad5a8708d3765def0adae90175d4b7d80faabd8de0fd2e58a60b186_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/earth-planet-supercontinent-2743674/", "checked": "a globe with one single joined landmass (supercontinent)"}
+     ]}
+    },
+    {
+     "text": "حدود دویست میلیون سال پیش، پانگه‌آ کم‌کم تیکه‌تیکه شد و قاره‌ها از هم جدا شدن.",
+     "say": "حُدودِ دویست میلیون سال پیش، پانگِه‌آ کَم‌کَم تیکه‌تیکه شُد و قارّه‌ها اَز هَم جُدا شُدَن.",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "30176", "url": "https://pixabay.com/get/g5c53e7e91cbfb767c4dfa1052747185869578b3f0cc53201f0221b0ca0fd114464bb5339aa28297e93fe05e2760b5c6b_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/earth-globe-continents-formation-30176/", "checked": "drawing of continents breaking apart on a globe with red arrows"}
+     ]}
+    },
+    {
+     "text": "ولی خیلی از دانشمندا قبول نکردن. می‌پرسیدن: «آخه کدوم نیرو می‌تونه یه قاره رو هل بده؟»",
+     "say": "وَلی خِیلی اَز دانِشمَندا قَبول نَکَردَن. می‌پُرسیدَن: «آخه کُدوم نیرو می‌تونه یه قارّه رو هُل بِده؟»",
+     "visual": {"type": "keyword", "text": "کدوم نیرو؟", "highlight": "نیرو"},
+     "sfx": "tick"
+    },
+    {
+     "text": "وگنر جواب درست و حسابی نداشت. حدس بزن جوابش آخرش کجا پیدا شد؟ ته اقیانوس!",
+     "say": "وِگنِر جَوابِ دُرُست و حِسابی نَداشت. حَدس بِزَن جَوابِش آخَرِش کُجا پِیدا شُد؟ تَهِ اُقیانوس!",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "3255634", "url": "https://pixabay.com/get/ge685a202bc85bd62d88c46c1df92ade9b72cbf11dad9934e28317b4e88fbb64fe78941d879ffcdbd7494b88cd0ef8fc75b898f6c27fff04211b4f6e325e2eb16_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/sea-ocean-underwater-sunbeams-3255634/", "checked": "looking down into the deep blue ocean with sunbeams fading into the dark"}
+     ]},
+     "rehook": true
+    }
+   ]
+  },
+  {
+   "title": "راز ته اقیانوس و کارخونه‌ی کوه",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "دهه‌ی پنجاه و شصت میلادی، دانشمندا کف اقیانوس اطلسو با دقت نقشه‌برداری کردن.",
+     "say": "دَهه‌یِ پَنجاه و شَصتِ میلادی، دانِشمَندا کَفِ اُقیانوسِ اَطلَسو با دِقَّت نَقشه‌بَرداری کَردَن.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "5998544", "url": "https://pixabay.com/get/g56ff6349755c5d13b669bf3cad7f9a45792cfbdbc76d19d50f65fee9fa2dc2dd0466f5adfe633082a25ac79cc21a728297e75ec5ece1c1b955e2ef60c96b0dd8_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/globe-earth-geography-research-5998544/", "checked": "globe centred on the Atlantic Ocean", "caption": "اقیانوس اطلس"},
+      {"provider": "pixabay", "id": "2401458", "url": "https://pixabay.com/get/gb68cd7c478766fb5a6d0daef9e5cbddc520cf8b9c6bfa68aad5d142e9e4fa47acfa922c048bb240de1e3edaab1cbc86c0d9b533efb2bb039702a770671e9c4ee_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/illustrations/map-of-the-world-background-paper-2401458/", "checked": "world map on paper", "caption": "نقشه‌برداری"}
+     ]}
+    },
+    {
+     "text": "دیدن وسطش یه رشته‌کوه خیلی دراز هست؛ اونجا سنگ داغ از پایین بالا میاد و کف دریا از هم باز می‌شه.",
+     "say": "دیدَن وَسَطِش یه رِشته‌کوهِ خِیلی دِراز هَست؛ اونجا سَنگِ داغ اَز پایین بالا میاد و کَفِ دَریا اَز هَم باز می‌شه.",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "4229438", "url": "https://pixabay.com/get/gc9ba11264433a5b6ffc8974eaf8b75606e71bdfe507bae8023a90ee5ccfd52ca8677b34c78184e017b72dd0dbcfa858c0be48da6102e3f0a4f674c983c3e6c6f_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/illustrations/earth-quake-plates-geology-lava-4229438/", "checked": "cartoon of two crust blocks moving apart with hot yellow rock rising up into the gap"}
+     ]}
+    },
+    {
+     "text": "و ایسلند؟ درست روی همین رشته‌کوه نشسته! واسه همین این‌قدر آتشفشان داره.",
+     "say": "و ایسلَند؟ دُرُست رویِ هَمین رِشته‌کوه نِشَسته! واسه هَمین این‌قَدر آتَشفِشان داره.",
+     "visual": {"type": "stock", "clip": {"provider": "pixabay", "id": "152085", "url": "https://cdn.pixabay.com/video/2023/02/25/152085-802335503_small.mp4", "checked": "aerial view of a volcanic landscape with glowing orange lava flows across dark rock and a smoking vent, no people"}},
+     "sfx": "whoosh"
+    },
+    {
+     "text": "اینجوری بود که ایده‌ی وگنر، با یه کم تغییر، درست از آب دراومد.",
+     "say": "اینجوری بود که ایده‌یِ وِگنِر، با یه کَم تَغییر، دُرُست اَز آب دَراومَد.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "654956", "url": "https://pixabay.com/get/gfe17d56f14b34f8dc7226cd4cd886d6853c129fdb4a4a3641324d237f1e550d303d4867132598667053685905f16955fe5146606916c92bedfc122163ae0cc47_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/puzzle-last-particle-piece-654956/", "checked": "the last white puzzle piece lying next to its matching hole", "caption": "تیکه‌ی آخر پازل"},
+      {"provider": "pixabay", "id": "30176", "url": "https://pixabay.com/get/g5c53e7e91cbfb767c4dfa1052747185869578b3f0cc53201f0221b0ca0fd114464bb5339aa28297e93fe05e2760b5c6b_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/earth-globe-continents-formation-30176/", "checked": "drifting continents with red arrows", "caption": "قاره‌ها حرکت می‌کنن"}
+     ]}
+    },
+    {
+     "text": "حالا وقتی دو تا صفحه به هم می‌خورن چی می‌شه؟ آماده‌ای؟ کوه ساخته می‌شه!",
+     "say": "حالا وَقتی دو تا صَفحه به هَم می‌خورَن چی می‌شه؟ آماده‌ای؟ کوه ساخته می‌شه!",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "3297561", "url": "https://pixabay.com/get/g4f29f24368459c41c105283869653079b8676dae331db19761ad8af21067817a23012c89411b8c01a4a3280f874887fa39497e10907cffa9357b1c00c5517d37_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/snow-mountain-winter-mountain-peak-3297561/", "checked": "a huge snow-covered Himalayan peak with rocky ridges under a bright blue sky", "caption": "کوه!"},
+      {"provider": "pixabay", "id": "10239259", "url": "https://pixabay.com/get/g0a46398df3c417c647d84432de7e1b09097c5f79e1c7c7197b1e9ed9e02fcd87e9583fc2633a5d1c7ed148f1b794a31050c4b72735705ae57cc0b650965b34f2_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/mountain-summit-landscape-nature-10239259/", "checked": "a snowy rocky summit of Mount Alvand near Hamedan, Iran, with clouds and plains below", "caption": "یه کوه دیگه!"}
+     ]},
+     "rehook": true
+    },
+    {
+     "text": "بیشتر از پنجاه میلیون سال پیش، هند به آسیا خورد و رشته‌کوه هیمالیا کم‌کم بالا اومد.",
+     "say": "بیشتَر اَز پَنجاه میلیون سال پیش، هِند به آسیا خورد و رِشته‌کوهِ هیمالیا کَم‌کَم بالا اومَد.",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "3297561", "url": "https://pixabay.com/get/g4f29f24368459c41c105283869653079b8676dae331db19761ad8af21067817a23012c89411b8c01a4a3280f874887fa39497e10907cffa9357b1c00c5517d37_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/snow-mountain-winter-mountain-peak-3297561/", "checked": "snow-covered Himalayan peaks and ridges"}
+     ]}
+    },
+    {
+     "text": "اورست، بلندترین کوه دنیا، هنوزم سالی حدود یکی دو میلی‌متر بلندتر می‌شه!",
+     "say": "اِوِرِست، بُلَندتَرین کوهِ دُنیا، هَنوزَم سالی حُدودِ یِکی دو میلی‌مِتر بُلَندتَر می‌شه!",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "413", "url": "https://pixabay.com/get/g70b1936eaa0a1f55ad493fd7c833f05e1a1fffd4901d85ef160068454b245a32a790a94288bf4e7552c4f9ab187515c0_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/mount-everest-himalaya-nepal-413/", "checked": "the dark summit pyramid of Mount Everest above snowy ridges"}
+     ]},
+     "sfx": "reveal"
+    },
+    {
+     "text": "یه خبر جالب‌تر: تو ایران خودمون هم همین اتفاق داره می‌افته!",
+     "say": "یه خَبَرِ جالِب‌تَر: تو ایرانِ خودِمون هَم هَمین اِتِّفاق داره می‌اُفته!",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "7255373", "url": "https://pixabay.com/get/g844920d583709cd36d351a3bb5a87de84532d4833aa2bbf2e3f939c8427a9190c40b1f791478173c01eb000b11f7c1fb65924921a02b9a60a5f3b9e014e21beb_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/zagros-mountains-mountain-range-iran-7255373/", "checked": "a green valley below tall layered rock cliffs in the Zagros Mountains, Iran", "caption": "زاگرس"},
+      {"provider": "pixabay", "id": "10239259", "url": "https://pixabay.com/get/g0a46398df3c417c647d84432de7e1b09097c5f79e1c7c7197b1e9ed9e02fcd87e9583fc2633a5d1c7ed148f1b794a31050c4b72735705ae57cc0b650965b34f2_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/mountain-summit-landscape-nature-10239259/", "checked": "snowy summit of Mount Alvand, Hamedan", "caption": "ایران"}
+     ]},
+     "rehook": true
+    },
+    {
+     "text": "صفحه‌ی عربی سالی حدود دو تا سه سانتی‌متر به سمت شمال، به صفحه‌ی اوراسیا فشار میاره.",
+     "say": "صَفحه‌یِ عَرَبی سالی حُدودِ دو تا سه سانتی‌مِتر به سَمتِ شُمال، به صَفحه‌یِ اوراسیا فِشار میاره.",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "2401458", "url": "https://pixabay.com/get/gb68cd7c478766fb5a6d0daef9e5cbddc520cf8b9c6bfa68aad5d142e9e4fa47acfa922c048bb240de1e3edaab1cbc86c0d9b533efb2bb039702a770671e9c4ee_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/illustrations/map-of-the-world-background-paper-2401458/", "checked": "world map showing Arabia, Iran and Eurasia"}
+     ]}
+    },
+    {
+     "text": "رشته‌کوه زاگرس حاصل همین فشاره؛ یعنی زاگرس هنوزم داره آروم آروم ساخته می‌شه!",
+     "say": "رِشته‌کوهِ زاگرُس حاصِلِ هَمین فِشاره؛ یَعنی زاگرُس هَنوزَم داره آروم آروم ساخته می‌شه!",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "7255373", "url": "https://pixabay.com/get/g844920d583709cd36d351a3bb5a87de84532d4833aa2bbf2e3f939c8427a9190c40b1f791478173c01eb000b11f7c1fb65924921a02b9a60a5f3b9e014e21beb_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/zagros-mountains-mountain-range-iran-7255373/", "checked": "layered, folded rock cliffs of the Zagros above a green valley"}
+     ]}
+    },
+    {
+     "text": "پس دفعه‌ی بعد که یه کوه بلند دیدی، یادت باشه: شاید هنوز داره قد می‌کشه!",
+     "say": "پَس دَفعه‌یِ بَعد که یه کوهِ بُلَند دیدی، یادِت باشه: شاید هَنوز داره قَد می‌کِشه!",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "10239259", "url": "https://pixabay.com/get/g0a46398df3c417c647d84432de7e1b09097c5f79e1c7c7197b1e9ed9e02fcd87e9583fc2633a5d1c7ed148f1b794a31050c4b72735705ae57cc0b650965b34f2_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/mountain-summit-landscape-nature-10239259/", "checked": "snowy mountain summit in Iran", "caption": "داره قد می‌کشه"},
+      {"provider": "pixabay", "id": "413", "url": "https://pixabay.com/get/g70b1936eaa0a1f55ad493fd7c833f05e1a1fffd4901d85ef160068454b245a32a790a94288bf4e7552c4f9ab187515c0_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/mount-everest-himalaya-nepal-413/", "checked": "Mount Everest summit", "caption": "اورست"}
+     ]}
+    }
+   ]
+  },
+  {
+   "title": "معمای صد سال",
+   "layer": "game",
+   "beats": [
+    {
+     "text": "حالا یه معما: اگه یه صفحه سالی دو سانتی‌متر حرکت کنه، تو صد سال چقدر جابه‌جا می‌شه؟ فکر کن…",
+     "say": "حالا یه مُعَمّا: اَگه یه صَفحه سالی دو سانتی‌مِتر حَرِکَت کُنه، تو صَد سال چِقَدر جابه‌جا می‌شه؟ فِکر کُن…",
+     "visual": {"type": "keyword", "text": "صد سال؟", "highlight": "صد"},
+     "rehook": true,
+     "sfx": "tick"
+    },
+    {
+     "text": "جواب: دو متر! یعنی یه کم بیشتر از قد یه آدم بزرگ، فقط تو یه قرن.",
+     "say": "جَواب: دو مِتر! یَعنی یه کَم بیشتَر اَز قَدِّ یه آدَمِ بُزُرگ، فَقَط تو یه قَرن.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "3834058", "url": "https://pixabay.com/get/g1de4beb3aba8d758cf30b0c9010b0538c97419f8efe8f61fe837adb14f17a97ca1fa024d8801012b9c324a4f57541520b5d4a5a47ca405a9214b19d92ecb37ef_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/ruler-draw-writing-accessories-3834058/", "checked": "wooden ruler", "caption": "۲ متر"},
+      {"provider": "pixabay", "id": "270400", "url": "https://pixabay.com/get/gdea79f562360b72b78b0871b2d55e1c2e0ba68b46135de40e596c90ce7241f1e72c9f95fa823fd81abf57b5e8c447d79d8f2dc8d21242b81faa8027f62205be7_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/iceland-pingvellir-landscape-nature-270400/", "checked": "the Thingvellir rift with a pond", "caption": "تو صد سال"}
+     ]},
+     "sfx": "reveal"
+    }
+   ]
+  },
+  {
+   "title": "نقشه‌ی آینده",
+   "layer": "fact",
+   "beats": [
+    {
+     "text": "و حالا قولی که اول ویدیو دادم: نقشه‌ی دنیا تو آینده!",
+     "say": "و حالا قَولی که اَوَّلِ ویدیو دادَم: نَقشه‌یِ دُنیا تو آیَنده!",
+     "visual": {"type": "stock", "clip": {"provider": "pixabay", "id": "4788", "url": "https://cdn.pixabay.com/video/2016/08/24/4788-180289892_large.mp4", "checked": "the Earth turning slowly in black space"}},
+     "rehook": true,
+     "sfx": "whoosh"
+    },
+    {
+     "text": "بعضی دانشمندا با کامپیوتر حساب کردن که حدود دویست و پنجاه میلیون سال دیگه، قاره‌ها دوباره به هم می‌چسبن.",
+     "say": "بَعضی دانِشمَندا با کامپیوتِر حِساب کَردَن که حُدودِ دویست و پَنجاه میلیون سالِ دیگه، قارّه‌ها دوباره به هَم می‌چَسبَن.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "30176", "url": "https://pixabay.com/get/g5c53e7e91cbfb767c4dfa1052747185869578b3f0cc53201f0221b0ca0fd114464bb5339aa28297e93fe05e2760b5c6b_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/earth-globe-continents-formation-30176/", "checked": "continents on a globe with red arrows showing movement", "caption": "حرکت"},
+      {"provider": "pixabay", "id": "8549451", "url": "https://pixabay.com/get/g62dc387dba8776f18e5008490dfacb7ae6cca59fc74d59810e6c6173e9d2d7a3e0ff93d43bc62b52eceae9d41ef522436872259b04696b9e3bf63e4ca86bd1dd_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/illustrations/earth-globe-cartoon-planet-world-8549451/", "checked": "cartoon Earth today", "caption": "امروز"}
+     ]}
+    },
+    {
+     "text": "یه خشکی غول‌پیکر تازه! بعضیا اسمشو گذاشتن پانگه‌آ پروکسیما؛ یعنی «پانگه‌آی بعدی».",
+     "say": "یه خُشکیِ غول‌پِیکَرِ تازه! بَعضیا اِسمِشو گُذاشتَن پانگِه‌آ پُروکسیما؛ یَعنی «پانگِه‌آیِ بَعدی».",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "2743674", "url": "https://pixabay.com/get/g9c4fd61665b2e1b1dbff7676c250056a1dc9d1b6667fb20f7144cbe3430b51dc1b466d600ad5a8708d3765def0adae90175d4b7d80faabd8de0fd2e58a60b186_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/earth-planet-supercontinent-2743674/", "checked": "globe with one single supercontinent"}
+     ]},
+     "sfx": "reveal"
+    },
+    {
+     "text": "البته این فقط یه پیش‌بینیه و مدلای دیگه‌ای هم هست. ولی یه چیز قطعیه: نقشه‌ی دنیا هیچ‌وقت ثابت نمی‌مونه!",
+     "say": "اَلبَتّه این فَقَط یه پیش‌بینیه و مُدِلایِ دیگه‌ای هَم هَست. وَلی یه چیز قَطعیه: نَقشه‌یِ دُنیا هیچ‌وَقت ثابِت نِمی‌مونه!",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "7109829", "url": "https://pixabay.com/get/gf62b69cdb080cd5f0dbea1a7aa3537ea955f08821a6c06f2f89751294607339cc189b019f6406bfebe5037494dc2d8570239ba865bd5d23cbbd51a71cf0aea29_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/map-old-world-vintage-map-vintage-7109829/", "checked": "old world map", "caption": "دیروز"},
+      {"provider": "pixabay", "id": "2401458", "url": "https://pixabay.com/get/gb68cd7c478766fb5a6d0daef9e5cbddc520cf8b9c6bfa68aad5d142e9e4fa47acfa922c048bb240de1e3edaab1cbc86c0d9b533efb2bb039702a770671e9c4ee_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/illustrations/map-of-the-world-background-paper-2401458/", "checked": "modern world map", "caption": "امروز"},
+      {"provider": "pixabay", "id": "2743674", "url": "https://pixabay.com/get/g9c4fd61665b2e1b1dbff7676c250056a1dc9d1b6667fb20f7144cbe3430b51dc1b466d600ad5a8708d3765def0adae90175d4b7d80faabd8de0fd2e58a60b186_1280.png", "license": "Pixabay Content License", "page": "https://pixabay.com/vectors/earth-planet-supercontinent-2743674/", "checked": "a single supercontinent on a globe", "caption": "فردا؟"}
+     ]}
+    }
+   ]
+  },
+  {
+   "title": "سه نکته",
+   "layer": "summary",
+   "beats": [
+    {
+     "text": "پس یادت باشه: یک، پوسته‌ی زمین از چند تا صفحه‌ی بزرگ درست شده. دو، این صفحه‌ها سالی چند سانتی‌متر حرکت می‌کنن؛ تقریبا قد رشد ناخن. سه، جایی که به هم می‌خورن، کوه‌هایی مثل هیمالیا و زاگرس ساخته می‌شن.",
+     "say": "پَس یادِت باشه: یِک، پوسته‌یِ زَمین اَز چَند تا صَفحه‌یِ بُزُرگ دُرُست شُده. دو، این صَفحه‌ها سالی چَند سانتی‌مِتر حَرِکَت می‌کُنَن؛ تَقریباً قَدِّ رُشدِ ناخُن. سه، جایی که به هَم می‌خورَن، کوه‌هایی مِثلِ هیمالیا و زاگرُس ساخته می‌شَن.",
+     "visual": {"type": "list", "text": "سه نکته", "items": ["پوسته‌ی زمین = چند صفحه‌ی بزرگ", "سالی چند سانتی‌متر؛ قد رشد ناخن", "برخورد صفحه‌ها = هیمالیا و زاگرس"]},
+     "sfx": "pop"
+    }
+   ]
+  },
+  {
+   "title": "سفر بعدی",
+   "layer": "cta",
+   "beats": [
+    {
+     "text": "تو کومندی هم کوروش، میا و ایمان هر بار یه راز تازه کشف می‌کنن. اپ کومندی به‌زودی میاد!",
+     "say": "تو کومَندی هَم کوروش، میا و ایمان هَر بار یه رازِ تازه کَشف می‌کُنَن. اَپِ کومَندی بِه‌زودی میاد!",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "270401", "url": "https://pixabay.com/get/gb16c181efa2bc90f3da2152355ff5c8f9e6d6fdf202a6c9f7222023a3bf48704d12f9bb0322490df56e0f2d74027b1e6f966d3d5fe84724e06bcda13aa315b53_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/iceland-pingvellir-landscape-nature-270401/", "checked": "the Thingvellir rift valley"},
+      {"provider": "pixabay", "id": "3237943", "url": "https://pixabay.com/get/g561c8895e5a6a67f7e487074c447739721aa3d9506abb030138019537dfeff8d89c1e8e632faca1cc298cafe0d7e434cc48a61828e2e3629639646ba48c9ef37_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/underwater-a-journey-of-discovery-3237943/", "checked": "a diver between rock walls in Silfra"}
+     ]}
+    },
+    {
+     "text": "حالا تو بگو: اگه بری ایسلند، دوست داری تو شکاف سیلفرا بین دو تا صفحه شنا کنی؟ تو کامنتا بنویس، کانالو سابسکرایب کن و این ویدیو رو به یه دوست هم نشون بده!",
+     "say": "حالا تو بِگو: اَگه بِری ایسلَند، دوست داری تو شِکافِ سیلفْرا بِینِ دو تا صَفحه شِنا کُنی؟ تو کامِنتا بِنِویس، کانالو سابسکرایب کُن و این ویدیو رو به یه دوست هَم نِشون بِده!",
+     "visual": {"type": "image", "images": [
+      {"provider": "pixabay", "id": "3237928", "url": "https://pixabay.com/get/g18975e84a3c01713e8c8b4a60a52442915cc5fc67532d72e9571a014864a06fcf308244d120b0cb13ca23da18a2acedd8a1cd7682e25729564c13c32d7160f3b_1280.jpg", "license": "Pixabay Content License", "page": "https://pixabay.com/photos/underwater-a-journey-of-discovery-3237928/", "checked": "a diver among boulders in clear Silfra water"}
+     ]}
+    }
+   ]
+  }
+ ],
+ "critic": {
+  "passed": true,
+  "score": 8.2,
+  "notes": [
+   "Round 1 fixes: open loop moved to beat 2 (about 8 s) and paid off in 'نقشه‌ی آینده'; seafloor mapping dated 'دهه‌ی پنجاه و شصت' (mapping 1950s, seafloor spreading early 1960s); روش (ruyash/ravesh) replaced by 'روی اون'; every دور (dur/dowr) avoided ('فاصله می‌گیرن', 'جدا شدن'); Pangaea naming hedged with 'بعدها'; India-Asia collision as 'بیشتر از پنجاه میلیون سال پیش' (sources 50-55 Myr).",
+   "Pronunciation read line by line: تَرَک, گِرد, قَد/قَدِّ, پُر, سُر, رَد, کَردَن, هُل, تَهِ, خورد, مِلّی, دَرّه; names via lexicon (new: ایسلند, تینگ‌ولیر, سیلفرا, وگنر, آلفرد, مزوسور, پانگه‌آ, پروکسیما, اوراسیا, زاگرس, هیمالیا); numbers as words; ezafe kasra marked where the voice could miss it; brand line copied exactly from voice.fixed_line and used once.",
+   "Facts checked: plates ~ fingernail speed (USGS); Thingvellir/Silfra between North American and Eurasian plates, ~2 cm/yr, glacial meltwater filtered through lava (USGS, Smithsonian, Wikipedia); Wegener 1912, continent fit, Mesosaurus on both sides, Pangaea breakup ~200 Myr, rejected for no mechanism (NASA EO, SciAm); Iceland on the Mid-Atlantic Ridge (USGS); Himalaya from India-Asia collision, Everest +1-2 mm/yr (Live Science, Kathmandu Post); Arabia-Eurasia convergence ~2-3 cm/yr building the Zagros (Mouthereau 2011); Pangaea Proxima ~250 Myr, presented as one model (NatGeo); riddle 2 cm x 100 = 2 m.",
+   "Re-hooks at beats 2, 8, 13, 18, 22, 26, 31, 34, 38, 40 (no gap above ~150 words). Tone: spoken Tehrani, no bookish forms.",
+   "Visuals: 0 short_clip, 3 stock (checked), 20 collage, 19 image, 5 text cards (~11%); no logos, adult divers only, no faces as main subject, volcano shown from afar.",
+   "Soft: no real Mesosaurus or Wegener picture (generic reptile fossil and old map used, noted in checked); several pictures reused (world map, Thingvellir, supercontinent globe); Alvand (Hamedan) shown as an Iranian peak next to the Zagros photo."
+  ]
+ }
+}
