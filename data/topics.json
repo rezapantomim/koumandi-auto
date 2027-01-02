@@ -226,5 +226,15 @@
   "status": "done",
   "episode": "L-20270104-moving-continents",
   "video_id": "JpwrXrbDoHI"
+ },
+ {
+  "id": "T22",
+  "title": "رنگ زرد برگ‌ها از اول قایم بود: راز رنگ‌های پاییز",
+  "brief": "Does a tree paint its leaves in autumn? No: yellow-orange carotenoids (same family as carrot colour) are there all summer, hidden under green chlorophyll; shorter days -> chlorophyll breaks down -> yellow shows. Reds (anthocyanins) are newly made in autumn from sugar trapped by cool nights; oak browns from tannins; tree pulls back nitrogen then seals the leaf base (abscission) and drops leaves before winter. Story in Iran's Hyrcanian forests (UNESCO 2019); game: why do pines stay green (narrow waxy needles); payoff: sunny days + cool non-freezing nights = reddest autumn. Grows out of the autumn-leaves Short.",
+  "from_shorts": [
+   "TG-89"
+  ],
+  "status": "queued",
+  "episode": "L-20270106-autumn-leaf-colors"
  }
 ]
